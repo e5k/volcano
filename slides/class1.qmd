@@ -1,6 +1,6 @@
 ---
-title: "The evolution of volcanology: intuitions and evidences"
-subtitle: "Class 1 - Physical volcanology / 2<sup>nd</sup> year Bachelor"
+title: "The evolution of volcanology"
+subtitle: "Class 1 - From intuitions to evidences"
 date: "February 16, 2026"
 
 
@@ -8,7 +8,14 @@ date: "February 16, 2026"
 --- 
 
 
-# About me {background-color="#2F4647"} {visibility="hidden"}
+
+# https://e5k.github.io/Volcano/ {background-color="#2F4647" style="font-size: 0.8em;"}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class1/qr.png){width=40%}
+:::
+
 
 ## Who am I?
 
