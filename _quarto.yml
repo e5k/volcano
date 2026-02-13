@@ -1,0 +1,62 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!slides/**"
+  resources:
+    - slides/**
+website:
+  # title: "Physical Volcanology - 12T217"
+  # subtitle: "2ème année Bachelor, Département des Sciences de la Terre, UNIGE"
+  page-navigation: true
+  search:
+    location: sidebar
+  sidebar:
+    style: "floating"
+    # title: "Physical Volcanology - 12T217" 
+    tools:     
+      - icon: github
+        href: https://github.com/ELSTE-Master/Data-Science
+        text: "GitHub"
+    background: "#fafafa"
+    collapse-level: 1
+    # search: true
+    contents: 
+      - index.qmd
+      
+  page-footer:
+    background: "#fafafa"
+    center: "© 2025 - [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en) - Sébastien Biass"
+  # navbar:
+  #   right:
+  #     - icon: github
+  #       href: https://github.com/
+  #       aria-label: GitHub
+bibliography: slides/assets/volcano-2ndyr.bib
+
+
+format:
+  html:
+    theme:
+      light: cosmo
+    code-fold: false
+    css: custom.css
+    backgroundcolor: "#fafafa"
+    toc: true          # enable TOC
+    toc-depth: 3       # how many heading levels to include
+    toc-location: right
+    toc-title: "On this page"
+    toc-expand: 2      # how much to auto-expand initially
+    # resources:
+    # - class3/class_3_slides.pdf
+    # - class1/class_1_slides_intro.pdf
+    # - class1/class_1_slides_pandas.pdf
+    # - class2/class_2_slides_EDA.pdf
+    # - class4/class_4_slides.pdf
+    # - exam/exam_2025_answer_sheet.docx
+  # pdf:
+  #   documentclass: scrreprt
+  # revealjs: default # slides output
+
+
