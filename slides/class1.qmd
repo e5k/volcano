@@ -1,0 +1,1491 @@
+---
+title: "The evolution of volcanology: intuitions and evidences"
+subtitle: "Class 1 - Physical volcanology / 2<sup>nd</sup> year Bachelor"
+date: "February 16, 2026"
+
+
+# suppress-bibliography: true
+--- 
+
+
+# About me {background-color="#2F4647"} {visibility="hidden"}
+
+## Who am I?
+
+:::: {.columns}
+::: {.column width="50%"}
+
+- Researcher / lecturer
+- Interested in physical volcanology with applications to [natural hazards]{.alert} and [risk]{.alert}
+- Big Earth Data, remote sensing, geospatial analyses
+- 1st floor, office 103
+- Involved in [CERG-C](https://www.unige.ch/sciences/terre/CERG-C/)
+:::
+::: {.column width="2%"}
+:::
+::: {.column width="48%"}
+![Cotopaxi volcano](img//class1/cotopaxi.jpeg){width=80%}
+:::
+::::
+
+
+
+## Who am I?
+
+:::: {.columns}
+::: {.column width="50%"}
+
+- **Bachelor in Geneva**
+- **Erasmus in Bristol (UK)**
+  - Met [Steve Sparks]{.alert}
+  - Before him → [descriptive science]{.alert}
+- **Masters in Geneva**
+  - [Physical volcanology]{.alert} of Cotopaxi (Ecuador)
+  - [Risk mapping]{.alert}
+  
+:::
+::: {.column width="2%"}
+:::
+::: {.column width="48%"}
+![Plymouth, Montserrat, West Indies](img//class1/plymouth.jpg){width=80%}
+:::
+::::
+
+
+ 
+## Who am I?
+
+:::: {.columns}
+::: {.column width="50%"}
+
+- Worked in Colima, Mexico
+- **PhD**
+  - Fieldwork
+  - Numerical modelling
+  - Hazard assessment
+- **Case studies**
+  - Iceland
+  - Japan
+  - Aeolian islands
+
+
+:::
+::: {.column width="2%"}
+:::
+::: {.column width="48%"}
+![Vulcanian explosion, Sakurajima, Japan](img//class1/sakurajima.png){width=80%}
+:::
+::::
+ 
+
+
+## Who am I?
+
+:::: {.columns}
+::: {.column width="50%"}
+
+- **Postdoc 1 - Hawaii**
+  - Explosive history of Halemaʻumaʻu
+  - Lava flow dynamics
+- **Postdoc 2 - Singapore**
+  - Regional hazard/risk analyses
+  - Indonesia
+  - Philippines
+  - New Zealand
+
+:::
+::: {.column width="2%"}
+:::
+::: {.column width="48%"}
+![Tube around Pu‘u ‘Ō‘ō](img//class1/tube.jpeg){width=80%}
+:::
+::::
+
+# What/why volcanology? {background-color="#2F4647"}
+
+## It is a **transdisciplinary** science
+
+:::: {.columns}
+::: {.column width="52%"}
+### From source to impacts
+
+- Generation and supply of melt from the mantle
+- Accumulation of magma in crustal reservoirs and 
+- Transport of magma between and within storage regions and to the surface
+- Interactions with society
+
+::: {.fragment}
+### Range of spatial and temporal scales
+
+- **Spatial**: From thousands of km to nanometric scales
+- **Temporal**: From millions of years to fractions of seconds
+ 
+:::
+
+:::
+::: {.column width="48%"}
+
+![[@NationalAcademyofSciences2017]{.img-up-50}](img//class1/section.png){.img-up-50 width=75%}
+:::
+::::
+
+::: {.notes}
+Lifetimes of magmatic systems and processes vary widely from the 
+- rapid radiative quenching of a millimeter-sized melt droplet (pyroclast) 
+- during its highspeed ejection from a vent (several seconds)
+- the slow cooling of a single lava flow (weeks or months), to the 
+- hundred thousand to million-year timescale of a large pluton cooling mainly by phonon (heat) conduction and hydrothermal convection.
+:::
+
+
+## It is a **multihazard** system
+
+:::: {.columns}
+::: {.column width="30%"}
+
+- Before eruption...
+- During eruption...
+- (Long) after eruption...
+
+:::
+::: {.column width="70%"}
+![@UNDRR2025GAR](img//class1/gar.png)
+:::
+::::
+
+
+## Eruptions can cause extreme hazards
+
+:::: {.columns}
+::: {.column width="30%"}
+
+<!-- ### Can cause extreme hazards -->
+
+**Extreme geohazards**
+
+- Low probability
+- High impact
+- Long recovery
+
+::: {.fragment }
+**Consequence**
+
+- Difficult to model
+- Difficult to plan for
+:::
+
+:::
+::: {.column width="70%"}
+![[@NationalAcademyofSciences2017]](img//class1/plag.png)
+:::
+::::
+
+
+## Complex relationship with society
+
+:::: {.columns}
+::: {.column width="52%"}
+
+<!-- ### Complex relationship with society -->
+<span style="font-size: 0.5em;"></span>
+
+- Short term → [problematic]{.alert}
+- Long term → [beneficial]{.alert}
+   - Tourism
+   - Agriculture
+   - Geothermal energy
+   - Mineral resources
+
+Complex **risk perception**
+
+:::
+::: {.column width="48%"}
+![Agung 2020 (Sumatra) - Reuters](img//class1/agung2020.jpeg){width=80%}
+:::
+::::
+
+## Complex relationship with the Earth's spheres
+
+:::: {.columns}
+::: {.column width="100%"}
+
+→ Links **deep Earth** to [biosphere]{.alert}/[atmosphere]{.alert}/[hydrosphere]{.alert}
+
+<!-- ### Complex relationship with the Earth's spheres -->
+
+![NASA's Goddard Space Flight Center](img//class1/earth_system_diagram_print.jpg){width=80%}
+
+:::
+::::
+
+
+
+## Complex impacts
+
+:::: {.columns}
+::: {.column width="100%"}
+
+→ ~**850 million** people live within 100 km of an active volcano
+
+![Country exposure to active volcanoes](img//class1/absolute_exposure_map_100km.png){width=80%}
+
+:::
+::::
+<!-- 
+## Why volcanology?
+
+:::: {.columns}
+::: {.column width="52%"}
+
+### Mindset
+
+- System of natural and social sciences
+- At the convergence of fundamental and applied sciences
+
+:::
+::: {.column width="48%"}
+![[@NationalAcademyofSciences2017]](img//class1/plag.png)
+:::
+:::: -->
+
+
+# Class structure {background-color="#2F4647"}
+
+## Course's objectives
+
+- Tackle a **geological system** in its ensemble
+  - Petrology → sedimentology → society
+- Go back to observational roots
+  - Observe → formulate → model
+- Develop an intuition
+  - What process(es) control phenomenon?
+
+
+---
+
+## Course schedule
+
+| Class | Date | Topic |
+|----|----|-------|
+| [Class 1]{.alert}  | February 16 | The evolution of volcanology |
+| [Class 2]{.alert}  | February 23 | How and where does magma form? |
+| [Class 3]{.alert}  | March 2 | Melt properties & transport at depth |
+| [Class 4]{.alert}  | March 9 | Transport & storage shallow level  |
+| [Class 5]{.alert}  | March 16 | Eruption triggering & effusive vs explosive |
+| [Class 6]{.alert}  | March 23 | Dormant/unrest & effusive |
+| [Class 7]{.alert}  | March 30 | Phenomena and deposits I: Dormant/unrest & effusive |
+| [Class 8]{.alert}  | April 13 | Phenomena and deposits II: Explosive |
+| [Class 9]{.alert}  | April 20 | Case study |
+| [Class 10]{.alert} | April 27 | Hazard assessment | 
+
+---
+
+
+## Course structure
+
+:::: {.columns}
+::: {.column width="48%"}
+
+**General class**
+
+- Slides in English, text ± in French
+- 60/40% of time lecture/TP
+- Hoping for some [interactions]{.alert}!!!
+  - Feedbacks are welcome!
+
+::: {.fragment }
+**Support**
+
+- Any problem? Personal or group? Don't hesitate to talk to me
+
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.fragment }
+**TP**
+
+- Not graded
+- For now in Excel → [bring a computer!]{.alert}
+
+:::
+
+
+::: {.fragment }
+**Exam**
+
+- Written exam
+- Format to be defined
+
+:::
+:::
+::::
+
+
+
+---
+
+
+
+## Field camp
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- Mapping volcanic units
+- Borée, Macif Central
+- May 3-8 (Sunday → Friday)
+
+::: {.callout-tip}
+## Any issue?
+Please don't hesitate to come and talk to me if there is any issue about class/field → [don't wait for the last moment!]{.alert}
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47283.98050371743!2d4.192870769753744!3d44.894050598509295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12b4d29be7bdb227%3A0x75dcef57e1c1a68e!2s07310%20Bor%C3%A9e%2C%20France!5e1!3m2!1sen!2sch!4v1769077250899!5m2!1sen!2sch" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+:::
+::::
+
+
+
+# Textbooks {background-color="#2F4647"}
+
+
+## Encyclopaedia of Volcanoes, 2nd edition
+
+:::: {.columns}
+::: {.column}
+
+- 2nd edition published in 2015
+- Most comprehensive knowledge repository
+- Each chapter written by experts
+- PDF available upon request
+- 3rd edition will be released in 2026
+
+> Sigurdsson H, Houghton B, McNutt S, et al (eds) (2015) The encyclopedia of volcanoes, 2nd edn. Academic Press / Elsevier, London, United Kingdom
+
+:::
+::: {.column}
+
+![@Sigurdsson2015d](img//class1/book_encyclopaedia.jpg)
+
+:::
+::::
+
+
+---
+
+## Volcanoes, Global perspectives, 2nd edition
+
+:::: {.columns}
+::: {.column}
+
+- Good textbook
+- PDF of the 1st edition available upon request
+
+
+> Lockwood JP, Hazlett RW, de la Cruz-Reyna S (2022) Volcanoes: Global perspectives, 2nd edn. Wiley-Blackwell
+
+
+:::
+::: {.column}
+
+![@lockwood2022_volcanoes](img//class1/book_perspectives.jpeg)
+
+:::
+::::
+
+---
+
+## How volcanoes work
+
+:::: {.columns}
+::: {.column}
+
+- Good review paper
+- Covers eruptive processes
+
+
+> Cashman K, Sparks R (2013) How volcanoes work: A 25 year perspective. Geological Society of America Bulletin
+
+
+:::
+::: {.column}
+
+![@Cashman2013](img//class1/how_cashman2.png)
+
+:::
+::::
+
+---
+
+## Volcanologie
+
+:::: {.columns}
+::: {.column}
+
+- Good French textbook
+- Covers a wide array of topics
+- Technical but not research-oriented
+- Available in the library
+
+> Chazot G, Lénat J-F, Maury RC, et al (2017) Volcanologie. De Boeck Supérieur, Louvain-la-Neuve Paris
+
+
+
+:::
+::: {.column}
+
+![@Chazot2017](img//class1/book_chazot.png){width=60%}
+
+:::
+::::
+
+---
+
+## Traité de volcanologie physique
+
+:::: {.columns}
+::: {.column}
+
+- Good French textbook
+- Covers a wide array of topics
+- Technical but not research-oriented
+- Available in the library
+
+> Detay M (2017) Traité de volcanologie physique, 2nd edn. Lavoisier, Paris
+
+
+:::
+::: {.column}
+
+![@Detay2017](img//class1/book_detay.png){width=60%}
+
+:::
+::::
+
+
+
+<!-- cartoon -->
+
+
+# History of volcanology {background-color="#2F4647"}
+
+
+::: {.notes}
+**Timeline:** Antiquity → 1970s
+
+- Volcanology long descriptive (landforms, chronologies)
+- Deep processes largely ignored
+- Physics of melting known but disconnected
+- Modern volcanology focuses on:
+  - Magma generation
+  - Magma transport
+  - Eruption processes
+- Strongly interdisciplinary field
+:::
+
+## Origin of the word
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- Greek civilization → gods to explain the natural world
+- *Hephaestus* (εϕ9ατσος) → son of Zeus
+- After an argument → condemned to live *within* the Earth
+- Became responsible for artisans → forging metal using [volcanoes]{.alert}
+- After Romans took over → *Hephaestus* became [Vulcan]{.alert}
+- Home: [Vulcano]{.alert} island, Sicily
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![Hephaestus, ca. 430-420 B.C.](img//class1/Hephaestus.jpg)
+:::
+::::
+
+
+
+
+---
+
+## The Beginnings
+
+::: {.columns}
+::: {.column}
+
+### Prehistory → Classical Antiquity
+
+- Fire, lava, heat as early natural phenomena
+- Volcanic regions preserve fossils & archaeology
+- Volcanic deposits enable radiometric dating
+- Lava and obsidian used for tools
+- Volcanic products used for cement and sulfur
+:::
+::: {.column}
+![Grotte Chauvet, 36-40 ky ago](img//class1/chauvet.jpeg)
+:::
+::::
+
+
+::: {.notes}
+Early human understanding of volcanism was observational and practical (fire, tools, preservation of fossils). Volcanic deposits became essential for archaeology and geochronology, notably through radiometric dating. These early interactions laid the groundwork for later scientific inquiry.
+:::
+
+
+---
+
+## The Legends and Hell
+
+:::: {.columns}
+::: {.column}
+
+### Prehistory → Middle Ages
+
+- Volcanoes explained by myth and religion
+- Seen as homes of gods, demons, or Hell
+- Ritual sacrifices common
+- Eruptions viewed as divine punishment
+- No physical causality
+:::
+::: {.column}
+![[Enceladus trapped beneath Mt Etna]{.img-up-50}](img//class1/encelade.jpeg){.img-up-50 width=80%}
+:::
+:::: 
+
+::: {.notes}
+Volcanic eruptions were long interpreted through mythological and religious frameworks, seen as divine punishment or gateways to the underworld. This phase highlights the pre-scientific worldview that volcanology had to overcome.
+:::
+
+---
+
+## Myths & legends
+
+:::: {.columns}
+::: {.column}
+
+### Prehistory → Middle Ages
+
+
+**Myth** = fiction
+
+- Products of superstitions and fears 
+- Widely circulated but never true
+
+**Legend** = rooted in actual events 
+
+  - Embellished by storytellers as they pass it to the following generations
+  - "Poetic license & grains of truth"
+
+:::
+::: {.column}
+![Popocatépetl and Iztaccíhuatl by Jose Maria Velasco (1878), myth of Popoca and Mixtli](img//class1/tepeyac.jpg)
+
+:::
+:::: 
+
+::: {.notes}
+Volcanic eruptions were long interpreted through mythological and religious frameworks, seen as divine punishment or gateways to the underworld. This phase highlights the pre-scientific worldview that volcanology had to overcome.
+:::
+
+
+---
+ 
+## One amongst many legends...
+
+:::: {.columns}
+::: {.column width="48%"}
+
+> When the giant (Ye’litsoh) was felled by a stone from the young man’s sling, he fell to the earth and made the ground shake all over. The giant’s blood poured forth as a red torrent that flowed like a river across the land. When the red blood dried it turned black – you can see this dried-blood river today.
+>
+
+Navajo myth about the ~3000 years old McCarty's flow 
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![[@Hamilton2020]](img//class1/mccarty.png)
+:::
+::::
+
+---
+
+
+## Wind in the Earth
+
+:::: {.columns}
+::: {.column}
+### 5th century BC → 16th century
+
+First [naturalistic]{.alert} explanation
+
+- *Anaxagoras* → eruptions caused by subterranean winds
+- Friction generates heat and melting
+- *Aristotle* links earthquakes and volcanism
+- Theory persists for ~2000 years
+:::
+::: {.column}
+![Anaxagoras (c.500—428 BC)](img//class1/anaxagoras.png)
+:::
+:::: 
+
+::: {.notes}
+Greek philosophers (e.g. Anaxagoras, Aristotle) proposed that eruptions were caused by subterranean winds generating heat through friction. Though incorrect, this was an early attempt to explain volcanism via natural mechanisms rather than myth.
+:::
+
+---
+
+## Internal Combustion
+
+:::: {.columns}
+::: {.column}
+### Roman era → 18th century
+
+- Volcanoes as burning fuel reservoirs
+- *Seneca*: winds ignite flammable materials → sulfur and coal
+- Introduces [chemical reasoning]{.alert} 
+- Ultimately untenable
+- AD 79 Vesuvius → first account of an eruption
+
+:::
+::: {.column}
+![Angelica Kauffmann, 1785. Oil on canvas](img//class1/vesuvius.jpeg)
+:::
+:::: 
+
+
+::: {.notes}
+Roman thinkers, especially Seneca, attributed volcanic heat to combustion of sulfur and other flammable materials underground. This idea persisted for centuries and represents the first chemical explanations of volcanism.
+:::
+
+---
+
+## Exothermic Chemical Reactions
+
+:::: {.columns}
+::: {.column}
+### 17th → early 19th century
+
+- Setback from Christian religion → volcano = Hell 
+- Search for [source & structure]{.alert} of heat? 
+- Heat from chemical reactions underground
+- *Hooke* (1635-1703) → Decreasing eruptions/EQ → limited supply
+- *Newton* (1642-1727) → "Fermentation"
+- Estimates of the age of Earth based on **conduction** (*Kelvin*, *Newton*)
+
+:::
+::: {.column}
+![Newton (1704), *Opticks: or, A Treatise of the Reflexions, Refractions, Inflexions and Colours of Light*](img//class1/Opticks.jpg){width=80%}
+:::
+:::: 
+
+::: {.notes}
+Early chemists (e.g. Jorden, Hooke, Newton, Davy) refined combustion theories into exothermic chemical reactions. Although ultimately rejected, these ideas introduced experimental reasoning and began separating heat, fire, and flame as physical concepts.
+
+Kelvin: 20 million and 400 million
+Newton: 6000 to 50000
+:::
+
+
+
+
+---
+
+## The Cooling Star
+
+:::: {.columns}
+::: {.column}
+### 17th → 18th century
+
+*René Descartes* (1596-1650)
+
+- Volcanism → primordial heat in the Earth
+- Layered Earth: core, mantle, crust
+- Significance in evolution of geophysics and
+volcanology
+
+*Baron von Leibniz* (1646-1716)
+
+- Earth originally molten
+- Lacking internal heath → cooling by conduction
+
+:::
+::: {.column}
+![Descartes (1644), *Principia philosophiae*](img//class1/descartes.jpeg)
+:::
+:::: 
+
+::: {.notes}
+Descartes and successors proposed that Earth formed as a molten body retaining primordial heat. This established the long-lasting idea of internal heat as the driver of volcanism, a key step toward modern geophysics.
+:::
+
+
+---
+
+## Plutonists vs Neptunists
+
+:::: {.columns}
+::: {.column}
+### Late 18th → early 19th century
+- **Neptunists** (*Werner* (1749 –1817)): rocks precipitate from oceans → biblical interpretation
+- **Plutonists** (*Guettard* (1715 – 86)): rocks crystallize from magma
+- [New:]{.alert} Field and experimental evidence
+- Basalt and granite confirmed igneous
+- Heat central to geology
+
+
+:::
+::: {.column}
+![Relationship between columnar basalts and volcanoes](img//class1/basalts.png)
+:::
+::::
+
+::: {.notes}
+- Werner → Neptunist → earth had cooled solid long ago (forming granites and metamorphic rocks), but had later been covered by a primitive, global, ocean from which all stratified rocks and minerals making up the crust (including lava flows) precipitated. Volcanoes = coal fires
+- *James Hutton* (1726 – 97) → Plutonist knew that molten rock is active in earth’s crust but did not pretend to know why
+- *Leopold von Buch* (1774–1853) → initially a Neptunist → found no field relationship between coal and volcanoes → further tied lava flows to volcanoes in the Canary Islands
+
+:::
+
+
+
+---
+
+## The First Field Volcanologists
+
+:::: {.columns}
+::: {.column}
+### Mid-18th century
+
+- Shift from speculation to field evidence
+- Identification of ancient lava flows
+- Columnar basalt linked to cooling lava
+- Volcanic vents identified
+- Birth of field volcanology
+- Destructive power of eruptions
+
+:::
+::: {.column}
+![William Hamilton, Vesuvius 1767](img//class1/vesuvius1767.png){width=75%}
+:::
+::::
+
+::: {.notes}
+The geologist who first demonstrated the volcanic origin of basalt was Nicholas Desmarest (1725e1815). In 1763 he found prismatic basalt forming hexagonal columns in southwest Clermont
+:::
+
+
+---
+
+## Experiments of the Plutonists
+
+:::: {.columns}
+::: {.column}
+### Late 18th → early 19th century
+
+*James Hutton* (1726-1797):
+
+- Intrusion of magma into strata
+- Molten rock → hot Earth interior
+- Still, very religious
+  
+*James Hall* (1761-1832) → **Experiments**
+
+- Basalt melts and recrystallizes
+- Cooling rate controls texture
+
+:::
+::: {.column}
+![Experiments on whinstone and lava, Hall (1805)](img//class1/hall.jpeg)
+:::
+::::
+
+::: {.notes}
+Experimental petrology emerged. 
+- Hutton demonstrated magma intrusion, from field evidences in Scotland, England, France
+  - religious man → Earth’s processes followed a divine plan.
+- Hall proved experimentally that basalt melts and recrystallizes into crystalline rock. This definitively confirmed the magmatic origin of igneous rocks.
+:::
+
+
+---
+
+## A Solid Earth
+
+:::: {.columns}
+::: {.column}
+### Mid-19th century
+
+- *Descartes* → largely molten interior
+- *Andre-Marie Ampere* (1833): tidal action doesn't support fluid interior
+- Paradox: solid Earth + volcanism
+- New melting mechanisms needed
+- Also: **Telegraph**
+
+:::
+::: {.column}
+![[The eruption of Krakatoa, and subsequent phenomena (London, Trubner & Co., 1888)]{.img-up-50}](img//class1/krakatau1883.jpg){.img-up-50}
+:::
+::::
+
+
+
+
+::: {.notes}
+- How can you derive magma from the interior of a solid planet?
+- Geophysical evidence showed that Earth’s interior is largely solid, contradicting earlier molten-Earth models. This created a paradox: how to generate magma inside a solid planet, forcing a rethink of magma genesis.
+- Krakatau 1883 → most comprehensive documentation of a major volcanic eruption that had ever been prepared → contrasts with Asama 1783 or Tambora 1815
+:::
+
+
+---
+
+## Decompression Melting
+
+:::: {.columns}
+::: {.column width="48%"}
+### 19th century
+
+- [Pressure]{.alert} influence 
+  - T°C of [phase change]{.alert}
+  - [Solubility]{.alert}
+- Birth of **thermodynamics**
+- [Rock at depth can begin melting if pressure is decreased without addition of heat]{.alert}
+- But what causes **decompression?**
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+> We must seek the immediate cause of igneous action, [not in the generation of heat]{.alert}, but chiefly in [relief of pressure]{.alert} in certain deep-seated parts of the crust where solid and molten rock are approximately in thermal equilibrium.
+>
+> ::: {.right}
+> Harker (1909), *The Natural History of Igneous Rocks*
+> :::
+
+:::
+::::
+
+::: {.notes}
+A fundamental breakthrough: rocks can melt not by heating, but by pressure decrease. Thermodynamics (Clausius–Clapeyron relation) demonstrated that decompression melting could generate magma in a solid mantle—though the mechanism for decompression was still unclear.
+:::
+
+---
+
+## Convection
+
+:::: {.columns}
+::: {.column}
+
+### Late 19th → mid-20th century
+
+- Radioactivity as internal heat source
+- Mantle **convection** transports heat
+- *Alfred Wegener* (1880-1930) → [continental drifting]{.alert}
+- Explains decompression melting
+- Predicts volcanic belts → *why volcanoes are where they are?*
+- Foundation of **plate tectonics**
+
+:::
+::: {.column}
+
+![[Wenger (1929)]{.img-up-50}](img//class1/wenger.png){.img-up-50 width=65%}
+:::
+::::
+
+
+::: {.notes}
+*Alfred Wegener* (1880-1930)
+
+- Pierre Curie (1903) → radioactivity emits heat
+- Holmes: Evidence of radioactive elements
+
+- [Continental drifting]{.alert}
+  - "Fit" between Africa/South America
+  - Not testable, mocked
+:::
+
+
+---
+
+## Continental drifting
+
+:::: {.columns}
+::: {.column width="48%"}
+### Late 19th → mid-20th century
+
+*Arthur Holmes* (1890-1965)
+
+- [Convection]{.alert} → stretch crust
+- Estimated 5 cm/yr → fit spreading rate!
+- Discouraged by criticisms of Wenger's theory
+- Theory accepted in the 60's
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![Holmes (1929), *Radioactivity and earth movements*](img//class1/convection.png)
+
+:::
+::::
+::: {.fragment }
+> “In science the credit goes to the man who convinces the world, not to the man to whom the idea first came.”
+>
+>:::{.right}
+>*William Osler*
+>:::
+:::
+
+
+
+::: {.notes}
+> “In science the credit goes to the man who convinces the world, not to the man to whom the idea first came.”
+
+*William Osler*
+:::
+
+
+---
+
+## Technological advances
+
+:::: {.columns}
+::: {.column}
+### Mid-20th century
+
+1945-1950 → cold war → technology → sonar, magnetometer
+
+- Revealed *interconnectedness* of mid-ocean ridge (MOR)
+- "Guyots" → submerged deeper with distance from ridge
+- Discovery of island arcs
+- Reversal of magnetic field
+:::
+
+::: {.column}
+
+![First imagery of a guyot by @Hess1946Drowned](img//class1/Guyot_Hess.png)
+
+:::
+::::
+
+
+
+---
+
+## Seafloor spreading
+
+:::: {.columns}
+::: {.column}
+### Mid-20th century
+
+*Harry Hess* (1906-1969): paleomagnetic, bathymetric, radiometric, and gravity data:
+
+- Creation of new crust + volcanoes at MOR
+- Explanation of continental drift
+- Crust [recycling]{.alert}
+- **Essay on Geopoetry** → renamed "sea floor spreading theory"
+:::
+
+::: {.column}
+
+![Harry Hess](img//class1/hess.jpg)
+
+:::
+::::
+
+
+
+
+
+
+---
+
+## Birth of Petrology
+
+:::: {.columns}
+::: {.column}
+### 19th → early 20th century
+
+- *George Scrope* (1797-1876) + *Darwin* (1809-1882) 
+  - Single [parent magma]{.alert}
+  - [magmatic differentiation]{.alert}
+- *Robert Bunsen* (1811-1899): Magmas → High T°C solution of silicates
+- *Norman Bowen* (1887-1956): Fractional crystallisation
+
+
+:::
+::: {.column}
+![Phase equilibrium diagram in Bowen (1912)](img//class1/phase.png)
+:::
+::::
+
+---
+
+## Again, a note on ego...
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+> *The only rival hypothesis to [differentiation]{.alert} is the doctrine of the [mixing of two fundamental magmas]{.alert} (basaltic and rhyolitic) but **this has been found to fail so completely** that the concept of differentiation has come to be regarded as a fact as well established as the observed rock associations themselves.*
+> 
+> ::: {.right}
+Bowen, 1929
+:::
+
+---
+
+## The Source
+
+:::: {.columns}
+::: {.column}
+### Early → mid-20th century
+
+- Still debate about Earth structure
+- Primary source of magma:
+  - "Pool" of basalt?
+  - Peridotite?
+- Seismology supports peridotitic mantle → largely [solid]{.alert}
+- [Partial melting ]{.alert} produces basalt
+- Debate until mantle convection accepted
+
+:::
+::: {.column}
+![S and P Wave velocities in the mantle [@Birch1952]](img//class1/birch.png)
+:::
+::::
+
+
+# Some interesting volcanologists {background-color="#2F4647"}
+
+::: {.notes}
+Not one single profile to be a good volcanologist / scientist!
+:::
+
+## *George Poulett Scrope* (UK, 1797–1876)
+
+:::: {.columns}
+::: {.column width="48%"}
+- First person to dedicate his life to the study of volcanoes
+- First to advocate for the importance of [fieldwork]{.alert}
+- Intuition: role of [water]{.alert} in magma properties / eruption style
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![George Poulett Scrope](img//class1/poulett.png){width=70%}
+
+:::
+::::
+
+::: {.notes}
+- known for his writings in economics and for his pioneering social work.
+- fascinated by active volcanism → active volcanoes of Italy, carefully observing eruptive activity at Stromboli [83] and Etna [82] and studying the eruptive products of Vesuvius and the Phlegraen fields
+- paved the way for a new generation of geologists to systematically explore active volcanoes around the world.
+:::
+
+
+---
+
+
+## *James D. Dana* (USA, 1813–95)
+
+:::: {.columns}
+::: {.column width="48%"}
+- First US volcanologist
+- **Good intuition**: Hawaii → evolution of volcanic island from young to old
+- **Less so**: "Undercrust fire sea"
+- You win some, you loose some!
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![James D. Dana](img//class1/dana.png){width=80%}
+
+:::
+::::
+
+::: {.notes}
+
+- US, travelled to Mediterranean, witnessed eruption at Vesuvius
+- Joined a 4-year expedition to Pacific, 
+- gave Dana a global perspective of volcanology, and enabled him to recognize the evolution of young volcanic islands through old age and eventual submergence beneath atolls.
+:::
+
+
+---
+
+
+## *François Alfred Lacroix* (FR, 1863–1948)
+
+:::: {.columns}
+::: {.column width="48%"}
+- Never saw a volcano before the 1902 Mt Pelée disaster in Martinique
+- First one to recognise "nuées ardentes" → pyroclastic density currents
+- Founded the *Observatoire Volcanologique de la Montagne Pelée*
+- Scientific advisor for the French Government about volcanic
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![Lacroix (second from the left) on Mt Pelée](img//class1/lacroix.png){width=80%}
+
+:::
+::::
+
+::: {.notes}
+
+- Telegraph
+- 4 major eruptions
+  - Mt Pelee (1902 → ~30'000 casualties)
+  - Souffriere St Vincent, Santa Maria (Guatemala)
+  - Vesuvius
+- New interest for volcanology
+
+:::
+
+
+---
+
+
+
+## *Thomas A. Jaggar* (US, 1871–1953)
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- *Expeditionary volcanology* after disasters = insufficient for understanding  processes of volcanism
+  -  no possibility of ever predicting eruption
+- **“Humanistic Geology"**
+- Secured funding to found *Hawaiian Volcano Observatory*
+- Not a good observer →  [descriptions]{.alert} entwined with [interpretations]{.alert}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![Thomas Jaggar](img//class1/jaggar.png){width=80%}
+
+:::
+::::
+
+::: {.notes}
+
+- Geologist, but never seen a volcano
+- Dispatche on an emergency mission Mt Pelée in 1902 hby the US Government. 
+- Although he only spent a few weeks there, the experience of walking among the ruins of St Pierre and viewing the corpses of thousands of victims still lying in the ruins completely changed his life.
+- He made fervent public appeals for the establishment of permanent observatories to continuously monitor volcanoes and seismic regions.
+:::
+
+---
+
+
+## *Frank A. Perret* (US, 1867–1940)
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- Never finished Uni, no training in geology, self educated 
+- After 1902 left to Italy to work at the Vesuvio Volcano Observatory → lived in Naples for 20 years
+- Some of the first quantitative measurements of molten lava temperatures
+- One of the first people to recognize the importance of explosive activity in Kilauea’s past
+  
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![Perret  with an improvised  “seismometer” at the Campi Flegrei,](img//class1/perret.png){width=80%}
+
+:::
+::::
+
+---
+
+## Lessons learned
+
+- Not one profile / path / career to rule them all
+- Importance of intuition - and **modesty**
+- Importance of [observation]{.alert} → [description]{.alert} → [formulation]{.alert} → [model development]{.alert}
+
+
+
+
+# Today's state of volcanology {background-color="#2F4647"}
+
+---
+
+## The state of the research
+
+
+> Over the past 25 years, our understanding of the physical processes that drive volcanic eruptions has increased enormously thanks to major advances in computational and analytical facilities, instrumentation, and collection of comprehensive observational, geophysical, geochemical, and petrological data sets associated with recent volcanic activity.
+>
+> ::: {.right}
+> @Cashman2013
+> :::
+
+![](img//class1/how_cashman.png)
+
+---
+
+## Persisting challenge
+
+
+:::: {.columns}
+::: {.column width="52%"}
+**Volcanoes vary in:**
+
+- morphology
+- evolution
+- eruptive styles
+- behaviors 
+
+**As a *consequence of the variety* of:**
+
+- tectonic settings 
+- melt production rates
+- magma compositions
+- eruption conditions
+
+:::
+
+::: {.column width="48%"}
+![[@NationalAcademyofSciences2017]{.img-up-50}](img//class1/section.png){.img-up-50 width=75%}
+
+:::
+::::
+
+## How do we classify volcanoes?
+
+![@britannica_volcano](img//class1/britannica_morpho.png)
+
+---
+
+## How do we classify eruptions?
+
+![@britannica_volcano](img//class1/britannica_style.png)
+
+---
+
+
+## Core question
+
+**How do volcanoes [work]{.alert}?**
+
+- How does magma form and move to the surface? 
+- How do specific properties of the magma, and the lithosphere through which it moves, control eruptive activity?
+
+
+::: {.fragment}
+**How can we [predict]{.alert} eruption *start* / *intensity* / *style* / *duration*?**
+
+- Monitoring
+- Prediction of hazards
+:::
+::: {.fragment}
+**How can we [mitigate]{.alert} impacts?**
+
+- Hazard / vulnerability / risk analyses
+:::
+
+
+
+# Exercise: observe and describe {background-color="#2F4647"}
+
+## Apollo 15 {background-video="videos/class1/apollo15.mp4 " background-video-loop="true" background-video-muted="true" .no-title}
+
+## Think like an early naturalist
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- You are witnessing an eruption in a remote area
+- You have no other way of recording your observations than [a pen and a notebook]{.alert}
+- You need to record what you see in order for other people to [visualise]{.alert} it
+- Try to be as [descriptive]{.alert} and [quantitative]{.alert} as possible - even if in *relative* terms
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![Ida Slater (1881–1969)](img//class1/ida-slater.png){width=70%}
+
+:::
+::::
+
+:::: {.notes}
+- Geomorphologist + palaeontologist
+:::
+
+---
+
+## The exercise
+
+<span style="font-size: 0.5em;"></span>
+
+- By groups of 2 people, pick one of the following videos
+- **Observe** and **describe** what you see [without interpretation]{.alert}
+- If you feel adventurous, attempt a **sketch**!
+- Based on these observations, **formulate a theory** on the drivers
+- Describe it back to the rest of the class
+- [Watch only **your** video]{.alert}
+
+
+
+## Observe and describe 
+
+Describe the [specific criteria]{.alert} of the **phenomenon/phenomena** you observe:
+
+  | Criteria | Description |
+|---|-------------|
+| [Context]{.alert} | Close or far? Entire eruption or zoom? Night or day? Point of view? |
+| [Nature]{.alert} | Either precise (e.g., lava flow) or descriptive (e.g., "cloud") |
+| [Shape]{.alert} | Elongated, rounded, angular, irregular... |
+| [Size]{.alert} | Big? Small? A mixture of both? All the same size? |
+| [Colour]{.alert} | Dark? Light? Transparent? Opaque? |
+| [Velocity]{.alert} | Slow? Fast? Accelerating? Decelerating? |
+| [Temporality]{.alert} | Continuous? Interrupted? |
+| [Dynamics]{.alert} | Steady? Pulsatory? Sustained? Non-sustained? |
+
+
+
+## Explore the causes
+
+:::: {.columns}
+::: {.column width="48%"}
+**Formulate a theory** on what processes drives what you observe:
+
+- [Descriptions → Physical quantities]{.alert}: Length, mass, time, temperature, any combination of these
+- [Physical quantities → Forces & gradients]{.alert}: Gravity, density, acceleration, pressure, buoyancy
+- [Forces → processes]{.alert}: Use a **verb** to describe how forces act over time/space
+
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![Newton discovers gravity](img//class1/newton.png){width=80%}
+
+:::
+::::
+
+## 1888-90 eruption at Vulcano, Italy
+
+### Orazio Silvestri & Giuseppe Mercalli
+
+<span style="font-size: 0.5em;"></span>
+
+> The explosions follow one another with a certain regularity, often preceded by a dull subterranean murmur, which increases in intensity until it turns into a violent detonation, similar to the firing of heavy artillery.
+
+<span style="font-size: 0.5em;"></span>
+
+> A column of black, compact ash rises rapidly above the crater, briefly assuming a vertical form, then spreading and partly collapsing back onto the slopes of the cone.
+
+<span style="font-size: 0.5em;"></span>
+
+> Blocks of considerable size, some of them still incandescent, are hurled out of the crater with great violence, describing wide trajectories before falling back at a notable distance.
+
+<span style="font-size: 0.5em;"></span>
+
+> The ash is extremely fine, sometimes hot at the moment of deposition, and settles forming a light but continuous layer in the immediate surroundings of the crater 
+
+
+## Vulcano {.unnumbered .unlisted .no-title data-background-image="img//class1/vulcano.png"}
+
+## 1914 Taisho eruption of Sakurajima, Japan
+
+### Fusakichi Omori
+
+<span style="font-size: 0.5em;"></span>
+
+> The first outbreak took place from the west side of the island at a point 400 m. high directly above the village of Yokoyama, and was followed about 10 minutes later by an outburst from the southern shoulder of Nabeyama on the southeastern slope of the island. From the western vent, dense black smoke traversed by lightning was thrown up to a height of about 6,000 m. and thick showers of lava fragments and blocks were observed with tails of steam and gases.
+
+<span style="font-size: 0.5em;"></span>
+
+> In the afternoon, the whole island was enveloped in smoke, the eruption becoming more and more intense with terrible detonations. After a strong earthquake, which occurred at half-past six o'clock, the explosive phase became markedly stronger and reached its climax at midnight on the 12th. On this occasion, a local hurricane blew causing some damage in the neighborhood of Yokoyama.
+
+## Taisho {.unnumbered .unlisted .no-title data-background-image="img//class1/taisho.png"}
+
+
+## Videos
+
+
+| Link   | Eruption   |
+|:-------|:-------|
+| [Video 1](#vid1)   | Halemaʻumaʻu Episode 38, Dec 6 2018 (Hawaii, USA)|
+| [Video 2](#vid2)   | Eyjafjallajökull 2010 (Iceland) |
+| [Video 3](#vid3)   | Krakatau 2018 (Sunda Strait, Indonesia) |
+| [Video 4](#vid4)   | La Palma, Sep 30 2021 (Spain)   |
+| [Video 5](#vid5)   | Lower East Rift Zone, Fissure 10, May 23 2018, (Hawaii, USA)   |
+| [Video 6](#vid6)   | Lower East Rift Zone, May 7 2018 (Hawaii, USA)    |
+| [Video 7](#vid7)   | Lower East Rift Zone, Fissure 20, May 6 2018 (Hawaii, USA)    | 
+| [Video 8](#vid8)   | Puʻu ʻŌʻō, 1990's (Hawaii, USA)|
+| [Video 9](#vid9)   | Tavurvur volcano, Aug 29 2014 (Papua New Guinea) |
+
+
+
+
+## Video 1 {#vid1 .unnumbered .unlisted .no-title data-background-video="videos/class1/Halemaumau_ep38_2025.mp4" data-background-video-loop="true"}
+
+## Video 2 {#vid2 background-video="videos/class1/Eyja2010.m4v" background-video-loop="true" background-video-muted="true" .unnumbered .unlisted .no-title}
+
+## Video 3 {#vid3 background-video="videos/class1/Krakatau_2018.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+## Video 4 {#vid4 background-video="videos/class1/LaPalma_2021.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+## Video 5 {#vid5 background-video="videos/class1/LERZ_aa_2018.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+## Video 6 {#vid6 background-video="videos/class1/LERZ_channel_2018.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+## Video 7 {#vid7 background-video="videos/class1/LERZ_fountaining_2018.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+## Video 8 {#vid8 background-video="videos/class1/Puuoo_inflation.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+## Video 9 {#vid9 background-video="videos/class1/Tavurur_2014.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+
+
+
+
+
+
+
+# References {background-color="#2F4647"}
+
+## Bibliography
+
+::: {#refs}
+:::
+
+## Video credits
+
+| Link   | Eruption   |
+|:-------|:-------|
+| [Video 1](https://www.youtube.com/watch?v=TK2N99BDw7A)   | Halemaʻumaʻu Episode 38, Dec 6 2018 (Hawaii, USA), Credit USGS |
+| [Video 2](#vid2)                                         | Eyjafjallajökull 2010 (Iceland) - M. Rosi personal communication  |
+| [Video 3](https://www.youtube.com/watch?v=NGcbNn4Vk1w)   | Krakatau 2018 (Sunda Strait, Indonesia) |
+| [Video 4](https://www.youtube.com/watch?v=fKn46y0bLTk)   | La Palma, Sep 30 2021 (Spain)   |
+| [Video 5](https://www.youtube.com/watch?v=Kc6CIwBVo5s)   | Lower East Rift Zone, Fissure 10, May 23 2018, (Hawaii, USA)   |
+| [Video 6](https://www.youtube.com/watch?v=u-iS1oAsmLI)   | Lower East Rift Zone, May 7 2018 (Hawaii, USA)    |
+| [Video 7](https://www.youtube.com/watch?v=3z7jRnL7ryI)   | Lower East Rift Zone, Fissure 20, May 6 2018 (Hawaii, USA)    | 
+| [Video 8](https://www.youtube.com/watch?v=myxTc32foGs)   | Puʻu ʻŌʻō, 1990's (Hawaii, USA), Credit Ken Hon   |
+| [Video 9](https://www.youtube.com/watch?v=BUREX8aFbMs)   | Tavurvur volcano on August 29th, 2014. Captured by Phil McNamara. |
