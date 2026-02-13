@@ -41,6 +41,7 @@ ENV/
 _site/
 .quarto-cache/
 
-
+# movies
+*.mov
 
 
