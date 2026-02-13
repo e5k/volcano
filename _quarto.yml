@@ -41,7 +41,7 @@ format:
     theme:
       light: cosmo
     code-fold: false
-    css: custom.css
+    css: assets/custom.css
     backgroundcolor: "#fafafa"
     toc: true          # enable TOC
     toc-depth: 3       # how many heading levels to include
