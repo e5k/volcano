@@ -23,7 +23,6 @@ format:
       scale: .75
     mermaid:
       theme: 'default'
-      themeVariables:
 revealjs-plugins:
   - animate
   - verticator
