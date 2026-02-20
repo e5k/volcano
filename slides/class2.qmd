@@ -1,6 +1,6 @@
 ---
-title: "The evolution of volcanology: intuitions and evidences"
-subtitle: "Class 2 - Why, how and where does magma form?"
+title: "How and where does magma form?"
+subtitle: "Class 2 - From rock to mush to magma"
 date: "February 23, 2026"
 author:
   - name: Sébastien Biass
@@ -152,6 +152,22 @@ Mundus Subterraneus, Kircher, 1665
 ::::
 
 
+::: {.notes}
+The Moho is the boundary between:
+- Crust (felsic to mafic rocks)
+- Upper mantle (ultramafic peridotite)
+It was discovered by Andrija Mohorovičić in 1909 from a sudden increase in seismic wave speeds.
+
+| Property    | Crust            | Upper Mantle   |
+| ----------- | ---------------- | -------------- |
+| Rock type   | Basalt / Granite | Peridotite     |
+| Density     | ~2.7–3.0 g/cm³   | ~3.3–3.4 g/cm³ |
+| Vp (P-wave) | ~6–7 km/s        | ~8–8.5 km/s    |
+| Vs (S-wave) | ~3.5–4 km/s      | ~4.5–4.8 km/s  |
+
+
+:::
+
 
 ## Structure of the Earth: [Upper mantle]{.alert}
 
@@ -159,14 +175,14 @@ Mundus Subterraneus, Kircher, 1665
 ::: {.column width="65%"}
 
 - **Lithosphere**: [Rigid]{.alert} part of crust + upper mantle (10-280 km thick)
-  - Long term → [Elastic]{.alert} deformation
+  - Long term → [Ductile]{.alert} deformation
   - Short term → [Brittle]{.alert} failure
   - **= Plate tectonics** → earthquakes
 
 ::: {.fragment }
 - **Astenosphere**: Upper part of upper mantle below lithosphere (100-700 km thick)
   - Deeper → warmer
-  - [Ductile, plastic]{.alert} deformation though solid
+  - [Ductile]{.alert} deformation though solid
   - Acts as a [viscous fluid ]{.alert} over [long timescales]{.alert}
 :::
 
@@ -384,7 +400,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 ![](img/class2/solidus-vs-geotherm-04.png)
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-→ [Fluids]{.alert} decrease solidus
+→ Decrease [solidus]{.alert}
 :::
 :::
 
@@ -573,6 +589,103 @@ Try and construct a narrative of what happens, highlighting when which process/q
 :::
 ::::
 
+## Melting the rock
+
+:::: {.columns }
+::: {.column width="66%"}
+
+**[Rock]{.alert}**:
+
+- [Subsolidus]{.alert}: No melt
+- [Supersolidus]{.alert}: Unconnected melt pockets
+
+::: {.fragment }
+
+**Melt connectivity transition**:
+
+- Gabbro: ~ 1% melt
+- Granite: ~7% melt
+
+:::
+
+:::
+
+::: {.column width="33%"}
+
+![Subsolidus rock](img/class2/sparks_mush-04.png)
+
+![[Supersolidus rock, after @Sparks2019]{.img-up-50}](img/class2/sparks_mush-05.png){.img-up-50}
+
+:::
+::::
+
+---
+
+## From [melt]{.alert} to [mush]{.alert}
+
+:::: {.columns }
+::: {.column width="66%"}
+
+**Melt** → **[Mush]{.alert}**: 
+
+- Large reduction in [effective viscosity]{.alert} and [strength]{.alert}
+- Rheology controlled by [crystalline network]{.alert}
+
+::: {.fragment }
+
+**Mush-magma transition**:
+
+- Typically 30–50% melt
+- Depends on crystal size distribution and shape, and shear rate
+
+
+:::
+
+:::
+
+::: {.column width="33%"}
+
+![Melt-poor mush](img/class2/sparks_mush-06.png)
+
+![[Melt-rich mush, after @Sparks2019]{.img-up-50}](img/class2/sparks_mush-07.png){.img-up-50}
+
+:::
+::::
+
+---
+
+
+## From [mush]{.alert} to [magma]{.alert}
+
+:::: {.columns }
+::: {.column width="66%"}
+
+**Mush** → **[Magma]{.alert}**: Large reduction in [effective viscosity]{.alert} and [strength]{.alert}
+
+- Rheology controlled by [melt]{.alert}
+
+::: {.fragment }
+
+- [Mush]{.alert}: Non-eruptible
+- [Magma]{.alert}: Eruptible
+
+:::
+
+
+:::
+
+::: {.column width="33%"}
+
+![Crystal-poor magma](img/class2/sparks_mush-08.png)
+
+![[Crystal-rich magma, after @Sparks2019]{.img-up-50}](img/class2/sparks_mush-09.png){.img-up-50}
+
+:::
+::::
+
+---
+
+
 ## Where does magma come from?
 
 - [x] **What is the structure of the Earth?**
@@ -613,7 +726,7 @@ Try and construct a narrative of what happens, highlighting when which process/q
 :::
 ::::
 
-## The Earth gradients
+## The Earth [gradients]{.alert}
 
 
 <span style="font-size: 0.5em;">&nbsp;</span>
@@ -1115,13 +1228,210 @@ Driven by [mantle plume]{.alert}
   - = **Plate tectonics**
 
 
+
+
+# Take home messages {background-color="#2F4647"}
+
+## Summary
+
+<span style="font-size: 0.5em;"></span>
+
+### Internal Earth Structure
+
+> The Earth is internally layered with distinct compositional and rheological boundaries. The mantle is solid but behaves as a viscous fluid over geological timescales, flowing through convection.
+
+<span style="font-size: 0.5em;"></span>
+
+### Partial Melting Requirements
+
+> Magma forms through partial melting of mantle rock (peridotite), which requires one of three mechanisms - i) decompression, ii) increased temperature or iii) hydration - to bring the geotherm across the solidus.
+
+<span style="font-size: 0.5em;"></span>
+
+### Degrees of Melting
+
+> Melting in the mantle is always partial (2–20% melt), never reaching the liquidus temperature. In contrast, crustal anatexis can occasionally produce complete melting (~100%).
+
+## Summary
+
+<span style="font-size: 0.5em;"></span>
+
+### Melt Escape Mechanics
+
+> Melt escapes from solid rock through interconnected pore networks, driven by density contrasts and pressure gradients → less dense melt buoyantly rises through the surrounding rock.
+
+<span style="font-size: 0.5em;"></span>
+
+### Melt Transitions
+
+> The progression from isolated melt pockets → mush → magma depends on melt fraction (~1% connectivity threshold, 30–50% mush-to-magma transition), determining whether material is eruptible or not.
+
+
+<span style="font-size: 0.5em;"></span>
+
+### Magma Ascent Balance
+
+> The rise of magma depends on the competition between buoyancy (driving force from density contrasts) and viscosity/mechanical resistance (resisting force), modulated by crustal stress and plate geometry.
+
+## Summary
+
+<span style="font-size: 0.5em;"></span>
+
+### Plate Tectonics as primary driver:
+
+> Plate motion, driven primarily by slab pull, controls where and how magma forms globally by modulating pressure, temperature, and stress in the crust and mantle.
+
+<span style="font-size: 0.5em;"></span>
+
+### Mid-Ocean Ridge Volcanism
+
+> The largest volcanic features on Earth (65,000 km), mid-ocean ridges continuously produce magma via decompression melting as plates diverge.
+
+<span style="font-size: 0.5em;"></span>
+
+### Subduction Zone Volcanism
+
+> Subduction generates volcanoes through hydration of the descending slab and decompression melting in the mantle wedge above.
+
+<span style="font-size: 0.5em;"></span>
+
+### Intraplate Volcanism 
+
+> Intraplate volcanism is complex and reflects diverse processes (e.g.,  plume activity, lithospheric thinning, and astenospheric flow).
+
+
+
 # Exercise {background-color="#2F4647"}
 
 
-## Final exercise
+## Outline
 
-- Some partial melting has created a batch of magma in the astenosphere
-- By small groups, try and identify the processes that [drive]{.alert} / [resist]{.alert} the magma to rise to the surface
+:::: {.columns}
+::: {.column width="60%"}
+
+- Some partial melting has created a batch of magma at depth
+
+::: {.fragment }
+
+**Aim**:
+
+- Identify **processes**/**properties** that [drive]{.alert}/[resist]{.alert} the magma to rise to the surface
+  - [Intrinsic]{.alert} → magma-related
+  - [Extrinsic]{.alert} → host rock-related
+
+:::
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="35%" .img-up-75}
+
+![](img/class3/volcano_section_luca.png){.img-up-75}
+
+:::
+::::
+
+---
+
+## Intrinsic parameters
+
+:::: {.columns}
+::: {.column width="60%"}
+
+- **Magma = melt + crystals + volatiles**
+- At depth:
+  - Volatiles = dissolved
+  - Crystals = absent/small
+
+::: {.fragment }
+- **How will these phase change with:**
+  - Time?
+  - Depth?
+  - Temperature?
+:::
+
+::: {.fragment }
+- **What [properties]{.alert} do these phases control?**
+:::
+
+:::
+
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="35%" .img-up-75}
+
+![](img/class3/volcano_section_luca.png){.img-up-75}
+
+:::
+::::
+
+---
+
+
+## Extrinsic parameters
+
+:::: {.columns}
+::: {.column width="60%"}
+
+- **Thermal** gradient
+- **Pressure** gradient
+- **Behaviour** → ductile vs brittle
+- **Heterogeneities** 
+  - Composition
+  - Density
+  - ...
+- **Stresses** → geodynamics
+- **Mature**/**immature** systems
+:::
+
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="35%" .img-up-75}
+
+![](img/class3/volcano_section_luca.png){.img-up-75}
+
+:::
+::::
+
+---
+
+
+## Questions
+
+:::: {.columns}
+::: {.column width="60%"}
+
+1. What allows [melt]{.alert} to escape the deep reservoir?
+2. What allows/controls alert [melt ascent]{.alert}?
+3. What controls whether melt with [rise]{.alert}, [stop]{.alert}, create a [new reservoir]{.alert}?
+4. What controls [melt evolution]{.alert} in shallow storage?
+5. What causes magma to [reach the surface]{.alert}?
+6. What controls [explosive]{.alert} vs [effusive]{.alert} eruptions?
+
+:::
+
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="35%" .img-up-75}
+
+![](img/class3/volcano_section_luca.png){.img-up-75}
+
+:::
+::::
+
+
+
+
+
+
+<!-- 
 - Start with intuition: *"One is lighter than the other"*
 - Formulate a physical assumption: *"There must be a pressure gradient"*
 
@@ -1171,9 +1481,11 @@ There are four main large-scale magmatic processes.
 2. how the gas can escape out of the foamy magma, which brought forth the concept of outgassing.
 3. how the geometry of the volcanic conduit influences magma ascent, which involves the characterization of the various plumbing systems feeding volcanoes.
 4. interactions between the magma-filled conduit and the rest of the volcanic edifice.
+ -->
 
+# References {background-color="#2F4647"}
 
-## References
+## Bibliography
 
 ::: {#refs}
 :::

@@ -528,3 +528,34 @@ span[data-code-cell] {
 .reveal section.no-title h3 {
   display: none !important;
 }
+
+
+
+/* Force each r-stack layer to align its contents to the top-left */
+.reveal .stack-top > * {
+  inset: 0 !important;               /* fill the stack box */
+  display: flex !important;
+  align-items: flex-start !important; /* TOP */
+  justify-content: center !important; /* LEFT (change if you want centered horizontally) */
+  transform: none !important;         /* kill any centering transforms */
+}
+
+/* Quarto often wraps images in p/figure with margins */
+.reveal .stack-top > * > p,
+.reveal .stack-top > * > figure {
+  margin: 0 !important;
+}
+
+/* Keep different-height images from “jumping”: constrain height but keep top aligned */
+.reveal .stack-top img {
+  margin: 0 !important;
+  max-height: 70vh;   /* tweak: 60–80vh depending on your header */
+  width: auto;
+  height: auto;
+  display: block;
+}
+
+.reveal .stack-top figcaption {
+  position: static !important;
+}
+

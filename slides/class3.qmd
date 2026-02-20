@@ -12,6 +12,8 @@ date: "March 2, 2026"
 
 ## Last week on...
 
+We developed an [intuition]{.alert} about factors controlling generation and transport of magma...
+
 - [ ] **Intrinsic characteristics of the magma**
     - Density, rheology (→viscosity), compressibility
     - f(chemical composition, dissolved/exsolved gas content, temperature, crystallinity)<sub>x,y,z,t</sub>
@@ -20,6 +22,11 @@ date: "March 2, 2026"
     - Pre-existing weaknesses and structures in the crust
 
 
+## Today's objectives
+
+
+- Review the concept of [viscosity]{.alert} and [density]{.alert} how they affect **rheology** and, in turn, understand their roles in magma [generation]{.alert} and [transportation]{.alert}
+- Review the [main mechanisms]{.alert} for [magma transportation]{.alert} and [storage]{.alert} at **depth**
 
 ## Magma phases
 
@@ -278,6 +285,23 @@ More network formers → more connectivity → ore BO → higher viscosity
 
 
 ---
+
+## Ranges of viscosity
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class3/viscosity_ranges.png)
+:::
+
+::: {.notes}
+
+- Viscosity implies **fluid**
+- Some solid behave like plastic at high deformation rates and as viscous fluids at low deformation rates
+
+**Idea for next year**: Add pictures (e.g. illustrating rhyolitic lava flow vs spine)
+
+:::
+
+
 
 ## Viscosity: behaviours
 
@@ -552,24 +576,25 @@ Silicate melts are [10–20% less dense]{.alert} than the compositionally equiva
 ---
 
 
-## Is density contrast all we need?
+## Rayleigh-Taylor instabilities  {.no-title}
 
 :::: {.columns}
-::: {.column width="48%"}
+::: {.column .img-up-75 width="48%"}
 ```{=html}
-<video autoplay loop muted playsinline preload="auto" style="width:90%; height:auto;">
-  <source src="videos/class3/lavalamp.mov" type="video/mp4">
+<video autoplay loop muted playsinline preload="auto" style="width:90%; height:auto;" >
+  <source src="videos/class3/rayleigh-taylor.mp4" type="video/mp4">
 </video>
 ```
 :::
 ::: {.column width="4%"}
 :::
-::: {.column width="48%"}
+::: {.column .img-up-75 width="48%"}
 
-::: {.fragment }
-![Photo: H. Zell](img/class3/taburiente.jpg){width=75%}
-:::
-
+```{=html}
+<video autoplay loop muted playsinline preload="auto" style="width:90%; height:auto;">
+  <source src="videos/class3/lavalamp.mp4" type="video/mp4">
+</video>
+```
 :::
 ::::
 
@@ -581,7 +606,9 @@ Silicate melts are [10–20% less dense]{.alert} than the compositionally equiva
 
 
 
-# Ascent and storage {background-color="#2F4647"}
+# Magma ascent I: [Ductile]{.alert} {background-color="#2F4647"}
+
+
 
 ## Melting the source
 
@@ -604,94 +631,6 @@ Silicate melts are [10–20% less dense]{.alert} than the compositionally equiva
 
 ---
 
-## From rock to magma
-
-:::: {.columns }
-::: {.column width="66%"}
-
-**[Rock]{.alert}**:
-
-- [Subsolidus]{.alert}: No melt
-- [Supersolidus]{.alert}: Unconnected melt pockets
-
-::: {.fragment }
-
-**Melt connectivity transition**:
-
-- Gabbro: ~ 1% melt
-- Granite: ~7% melt
-
-:::
-
-:::
-
-::: {.column width="33%"}
-
-![Subsolidus rock](img/class3/sparks_mush-04.png)
-
-![[Supersolidus rock, after @Sparks2019]{.img-up-50}](img/class3/sparks_mush-05.png){.img-up-50}
-
-:::
-::::
-
----
-
-## From rock to magma
-
-:::: {.columns }
-::: {.column width="66%"}
-
-**Rock** → **[Mush]{.alert}**: 
-
-- Large reduction in [effective viscosity]{.alert} and [strength]{.alert}
-- Rheology controlled by [crystalline network]{.alert}
-
-::: {.fragment }
-
-**Mush-magma transition**:
-
-- Typically 30–50% melt
-- Depends on crystal size distribution and shape, and shear rate
-
-
-:::
-
-:::
-
-::: {.column width="33%"}
-
-![Melt-poor mush](img/class3/sparks_mush-06.png)
-
-![[Melt-rich mush, after @Sparks2019]{.img-up-50}](img/class3/sparks_mush-07.png){.img-up-50}
-
-:::
-::::
-
----
-
-
-## From rock to magma
-
-:::: {.columns }
-::: {.column width="66%"}
-
-**Mush** → **[Magma]{.alert}**: Large reduction in [effective viscosity]{.alert} and [strength]{.alert}
-
-- Rheology controlled by [melt]{.alert}
-
-
-:::
-
-::: {.column width="33%"}
-
-![Crystal-poor magma](img/class3/sparks_mush-08.png)
-
-![[Crystal-rich magma, after @Sparks2019]{.img-up-50}](img/class3/sparks_mush-09.png){.img-up-50}
-
-:::
-::::
-
----
 
 ## Host rock properties
 
@@ -713,13 +652,66 @@ Relationship between [melt]{.alert} and [host rock]{.alert} properties control *
 
 :::
 
+## Diapir
 
-## Ascent regimes: Diapir
+:::: {.columns}
+::: {.column width="48%"}
+
+- Sufficient accumulation of **melt** + **ductile** host → [buoyant diapir]{.alert}
+- 3 phases: [initiation]{.alert}, [rise]{.alert}, [emplacement]{.alert}
+- Different sizes:
+  - Mantle hot spot: ~400 km
+  - Subduction zone: ~5 km
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![@acocella2021volcano](img/class3/acocella_diapir_0.png)
+:::
+::::
+
+
+## Diapir rise
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- Rise → make space by return flow → plastic / creep
+- Heat conducted from diapir to host rock
+  - Increase $\eta$ host rock
+  - Decrease $\eta$ intrusion
+- $\eta$ host rock increases towards surface as host rock cools
+- Base of the continental crust → most plumes halt
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![@acocella2021volcano](img/class3/acocella_diapir.png)
+:::
+::::
+
+
+::: {.notes}
+
+From @parfitt2008fundamentals
+
+
+Melt → buoyancy → make space by flowing around → plastic / creep
+- Heat conducted from diapir to host rock
+  - Lower its viscosity → increasingly significant as the diapir rises as host rock cools
+
+
+:::
+
+
+---
+
+## Diapir: Simple model
 
 :::: {.columns}
 ::: {.column width="70%"}
-
-Sufficient accumulation of **melt** + **ductile** host → [buoyant diapir]{.alert}
 
 - Driving force = [buoyancy]{.alert}
 
@@ -741,7 +733,7 @@ $D = 4\pi\eta R U$
 - **Diapir rise speed**
   
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center" .img-up-50}
-$U = \frac{R^2 g \Delta\rho}{3\eta}$
+$U = \frac{R^2 g \Delta\rho}{3\eta_{host}}$
 :::
 :::
 
@@ -754,16 +746,688 @@ $U = \frac{R^2 g \Delta\rho}{3\eta}$
 ::::
 
 
+::: {.notes}
+
+Simple model based on Stokes' law
+
+- **Driver** → Radius Density contrast
+- **Resistance** → Viscosity of host rock
+
+→ Ignoring exchanges of heat, evolution of viscosity etc
+
+:::
+
+--- 
+
+## Question 1 {background-color="#2F4647" .no-title .center}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center; font-size: 2em;"}
+**[What will stop the rise?]{.alert}**
+:::
+
+
+
+## Diapir emplacement → [Lateral spreading]{.alert}
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {style="font-size: 0.8em;" }
+Option 1: **Neutral buoyancy**
+
+- [Differentiation?]{.alert}
+:::
+
+
+::: {.fragment  style="font-size: 0.8em;"}
+Option 2: **Host rock stronger than buoyancy**
+
+- Rheology → composition, temperature, strain rate
+- = T°C + $\dot{\gamma}$ ↑ [or]{.alert} T°C ↓ + = $\dot{\gamma}$
+  - Ductile → brittle
+- Stall or initiate [fracturing]{.alert}
+:::
+
+::: {.fragment style="font-size: 0.8em;" }
+Option 3: **Change in stress field**
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![@acocella2021volcano](img/class3/acocella_lnb.png)
+:::
+::::
+
+::: {.notes}
+
+- Reminder: Base of the continental crust → most plumes halt
+- Lateral spreading → controlled by the still positively buoyant part + tail
+
+- LNB: Depends on diapir composition
+  - **Mantle plume:** Base of lithosphere
+  - **Mafic**: Moho
+  - **Graint**: Mid crust
+
+- Large diapirs might melt the crust through heat transfer → e.g. create a secondary rhyolite diapir rising through the shallow crust above
+  - If sufficient supply, plume will flatten and increase strain rate
+- Emplacement → onset of crystallisation → **differentiation** → generation of lighter melt
+
+:::
+
 ---
 
-## Diapir
+## Limitations
 
-Melt → buoyancy → make space by flowing around → plastic / creep
-- Heat conducted from diapir to host rock
-  - Lower its viscosity → increasingly significant as the diapir rises as host rock cools
+:::: {.columns}
+::: {.column width="50%"}
+
+- Very popular (because simple?) until the 90's
+- [But]{.alert}: **field relationships** →
+
+::: {.fragment data-fragment-index="1"}
+- [Buoyancy forces]{.alert} → often **not enough strain** to penetrate [ductile-brittle boundary]{.alert}
+:::
+
+::: {.fragment data-fragment-index="2"}
+- Criteria for onset of [hydraulic fracturation]{.alert} → **dykes**
+:::
+
+:::
+
+::: {.column width="50%"}
 
 
-## References
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Roque de los Muchachos, © H. Zell](img/class3/taburiente.jpg)
+:::
+
+::: {.fragment .fade-in-then-out .img-up-75 data-fragment-index="1"}
+![@acocella2021volcano](img/class3/acocella_dyke_init1.png)
+:::
+
+::: {.fragment .img-up-75 data-fragment-index="2"}
+![@acocella2021volcano](img/class3/acocella_dyke_init2.png)
+:::
+
+
+
+:::
+
+:::
+::::
+
+::: {.notes}
+
+> Diapirs may be a viable means for the rise of magma in the crust although, because of the limitations discussed in the previous section, **they are likely not the predominant mode, especially at shallow levels**
+
+- First chart: red = buoyancy of a plume coming from the Moho
+
+:::
+
+# Magma ascent II: [Brittle]{.alert} {background-color="#2F4647"}
+
+## Shallow intrusions
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class3/intrusions.png){.img-up-50}
+:::
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center" .img-up-50}
+
+**→ Ratio of [intruded]{.alert}/[extruded]{.alert} magma = [3]{.alert} to [10]{.alert}**
+
+
+:::
+
+::: {.notes}
+
+- Not such a great sketch → forget about batholith / laccolith
+- Focus on dike and sill → **transfer of magma**
+- Dikes: Fissures, feeders at edifice
+:::
+
+
+
+## Dikes
+
+:::: {.columns}
+::: {.column width="60%"}
+
+- **Magma-filled fractures** → 
+  - [thinner]{.alert} than [length]{.alert}/[width]{.alert}
+
+
+::: {.fragment data-fragment-index="1"}
+- **Transfer of magma** at any crustal level
+  - Diapir/deep reservoir to shallow magma chamber
+  - Magma chamber → surface
+:::
+
+::: {.fragment data-fragment-index="2"}
+- **Propagation**
+  - [Vertical]{.alert} → rise of magma
+  - [Lateral]{.alert} → distal eruptions
+:::
+
+
+
+<!-- - Dikes can propagate independently of pre-existing fractures
+  - Typically perpendicular to $\sigma_3$, don't follow faults → which accomodate shear → Fig 3.10 -->
+
+
+:::
+
+::: {.column width="40%"}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Dike / Ruapehu volcano, NZ](img/class3/dyke.jpeg)
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![@Caricchi2021](img/class3/volcano_section_luca.png)
+:::
+
+::: {.fragment data-fragment-index="2"}
+![@Gudmundsson2025](img/class3/gudmunsson_dike.png)
+:::
+:::
+
+:::
+::::
+
+::: {.notes}
+
+- thickness is on the order of metres, typical length and width is on the order of kilometres
+- Lateral propagation, transferring magma away for tens of kilometres and eventually feeding distal eruptions outside volcanoes
+
+:::
+
+
+## Sills
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- [(Sub-)horizontal]{.alert} emplacement → sufficient magmatic pressure
+
+
+
+::: {.fragment data-fragment-index="1"}
+- Dominantly controlled by [substrate anisotropies]{.alert}
+- Sometime stress (→ thrust)
+
+:::
+
+::: {.fragment data-fragment-index="2"}
+- ... can lead to [magma chamber]{.alert} formations
+:::
+
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack .stack-top}
+
+
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![@SCHOFIELD2021313](img/class3/sill.png)
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![@acocella2021volcano](img/class3/sill_morpho.png)
+:::
+
+::: {.fragment data-fragment-index="2"}
+![@Gudmundsson2020](img/class3/gudmundsson_chamber.png)
+:::
+::: 
+
+
+
+
+
+:::
+::::
+
+::: {.notes}
+
+Modeling by Annen (2009) suggests that magma intrusion rates must exceed **10–3 km3/yr** to allow magma chambers to form.
+
+thrust → chevauchement
+stike slip → décrochante
+
+:::
+
+
+## Relationship to stress
+
+- Dikes/sills can propagate [independently]{.alert} of pre-existing fractures
+- Typically perpendicular to [$\sigma_3$]{.alert} → **extensional**
+- Don't follow faults → which accommodate shear
+
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![@acocella2021volcano](img/class3/acocella_stress.png)
+:::
+
+::: {.notes}
+
+From @Gudmundsson2020
+
+- many have suggested that some magma-driven fractures are **shear fractures**, particularly inclined (cone) sheets.
+- 90% of all sheet-like intrusions are extension fractures
+
+:::
+
+
+## Dike propagation
+
+:::: {.columns}
+::: {.column width="70%"}
+
+- Dike thickening → Elastic
+- Tip fracturation → Brittle
+
+::: {.fragment }
+- [Crack-tip stress intensity]{.alert} $K$ vs [rock fracture toughness]{.alert} $Kc$
+  - $K$ → dynamic conditions within dike
+  - $K_c$ → experiment
+:::
+
+::: {.fragment }
+- $K ≥ K_c$ → propagation  
+- $K < K_c$ → slow propagation possible → chemical corrosion at tip
+
+:::
+
+
+:::
+
+::: {.column width="30%" .img-up-50}
+![From E. Rivalta](img/class3/rivalta.png)
+:::
+::::
+
+
+::: {.notes}
+
+- Dike is modelled as an *elastic body*, tip as a brittle fracturation
+- Dikes focus the forces required for magma ascent at their tips, tensile strength 100-10'000 times greater than those of country rocks
+
+- $K = P_e\sqrt{L}$ where, $P_e$ is excess magma pressure (→ buoyancy) and $L$ dike (half) length
+
+:::
+
+---
+
+
+
+## Dike dynamics
+
+
+:::: {.columns}
+::: {.column width="43%"}
+
+
+::: {style="font-size: 0.8em;"}
+- [Internal]{.alert}: Magma-related
+- [External]{.alert}: host rock-related
+- [Interactions]{.alert}: $\Delta\rho$
+:::
+
+::: {.fragment }
+::: {style="font-size: 0.8em;"}
+- Magma injection $P_0$ 
+- Magma pressure $P_{mag}$
+- Magma excess pressure <br> $P_e = P_{mag}-\sigma_n$
+:::
+:::
+
+
+::: {.fragment }
+::: {style="font-size: 0.8em;"}
+
+- Total magma overpressure <br> $\Delta P_m = P_e + (\rho_r - \rho_m)gh + \Delta\sigma$
+- $\Delta P_m \geq \sigma_n + \sigma_c$ → **[Rupture]{.alert}**
+
+:::
+:::
+
+::: {.fragment }
+::: {style="font-size: 0.8em;"}
+
+- [Tip]{.alert} → Pressure decrease 
+- [Suction]{.alert} pressure $P_{suc} = P_{tip}-\sigma_n$
+
+:::
+:::
+
+
+:::
+
+::: {.column width="57%"}
+
+![](img/class3/dike.png)
+
+:::
+::::
+
+::: {.notes}
+
+(a) “Internal” loading (magma-related), as increasing the magmatic excess pressure, for example by adding magma or exsolving gases. (b) “External” loading (country rock-related), as increasing the deviatoric stress by decreasing the r3 component, as for example under extension. (c) The interaction between internal and external factors (the density difference, or buoyancy), as injecting lighter magma in denser crustal rocks.
+
+
+
+- From magma reservoir → overpressure + wall imperfection → initiate dike
+- $\Delta\sigma$ = difference between vertical and regional stress 
+
+- Tip = **Volatile exolution** → seismicity
+
+:::
+
+---
+
+## Dike maturation
+
+:::: {.columns}
+::: {.column width="43%"}
+
+
+
+::: {style="font-size: 0.8em;"}
+**Dike [widening]{.alert}**
+
+- Early stage → [widening]{.alert}
+- [Elastic]{.alert} + [buoyancy]{.alert} pressures control **final width**
+- After: lengthen at a rate governed by a balance between [viscosity]{.alert} and [buoyancy]{.alert}
+
+:::
+
+
+
+::: {.fragment }
+::: {style="font-size: 0.8em;"}
+
+**Dike [elongation]{.alert}**
+
+- $\Delta P_m$ increases with $L$
+- With increasing $L$:
+  - $(\rho_r - \rho_m)gh \geq P_e$
+  - [Buoyancy]{.alert} as main driver
+
+:::
+:::
+
+
+:::
+
+::: {.column width="57%"}
+
+![](img/class3/dike.png)
+
+:::
+::::
+
+::: {.notes}
+
+(a) “Internal” loading (magma-related), as increasing the magmatic excess pressure, for example by adding magma or exsolving gases. (b) “External” loading (country rock-related), as increasing the deviatoric stress by decreasing the r3 component, as for example under extension. (c) The interaction between internal and external factors (the density difference, or buoyancy), as injecting lighter magma in denser crustal rocks.
+
+
+- From magma reservoir → overpressure + wall imperfection → initiate dike
+- $\Delta\sigma$ = difference between vertical and regional stress 
+
+
+:::
+
+---
+
+
+## Orientation: [substrate]{.alert}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class3/dike_scenario.png)
+
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class3/dike_deflection.png)
+
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="2"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: A Gudmundsson](img/class3/dike_tom.png){width=80%}
+
+:::
+:::
+
+::: {.fragment data-fragment-index="3"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class3/accocella_dike_chamber.png){width=80%}
+
+:::
+:::
+
+
+
+:::
+
+
+::: {.notes}
+
+$\nu$: Poisson's ratio measures the deformation in material in a direction perpendicular to the direction of the applied force. Essentially Poisson's ratio is one measure of a rock's strength
+
+
+
+:::
+
+
+---
+
+
+## Orientation: [regional]{.alert} stress
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: IMO](img/class3/reykjanes.png)
+
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: IMO](img/class3/reykjanes_map.jpg)
+
+:::
+:::
+
+
+::: {.fragment .fade-in-then-out data-fragment-index="2"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: USGS/HVO](img/class3/lerz2.jpg)
+
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="3"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: USGS/HVO](img/class3/lerz.jpg)
+
+:::
+:::
+
+::: {.fragment data-fragment-index="4"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: USGS](img/class3/kilauea.png)
+
+:::
+:::
+
+:::
+
+
+::: {.notes}
+
+Fissure swarms → flat → no deflection
+
+:::
+
+
+## Orientation: [edifice]{.alert} stress
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+- **Large edifices** attract dikes
+- Affect tip morphology
+- Balance between [buoyancy]{.alert} and [stress]{.alert}
+- [Halt]{.alert} or [deflection]{.alert}
+
+![© E. Rivalta](img/class3/rivalta_edifice.png)
+
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@Aksit2025](img/class3/aksit2025.png)
+:::
+
+
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+```{=html}
+<video autoplay loop muted playsinline preload="auto" style="width:100%; height:auto;">
+  <source src="videos/class3/gelatin.mp4" type="video/mp4">
+</video>
+```
+:::
+
+::: {.fragment data-fragment-index="1"}
+![](img/class3/edifice.png)
+:::
+
+
+:::
+
+
+:::
+::::
+
+
+::: {.notes}
+
+competing forces between regional and edifice
+
+:::
+
+
+## Dike halt
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- Decreasing/limited [magma supply]{.alert}
+- Heterogeneities
+  - Rigid layer
+  - Low-density layer
+- Stress > buoyancy
+  - e.g. large edifice
+- Thermal death → [cooling]{.alert}
+- Viscous death → [crystallisation]{.alert}
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![@acocella2021volcano](img/class3/acocella_dike_stop.png){width=80%}
+
+:::
+::::
+
+
+## Summary: Intrusion morphology
+
+
+:::: {.columns}
+::: {.column width="56%"}
+
+**Intrusion morphology**
+
+![](img/class3/acocella_intrusion_morpho.png)
+
+
+:::
+::: {.column width="4%"}
+::: 
+
+::: {.column width="40%"}
+
+::: {.fragment }
+**Dike morphology**
+
+![](img/class3/acocella_dike_morpho.png)
+
+:::
+
+:::
+::::
+
+::: {.notes}
+- Magma viscosity
+  - Low (Mafic): form and grow, relatively thin
+  - High (Felsic): tend to die sooner (temperature, viscosity), but form thicker dikes
+- control of buoyancy on the shape
+
+:::
+
+
+
+# References {background-color="#2F4647"}
+
+## Bibliography
 
 ::: {#refs}
 ::: 
