@@ -1,0 +1,1433 @@
+---
+title: "Melt properties at depth"
+subtitle: "Class 3 - Controls on magma generation and propagation"
+date: "March 2, 2026"
+
+
+# suppress-bibliography: true
+--- 
+
+
+
+
+## Last week on...
+
+We developed an [intuition]{.alert} about factors controlling generation and transport of magma...
+
+- [ ] **Intrinsic characteristics of the magma**
+    - Density, rheology (→viscosity), compressibility
+    - f(chemical composition, dissolved/exsolved gas content, temperature, crystallinity)<sub>x,y,z,t</sub>
+- [ ] **Extrinsic parameters** 
+    - Density, strength, and stress state of the surrounding crust
+    - Pre-existing weaknesses and structures in the crust
+
+
+## Today's objectives
+
+
+- Review the concept of [viscosity]{.alert} and [density]{.alert} how they affect **rheology** and, in turn, understand their roles in magma [generation]{.alert} and [transportation]{.alert}
+- Review the [main mechanisms]{.alert} for [magma transportation]{.alert} and [storage]{.alert} at **depth**
+
+## Magma phases
+
+:::: {.columns}
+::: {.column width="60%"}
+
+::: {.r-stack}
+::: {.fragment .fade-out data-fragment-index="1"}
+![](img/class3/Melt_0.png)
+:::
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![](img/class3/Melt_1.png)
+:::
+::: {.fragment .fade-in-then-out data-fragment-index="2"}
+![](img/class3/Melt_2.png)
+:::
+:::
+
+:::
+
+::: {.column width="40%"}
+
+::: {.fragmentdata-fragment-index="1"}
+
+**Three phases**
+
+- **Melt** → [liquid]{.alert}
+- **Crystals** → [solid]{.alert}
+- **Bubbles** → [gas]{.alert}
+:::
+
+::: {.fragment data-fragment-index="2"}
+**Today**: [Deep]{.alert} rather than [shallow]{.alert} processes
+
+- We assume that volatiles (→[gas]{.alert}) are **dissolved** 
+
+
+:::
+
+:::
+::::
+
+
+
+## Magma composition: major elements
+
+<span style="font-size: 0.5em;"></span>
+
+::: {style="font-size: 0.8em;"}
+
+| Oxide        | Peridotite | Basalt | Andesite | Rhyolite |
+|------------------------|--------------------------------|-----------------------------|-----------------------------|------------------------------|
+| SiO₂         | 42.26      | 49.2    | 57.94    | 72.82    |
+| TiO₂         | 0.63       | 1.84    | 0.87     | 0.28     |
+| Al₂O₃        | 4.23       | 15.74   | 17.02    | 13.27    |
+| FeO   | 10.28      | 11.01   | 6.98     | 2.62     |
+| MgO          | 31.24      | 6.73    | 3.33     | 0.39     |
+| CaO          | 5.05       | 9.47    | 6.79     | 1.14     |
+| Na₂O         | 0.49       | 2.91    | 3.48     | 3.55     |
+| K₂O          | 0.34       | 1.10    | 1.62     | 4.30     |
+| H₂O          | 4.22       | 1.37    | 1.17     | 1.31     |
+| P₂O₅         | 0.10       | 0.35    | 0.21     | 0.07     |
+| **Total**    | **98.84**  | **99.72** | **99.41** | **99.76** |
+
+<span style="font-size: 0.5em;"></span>
+
+- Usually [homogeneous]{.alert} in primary melts
+- Useful for [fractionate crystallisation]{.alert}, less so to identify magma sources/processes
+  - Minor / trace elements, isotopes
+  
+:::
+
+
+
+::: {.notes}
+- Elements majeurs → généralement homogènes dans les liquides primaires
+- Utiles pour etudier la cristallisation fractionnée 
+- Peu utiles pour identifier les processus au niveau de la source des magmas
+:::
+
+
+
+
+
+
+# Viscosity {background-color="#2F4647"}
+
+
+## Silica melts
+
+:::: {.columns}
+::: {.column width=33%}
+### Solid silica
+
+![](img/class3/silica_si_solid.png)
+:::
+::: {.column width=33%}
+::: {.fragment }
+### Liquid silica
+
+![](img/class3/silica_si_liquid.png)
+:::
+:::
+::: {.column width=33%}
+::: {.fragment }
+### Liquid melt
+
+![](img/class3/silica_melt.png)
+:::
+:::
+::::
+
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class3/silica_legend.png)
+:::
+
+
+
+::: {.notes}
+
+**SiO₂ melt:**
+Structure = a fully polymerized 3D network of SiO₄ tetrahedra
+Tetrahedra are linked by bridging oxygens (BO)
+No free oxygens, no charge-balancing cations → very high viscosity 
+
+**Network forming ions (Si⁴⁺, Al³⁺)**
+Occupy tetrahedral sites
+Create or extend the polymerized network
+Increase the number of bridging oxygens
+More network formers → more connectivity → ore BO → higher viscosity
+
+**Network-modifying ions** (Na⁺, K⁺, Ca²⁺, Mg²⁺, Fe²⁺)
+
+
+:::
+
+
+--- 
+
+## Silica melts: components
+
+:::: {.columns}
+
+::: {.column width=66%}
+
+**Melt**
+
+- Positive cations → [T]{.alert} and [NC]{.alert}
+- Negative anions → [BO]{.alert} and [NBO]{.alert}
+
+::: {.fragment }
+- Network forming → [T]{.alert} and [BO]{.alert}
+- Network breaking → [NC]{.alert} and [NBO]{.alert}
+:::
+
+::: {.fragment }
+- **Polymerisation** → [NBO/T]{.alert}
+:::
+:::
+
+::: {.column width=33%}
+### Liquid melt
+
+![](img/class3/silica_melt.png)
+:::
+::::
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class3/silica_legend.png)
+:::
+
+---
+
+## Silica melts: NBO/T
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class3/Fractional_crystallization.svg.png)
+:::
+:::
+
+::: {.fragment data-fragment-index="1"}
+
+
+**Which melt is more [viscous]{.alert}?**
+
+:::: {.columns}
+::: {.column width="45%"}
+![](img/class3/nbo-t.png){.img-up-55 width=100%}
+:::
+
+::: {.column width="55%"}
+![](img/class3/tas.png){.img-up-55 width=100%}
+:::
+::::
+:::
+:::
+
+---
+
+
+## What is viscosity?
+
+::: {.r-stack .img-up-50}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class3/viscosity_1.png)
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class3/viscosity_2.png)
+:::
+:::
+
+::: {.fragment .fade-in data-fragment-index="2"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class3/viscosity_3.png)
+:::
+:::
+
+:::
+
+
+::: {.img-up-75}
+
+- (*Dynamic*) **Viscosity** ($\eta$) = internal [resistance]{.alert} of a fluid to [flow]{.alert}
+
+::: {.fragment data-fragment-index="1"}
+
+- Connects **stress** to **shear rate**
+  - [Shear stress]{.alert} ($\tau$): force ∥ to a surface per unit area $[ML^{-1}T^{-2}]$
+  - [Shear rate]{.alert}: velocity gradient ⟂ to flow direction ($\dot{\gamma}$): $[T^{-1}]$
+
+:::
+:::
+
+::: {.notes}
+
+- **Dynamic viscosity**: force required to move a fluid → “How hard is it to deform this stuff?”
+  - Shear resistance
+- **Kinematic viscosity** [m$2s{-1}$]: speed of flow relative to its density. → “How fast does motion spread through it?”
+  - Momentum diffusivity
+  - Re number (denominator)
+- $\nu=\frac{\eta}{\rho}$
+
+
+
+:::
+
+
+
+---
+
+## Ranges of viscosity
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class3/viscosity_ranges.png)
+:::
+
+::: {.notes}
+
+- Viscosity implies **fluid**
+- Some solid behave like plastic at high deformation rates and as viscous fluids at low deformation rates
+
+**Idea for next year**: Add pictures (e.g. illustrating rhyolitic lava flow vs spine)
+
+:::
+
+
+
+## Viscosity: behaviours
+
+:::: {.columns}
+::: {.column width="33%"}
+
+![](img/class3/viscosity_4.png)
+
+:::
+::: {.column width="33%"}
+
+::: {.fragment data-fragment-index="1"}
+![](img/class3/viscosity_5.png)
+:::
+
+:::
+::: {.column width="33%"}
+::: {.fragment data-fragment-index="2"}
+![](img/class3/viscosity_6.png)
+:::
+:::
+::::
+
+**Dynamic viscosity** → $\eta = \frac{\tau}{\dot{\gamma}}$
+
+- **Newtonian**: Linear relationship between [shear stress]{.alert} and [shear rate]{.alert}
+
+::: {.fragment data-fragment-index="1"}
+- **Non-newtonian**: [shear rate]{.alert} depends on [shear stress]{.alert}
+:::
+
+::: {.fragment data-fragment-index="2"}
+- **Bigham**: Have a [yield strength]{.alert} → minimum force to apply before flow
+:::
+
+## Viscosity: impact of [temperature]{.alert}
+
+:::: {.columns}
+::: {.column width="48%"}
+
+![@LESHER2015113](img/class3/lesher_spera_encyclopedia-02.png){width=85%}
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack}
+
+<!-- ::: {.fragment .fade-out data-fragment-index="1"}
+![@Giordano2008](img/class3/giordano-01.png)
+::: -->
+
+::: {.fragment data-fragment-index="1"}
+![@Giordano2008](img/class3/arrhenian.png){width=85%}
+:::
+
+:::
+:::
+::::
+
+::: {.img-up-05 style="font-size: 0.8em;"}
+- [Temperature]{.alert} affects [viscosity]{.alert} → **10 orders of magnitude!**
+- [Arrhenian]{.alert} (or Arrhenius) behaviour
+:::
+
+
+::: {.notes}
+- **Arrhenian strong**: linear (on a log plot) dependency of $\eta$ to temperature
+  - High silica
+- **Non arrhenian fragile**: Point in temperature where $\eta$ increases faster
+  - Low silica
+
+:::
+
+
+## Viscosity: impact of [water content]{.alert}
+
+
+:::: {.columns}
+::: {.column width="48%"}
+
+![@LESHER2015113](img/class3/lesher_spera_encyclopedia-01.png){width=85%}
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![@Giordano2008](img/class3/giordano-02.png)
+
+:::
+::::
+
+::: {.img-up-50 style="font-size: 0.8em;"}
+- $H_2O$ → network modifier → [depolymerisation]{.alert} 
+- Rhyolite: 2 wt% $H_2O$ lowers melt viscosity by a [factor $10^5$]{.alert}
+- Basalts: less effect → fewer bridging oxygens
+:::
+
+
+
+
+## Viscosity: impact of [crystals]{.alert}
+
+:::: {.columns}
+::: {.column width="48%"}
+
+![@Frontoni2022](img/class3/frontoni.png){width=85%}
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+
+
+::: {.fragment data-fragment-index="1"}
+![@Laumonier2014](img/class3/laumonier_crystal.png){width=95%}
+:::
+
+
+:::
+::::
+
+::: {.img-up-50 style="font-size: 0.8em;"}
+- Both **crystal** [fraction]{.alert} and [shape]{.alert} affect viscosity
+- $\Phi_c$: **Critical value** → particles start to interact → [yield strength]{.alert}
+- $\Phi_m$: **Maximum packing** → hyper-concentration → deformation depends on [solid fraction]{.alert}
+
+:::
+
+
+## Viscosity: behaviour?
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+
+![@Frontoni2022](img/class3/frontoni.png){width=85%}
+:::
+
+::: {.fragment data-fragment-index="1"}
+
+```{=html}
+<video autoplay loop muted playsinline preload="auto" style="width:90%; height:auto;">
+  <source src="videos/class3/lava.mp4" type="video/mp4">
+</video>
+```
+
+:::
+:::
+
+:::
+
+::: {.column width="50%"}
+
+![](img/class3/viscosity_full.png){.img-up-75 width=110%}
+
+:::
+::::
+
+
+# Density {background-color="#2F4647"}
+
+
+## Density of melts
+
+- $\rho = \frac{M}{V}\ \left[ ML^{-3} \right]$
+- Depends on [composition]{.alert}, [temperature]{.alert}, [pressure]{.alert}, [H₂O content]{.alert}
+
+:::: {.columns}
+::: {.column width="50%"}
+
+![@LESHER2015113](img/class3/lesher_spera_encyclopedia-03.png){width=90%}
+
+:::
+
+::: {.column width="50%"}
+![@LESHER2015113](img/class3/lesher_spera_encyclopedia-04.png){width=90%}
+:::
+::::
+
+
+---
+
+
+## Estimating density
+
+$\rho = \sum_{i=1}^{N} \frac{X_i M_i}{V_i}$, where:
+
+::: {style="font-size: 0.8em;"}
+- $N$: Total number of oxides in the melt
+- $X_i$: Mole fraction of oxide component $i$ $[]$
+- $M_i$: Molecular mass of oxide $i$ $[g/mol]$
+- $V_i$: Fractional molar volume of oxide $i$ $[m^3/mol]$
+:::
+
+
+<!-- $V_{{melt}}(T, P, X_i)= \sum_i X_i \left[ V_{i,\,1673\,{K},\,1\,{bar}} + \left( \frac{\partial V_i}{\partial T} \right) (T - 1673\,{K}) + \left( \frac{\partial V_i}{\partial P} \right) (P - 1\,{bar}) \right]$ -->
+
+::: {style="font-size: 0.8em;"}
+
+
+\begin{aligned}
+V_{\text{melt}}(T,P,X_i)
+&= \sum_i X_i \Bigg[
+    V_{i,\,1673\,\mathrm{K},\,1\,\mathrm{bar}}
+&& \text{reference partial molar volume} \\
+&\quad + \left( \frac{\partial V_i}{\partial T} \right)_P
+    (T - 1673\,\mathrm{K})
+&& \text{thermal expansion term} \\
+&\quad + \left( \frac{\partial V_i}{\partial P} \right)_T
+    (P - 1\,\mathrm{bar})\Bigg]
+&& \text{compressibility term}
+
+\end{aligned}
+
+
+:::
+
+
+::: {.notes}
+1673 K (≈1400 °C) is commonly used as a reference temperature because:
+It is a typical temperature of basaltic melts
+It approximates upper mantle melting conditions
+Many thermodynamic datasets (e.g., partial molar volumes) are tabulated at 1673 K and 1 bar
+
+:::
+
+---
+
+## Density contrasts
+
+:::: {.columns}
+::: {.column width="48%"}
+In a gravitational field, [density contrasts]{.alert} produce **buoyancy forces**:
+
+- $\rho_{body} > \rho_{env}$: [negative]{.alert}
+- $\rho_{body} < \rho_{env}$: [positive]{.alert}
+
+::: {.fragment data-fragment-index="1"}
+Silicate melts are [10–20% less dense]{.alert} than the compositionally equivalent solids
+:::
+
+
+:::
+
+::: {.column width="52%"}
+
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![](img/class3/buoyancy.png){width=75%}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@Best2002](img/class3/best.png){width=100%}
+:::
+
+:::
+
+
+
+:::
+::::
+
+---
+
+
+## Rayleigh-Taylor instabilities  {.no-title}
+
+:::: {.columns}
+::: {.column .img-up-75 width="48%"}
+```{=html}
+<video autoplay loop muted playsinline preload="auto" style="width:90%; height:auto;" >
+  <source src="videos/class3/rayleigh-taylor.mp4" type="video/mp4">
+</video>
+```
+:::
+::: {.column width="4%"}
+:::
+::: {.column .img-up-75 width="48%"}
+
+```{=html}
+<video autoplay loop muted playsinline preload="auto" style="width:90%; height:auto;">
+  <source src="videos/class3/lavalamp.mp4" type="video/mp4">
+</video>
+```
+:::
+::::
+
+::: {.notes}
+
+- Host rock pressure
+
+:::
+
+
+
+# Magma ascent I: [Ductile]{.alert} {background-color="#2F4647"}
+
+
+
+## Melting the source
+
+:::: {.columns}
+::: {.column width="35%"}
+**Lithostatic pressure**
+![](img/class3/best_forces.png)
+:::
+::: {.column width="40%"}
+**Melt** → [cracks]{.alert}
+![](img/class3/parfitt.png)
+:::
+::: {.column width="25%"}
+**Melt** [segregation]{.alert}
+![](img/class3/parfitt_mush.png)
+:::
+::::
+
+<!-- → **Melt density** << **Host rock** → **[Buoyancy]{.alert}** -->
+
+---
+
+
+## Host rock properties
+
+
+Relationship between [melt]{.alert} and [host rock]{.alert} properties control **ascent dynamics**
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+::: {style="font-size: 0.8em;"}
+
+| Property        | Upper Mantle    | Lower Crust          | Upper Crust            |
+|-----------------|-------------------------------|-------------------------------------|----------------------------------------|
+| [Temperature]{.alert}     | Melt > to ≈ Host                  | Melt > to ≈ Host                       | Melt >> Host (intrusion)               |
+| [Viscosity]{.alert}       | Melt << Host                 | Melt << Host                       | Melt << Host                           |
+| [Density]{.alert}         | Melt < Host                  | Melt ≤ or ≈ Host                   | Melt > Host (mafic) or < (felsic)      |
+| [Buoyancy]{.alert}        | Strongly positive            | Weakly positive / neutral          | Variable (often stress-controlled)     |
+| [Host behavior]{.alert}   | Solid-state creep            | Plastic                       | Brittle fracture / faulting            |
+| [Melt mobility]{.alert}   | Porous flow / channelization | Diapir          | Dyke propagation                       |
+
+:::
+
+## Diapir
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- Sufficient accumulation of **melt** + **ductile** host → [buoyant diapir]{.alert}
+- 3 phases: [initiation]{.alert}, [rise]{.alert}, [emplacement]{.alert}
+- Different sizes:
+  - Mantle hot spot: ~400 km
+  - Subduction zone: ~5 km
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![@acocella2021volcano](img/class3/acocella_diapir_0.png)
+:::
+::::
+
+
+## Diapir rise
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- Rise → make space by return flow → plastic / creep
+- Heat conducted from diapir to host rock
+  - Increase $\eta$ host rock
+  - Decrease $\eta$ intrusion
+- $\eta$ host rock increases towards surface as host rock cools
+- Base of the continental crust → most plumes halt
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![@acocella2021volcano](img/class3/acocella_diapir.png)
+:::
+::::
+
+
+::: {.notes}
+
+From @parfitt2008fundamentals
+
+
+Melt → buoyancy → make space by flowing around → plastic / creep
+- Heat conducted from diapir to host rock
+  - Lower its viscosity → increasingly significant as the diapir rises as host rock cools
+
+
+:::
+
+
+---
+
+## Diapir: Simple model
+
+:::: {.columns}
+::: {.column width="70%"}
+
+- Driving force = [buoyancy]{.alert}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center" .img-up-50}
+$F = \frac{4}{3}\pi R^2 g \Delta \rho$
+:::
+
+::: {.fragment }
+
+- Resisting force = [drag]{.alert}
+  
+::: {style="width:100%; display:flex; justify-content:center; text-align: center" .img-up-50}
+$D = 4\pi\eta R U$
+:::
+:::
+
+::: {.fragment }
+
+- **Diapir rise speed**
+  
+::: {style="width:100%; display:flex; justify-content:center; text-align: center" .img-up-50}
+$U = \frac{R^2 g \Delta\rho}{3\eta_{host}}$
+:::
+:::
+
+:::
+
+
+::: {.column width="30%"}
+![](img/class3/diapir.png){.img-up-50}
+:::
+::::
+
+
+::: {.notes}
+
+Simple model based on Stokes' law
+
+- **Driver** → Radius Density contrast
+- **Resistance** → Viscosity of host rock
+
+→ Ignoring exchanges of heat, evolution of viscosity etc
+
+:::
+
+--- 
+
+## Question 1 {background-color="#2F4647" .no-title .center}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center; font-size: 2em;"}
+**[What will stop the rise?]{.alert}**
+:::
+
+
+
+## Diapir emplacement → [Lateral spreading]{.alert}
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {style="font-size: 0.8em;" }
+Option 1: **Neutral buoyancy**
+
+- [Differentiation?]{.alert}
+:::
+
+
+::: {.fragment  style="font-size: 0.8em;"}
+Option 2: **Host rock stronger than buoyancy**
+
+- Rheology → composition, temperature, strain rate
+- = T°C + $\dot{\gamma}$ ↑ [or]{.alert} T°C ↓ + = $\dot{\gamma}$
+  - Ductile → brittle
+- Stall or initiate [fracturing]{.alert}
+:::
+
+::: {.fragment style="font-size: 0.8em;" }
+Option 3: **Change in stress field**
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![@acocella2021volcano](img/class3/acocella_lnb.png)
+:::
+::::
+
+::: {.notes}
+
+- Reminder: Base of the continental crust → most plumes halt
+- Lateral spreading → controlled by the still positively buoyant part + tail
+
+- LNB: Depends on diapir composition
+  - **Mantle plume:** Base of lithosphere
+  - **Mafic**: Moho
+  - **Graint**: Mid crust
+
+- Large diapirs might melt the crust through heat transfer → e.g. create a secondary rhyolite diapir rising through the shallow crust above
+  - If sufficient supply, plume will flatten and increase strain rate
+- Emplacement → onset of crystallisation → **differentiation** → generation of lighter melt
+
+:::
+
+---
+
+## Limitations
+
+:::: {.columns}
+::: {.column width="50%"}
+
+- Very popular (because simple?) until the 90's
+- [But]{.alert}: **field relationships** →
+
+::: {.fragment data-fragment-index="1"}
+- [Buoyancy forces]{.alert} → often **not enough strain** to penetrate [ductile-brittle boundary]{.alert}
+:::
+
+::: {.fragment data-fragment-index="2"}
+- Criteria for onset of [hydraulic fracturation]{.alert} → **dykes**
+:::
+
+:::
+
+::: {.column width="50%"}
+
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Roque de los Muchachos, © H. Zell](img/class3/taburiente.jpg)
+:::
+
+::: {.fragment .fade-in-then-out .img-up-75 data-fragment-index="1"}
+![@acocella2021volcano](img/class3/acocella_dyke_init1.png)
+:::
+
+::: {.fragment .img-up-75 data-fragment-index="2"}
+![@acocella2021volcano](img/class3/acocella_dyke_init2.png)
+:::
+
+
+
+:::
+
+:::
+::::
+
+::: {.notes}
+
+> Diapirs may be a viable means for the rise of magma in the crust although, because of the limitations discussed in the previous section, **they are likely not the predominant mode, especially at shallow levels**
+
+- First chart: red = buoyancy of a plume coming from the Moho
+
+:::
+
+# Magma ascent II: [Brittle]{.alert} {background-color="#2F4647"}
+
+## Shallow intrusions
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class3/intrusions.png){.img-up-50}
+:::
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center" .img-up-50}
+
+**→ Ratio of [intruded]{.alert}/[extruded]{.alert} magma = [3]{.alert} to [10]{.alert}**
+
+
+:::
+
+::: {.notes}
+
+- Not such a great sketch → forget about batholith / laccolith
+- Focus on dike and sill → **transfer of magma**
+- Dikes: Fissures, feeders at edifice
+:::
+
+
+
+## Dikes
+
+:::: {.columns}
+::: {.column width="60%"}
+
+- **Magma-filled fractures** → 
+  - [thinner]{.alert} than [length]{.alert}/[width]{.alert}
+
+
+::: {.fragment data-fragment-index="1"}
+- **Transfer of magma** at any crustal level
+  - Diapir/deep reservoir to shallow magma chamber
+  - Magma chamber → surface
+:::
+
+::: {.fragment data-fragment-index="2"}
+- **Propagation**
+  - [Vertical]{.alert} → rise of magma
+  - [Lateral]{.alert} → distal eruptions
+:::
+
+
+
+<!-- - Dikes can propagate independently of pre-existing fractures
+  - Typically perpendicular to $\sigma_3$, don't follow faults → which accomodate shear → Fig 3.10 -->
+
+
+:::
+
+::: {.column width="40%"}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Dike / Ruapehu volcano, NZ](img/class3/dyke.jpeg)
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![@Caricchi2021](img/class3/volcano_section_luca.png)
+:::
+
+::: {.fragment data-fragment-index="2"}
+![@Gudmundsson2025](img/class3/gudmunsson_dike.png)
+:::
+:::
+
+:::
+::::
+
+::: {.notes}
+
+- thickness is on the order of metres, typical length and width is on the order of kilometres
+- Lateral propagation, transferring magma away for tens of kilometres and eventually feeding distal eruptions outside volcanoes
+
+:::
+
+
+## Sills
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- [(Sub-)horizontal]{.alert} emplacement → sufficient magmatic pressure
+
+
+
+::: {.fragment data-fragment-index="1"}
+- Dominantly controlled by [substrate anisotropies]{.alert}
+- Sometime stress (→ thrust)
+
+:::
+
+::: {.fragment data-fragment-index="2"}
+- ... can lead to [magma chamber]{.alert} formations
+:::
+
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack .stack-top}
+
+
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![@SCHOFIELD2021313](img/class3/sill.png)
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![@acocella2021volcano](img/class3/sill_morpho.png)
+:::
+
+::: {.fragment data-fragment-index="2"}
+![@Gudmundsson2020](img/class3/gudmundsson_chamber.png)
+:::
+::: 
+
+
+
+
+
+:::
+::::
+
+::: {.notes}
+
+Modeling by Annen (2009) suggests that magma intrusion rates must exceed **10–3 km3/yr** to allow magma chambers to form.
+
+thrust → chevauchement
+stike slip → décrochante
+
+:::
+
+
+## Relationship to stress
+
+- Dikes/sills can propagate [independently]{.alert} of pre-existing fractures
+- Typically perpendicular to [$\sigma_3$]{.alert} → **extensional**
+- Don't follow faults → which accommodate shear
+
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![@acocella2021volcano](img/class3/acocella_stress.png)
+:::
+
+::: {.notes}
+
+From @Gudmundsson2020
+
+- many have suggested that some magma-driven fractures are **shear fractures**, particularly inclined (cone) sheets.
+- 90% of all sheet-like intrusions are extension fractures
+
+:::
+
+
+## Dike propagation
+
+:::: {.columns}
+::: {.column width="70%"}
+
+- Dike thickening → Elastic
+- Tip fracturation → Brittle
+
+::: {.fragment }
+- [Crack-tip stress intensity]{.alert} $K$ vs [rock fracture toughness]{.alert} $Kc$
+  - $K$ → dynamic conditions within dike
+  - $K_c$ → experiment
+:::
+
+::: {.fragment }
+- $K ≥ K_c$ → propagation  
+- $K < K_c$ → slow propagation possible → chemical corrosion at tip
+
+:::
+
+
+:::
+
+::: {.column width="30%" .img-up-50}
+![From E. Rivalta](img/class3/rivalta.png)
+:::
+::::
+
+
+::: {.notes}
+
+- Dike is modelled as an *elastic body*, tip as a brittle fracturation
+- Dikes focus the forces required for magma ascent at their tips, tensile strength 100-10'000 times greater than those of country rocks
+
+- $K = P_e\sqrt{L}$ where, $P_e$ is excess magma pressure (→ buoyancy) and $L$ dike (half) length
+
+:::
+
+---
+
+
+
+## Dike dynamics
+
+
+:::: {.columns}
+::: {.column width="43%"}
+
+
+::: {style="font-size: 0.8em;"}
+- [Internal]{.alert}: Magma-related
+- [External]{.alert}: host rock-related
+- [Interactions]{.alert}: $\Delta\rho$
+:::
+
+::: {.fragment }
+::: {style="font-size: 0.8em;"}
+- Magma injection $P_0$ 
+- Magma pressure $P_{mag}$
+- Magma excess pressure <br> $P_e = P_{mag}-\sigma_n$
+:::
+:::
+
+
+::: {.fragment }
+::: {style="font-size: 0.8em;"}
+
+- Total magma overpressure <br> $\Delta P_m = P_e + (\rho_r - \rho_m)gh + \Delta\sigma$
+- $\Delta P_m \geq \sigma_n + \sigma_c$ → **[Rupture]{.alert}**
+
+:::
+:::
+
+::: {.fragment }
+::: {style="font-size: 0.8em;"}
+
+- [Tip]{.alert} → Pressure decrease 
+- [Suction]{.alert} pressure $P_{suc} = P_{tip}-\sigma_n$
+
+:::
+:::
+
+
+:::
+
+::: {.column width="57%"}
+
+![](img/class3/dike.png)
+
+:::
+::::
+
+::: {.notes}
+
+(a) “Internal” loading (magma-related), as increasing the magmatic excess pressure, for example by adding magma or exsolving gases. (b) “External” loading (country rock-related), as increasing the deviatoric stress by decreasing the r3 component, as for example under extension. (c) The interaction between internal and external factors (the density difference, or buoyancy), as injecting lighter magma in denser crustal rocks.
+
+
+
+- From magma reservoir → overpressure + wall imperfection → initiate dike
+- $\Delta\sigma$ = difference between vertical and regional stress 
+
+- Tip = **Volatile exolution** → seismicity
+
+:::
+
+---
+
+## Dike maturation
+
+:::: {.columns}
+::: {.column width="43%"}
+
+
+
+::: {style="font-size: 0.8em;"}
+**Dike [widening]{.alert}**
+
+- Early stage → [widening]{.alert}
+- [Elastic]{.alert} + [buoyancy]{.alert} pressures control **final width**
+- After: lengthen at a rate governed by a balance between [viscosity]{.alert} and [buoyancy]{.alert}
+
+:::
+
+
+
+::: {.fragment }
+::: {style="font-size: 0.8em;"}
+
+**Dike [elongation]{.alert}**
+
+- $\Delta P_m$ increases with $L$
+- With increasing $L$:
+  - $(\rho_r - \rho_m)gh \geq P_e$
+  - [Buoyancy]{.alert} as main driver
+
+:::
+:::
+
+
+:::
+
+::: {.column width="57%"}
+
+![](img/class3/dike.png)
+
+:::
+::::
+
+::: {.notes}
+
+(a) “Internal” loading (magma-related), as increasing the magmatic excess pressure, for example by adding magma or exsolving gases. (b) “External” loading (country rock-related), as increasing the deviatoric stress by decreasing the r3 component, as for example under extension. (c) The interaction between internal and external factors (the density difference, or buoyancy), as injecting lighter magma in denser crustal rocks.
+
+
+- From magma reservoir → overpressure + wall imperfection → initiate dike
+- $\Delta\sigma$ = difference between vertical and regional stress 
+
+
+:::
+
+---
+
+
+## Orientation: [substrate]{.alert}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class3/dike_scenario.png)
+
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class3/dike_deflection.png)
+
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="2"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: A Gudmundsson](img/class3/dike_tom.png){width=80%}
+
+:::
+:::
+
+::: {.fragment data-fragment-index="3"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class3/accocella_dike_chamber.png){width=80%}
+
+:::
+:::
+
+
+
+:::
+
+
+::: {.notes}
+
+$\nu$: Poisson's ratio measures the deformation in material in a direction perpendicular to the direction of the applied force. Essentially Poisson's ratio is one measure of a rock's strength
+
+
+
+:::
+
+
+---
+
+
+## Orientation: [regional]{.alert} stress
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: IMO](img/class3/reykjanes.png)
+
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: IMO](img/class3/reykjanes_map.jpg)
+
+:::
+:::
+
+
+::: {.fragment .fade-in-then-out data-fragment-index="2"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: USGS/HVO](img/class3/lerz2.jpg)
+
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="3"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: USGS/HVO](img/class3/lerz.jpg)
+
+:::
+:::
+
+::: {.fragment data-fragment-index="4"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![Credit: USGS](img/class3/kilauea.png)
+
+:::
+:::
+
+:::
+
+
+::: {.notes}
+
+Fissure swarms → flat → no deflection
+
+:::
+
+
+## Orientation: [edifice]{.alert} stress
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+- **Large edifices** attract dikes
+- Affect tip morphology
+- Balance between [buoyancy]{.alert} and [stress]{.alert}
+- [Halt]{.alert} or [deflection]{.alert}
+
+![© E. Rivalta](img/class3/rivalta_edifice.png)
+
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@Aksit2025](img/class3/aksit2025.png)
+:::
+
+
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+```{=html}
+<video autoplay loop muted playsinline preload="auto" style="width:100%; height:auto;">
+  <source src="videos/class3/gelatin.mp4" type="video/mp4">
+</video>
+```
+:::
+
+::: {.fragment data-fragment-index="1"}
+![](img/class3/edifice.png)
+:::
+
+
+:::
+
+
+:::
+::::
+
+
+::: {.notes}
+
+competing forces between regional and edifice
+
+:::
+
+
+## Dike halt
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- Decreasing/limited [magma supply]{.alert}
+- Heterogeneities
+  - Rigid layer
+  - Low-density layer
+- Stress > buoyancy
+  - e.g. large edifice
+- Thermal death → [cooling]{.alert}
+- Viscous death → [crystallisation]{.alert}
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![@acocella2021volcano](img/class3/acocella_dike_stop.png){width=80%}
+
+:::
+::::
+
+
+## Summary: Intrusion morphology
+
+
+:::: {.columns}
+::: {.column width="56%"}
+
+**Intrusion morphology**
+
+![](img/class3/acocella_intrusion_morpho.png)
+
+
+:::
+::: {.column width="4%"}
+::: 
+
+::: {.column width="40%"}
+
+::: {.fragment }
+**Dike morphology**
+
+![](img/class3/acocella_dike_morpho.png)
+
+:::
+
+:::
+::::
+
+::: {.notes}
+- Magma viscosity
+  - Low (Mafic): form and grow, relatively thin
+  - High (Felsic): tend to die sooner (temperature, viscosity), but form thicker dikes
+- control of buoyancy on the shape
+
+:::
+
+
+
+# References {background-color="#2F4647"}
+
+## Bibliography
+
+::: {#refs}
+::: 

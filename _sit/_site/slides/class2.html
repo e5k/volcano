@@ -1,0 +1,2336 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="class2_files/libs/clipboard/clipboard.min.js"></script>
+<script src="class2_files/libs/quarto-html/tabby.min.js"></script>
+<script src="class2_files/libs/quarto-html/popper.min.js"></script>
+<script src="class2_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="class2_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="class2_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="class2_files/libs/quarto-html/quarto-syntax-highlighting-2a367172f4fe7d9182ebf8e09f85cb4e.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.8.27">
+
+  <meta name="author" content="Sébastien Biass">
+  <meta name="dcterms.date" content="2026-02-23">
+  <title>How and where does magma form?</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="class2_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="class2_files/libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="class2_files/libs/revealjs/dist/theme/quarto-3cd77d0b938e051d90cb1df3de1fc865.css">
+  <link href="class2_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="class2_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="class2_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="class2_files/libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="class2_files/libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="class2_files/libs/revealjs/plugin/verticator/verticator.css" rel="stylesheet">
+  <link href="class2_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+<script src="mathjax-config.js"></script>
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">How and where does magma form?</h1>
+  <p class="subtitle">Class 2 - From rock to mush to magma</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Sébastien Biass <a href="https://orcid.org/0000-0002-1919-9473" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a>
+</div>
+<div class="quarto-title-author-email">
+<a href="mailto:sebastien.biasse@unige.ch">sebastien.biasse@unige.ch</a>
+</div>
+        <p class="quarto-title-affiliation">
+            Group of physical volcanology and geological risk - 1st floor
+          </p>
+    </div>
+</div>
+
+  <p class="date">February 23, 2026</p>
+</section>
+<section id="last-week-on" class="slide level2">
+<h2>Last week on…</h2>
+<ul class="task-list">
+<li><label><input type="checkbox">What is the structure of the Earth?</label></li>
+<li><label><input type="checkbox">Where does magma/lava come from?</label></li>
+<li><label><input type="checkbox">What allows it to rise to the surface?</label></li>
+</ul>
+</section>
+<section>
+<section id="the-earths-structure" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>The Earth’s structure</h1>
+
+</section>
+<section id="the-world-in-1665" class="slide level2 no-title" data-background-image="img/class2/kircher.jpeg">
+<h2>The world in 1665</h2>
+<aside class="notes">
+<p>Mundus Subterraneus, Kircher, 1665</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-source" class="slide level2">
+<h2>The source</h2>
+<div class="columns">
+<div class="column" style="width:52%;">
+<ul>
+<li>Debate between liquid (→<span class="alert">eclogite</span>) and solid (→<span class="alert">peridotite</span>) source</li>
+<li>In the 50’s:</li>
+</ul>
+<ol type="1">
+<li><strong>Seismology</strong>
+<ul>
+<li>S-wave through mantle → must be <span class="alert">solid</span></li>
+<li>Velocity profiles → <span class="alert">elastic properties</span></li>
+</ul></li>
+<li><strong>Petrology</strong>
+<ul>
+<li>Basalts can be produced by partial melting of peridotite</li>
+</ul></li>
+</ol>
+</div><div class="column" style="width:48%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/seismic.png" class="img-up-75" style="width:70.0%"></p>
+<figcaption><span class="img-up-75">S and P waves (<a href="https://opentextbc.ca/physicalgeologyearle/wp-content/uploads/sites/145/2016/06/shadow-2.png">Source</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section id="reminder-seismic-waves" class="slide level2">
+<h2>Reminder: Seismic waves</h2>
+<div class="r-stack">
+<div class="current-visible">
+<p><img data-src="img/class2/waves.png" class="img-up-50" style="width:80.0%"></p>
+</div>
+<div class="fragment current-visible">
+<p><img data-src="img/class2/waves.gif" class="img-up-50" style="width:80.0%"></p>
+</div>
+</div>
+</section>
+<section id="the-layered-structure" class="slide level2">
+<h2>The layered structure</h2>
+<div class="columns">
+<div class="column">
+<table class="caption-top">
+<colgroup>
+<col style="width: 41%">
+<col style="width: 29%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;"></th>
+<th style="text-align: center;">Masse (kg)</th>
+<th style="text-align: center;">%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;"><strong>Croûte continentale</strong></td>
+<td style="text-align: center;">1.38 x 10<sup>22</sup></td>
+<td style="text-align: center;">0.23</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;"><strong>Croûte océanique</strong></td>
+<td style="text-align: center;">0.69 x 10<sup>22</sup></td>
+<td style="text-align: center;">0.11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;"><strong>Manteau</strong></td>
+<td style="text-align: center;">398 x 10<sup>22</sup></td>
+<td style="text-align: center;">66.6</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;"><strong>Noyau</strong></td>
+<td style="text-align: center;">197 x 10<sup>22</sup></td>
+<td style="text-align: center;">32.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;"><strong>Total</strong></td>
+<td style="text-align: center;">5.97 x 10<sup>24</sup></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div><div class="column">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/velocity.png" style="width:100.0%"></p>
+<figcaption>Velocity and profiles (<a href="https://seismo.berkeley.edu/wiki_cider/File:Fig1_Ref_Mod_Earth_PREM.png">Source</a>)</figcaption>
+</figure>
+</div>
+</div></div>
+<p><span style="font-size: 0.5em;"></span></p>
+<div class="fragment">
+<p><strong>Classification and limits based on</strong></p>
+<div class="columns">
+<div class="column">
+<ul>
+<li>Composition</li>
+<li>Mineralogical phases</li>
+</ul>
+</div><div class="column">
+<ul>
+<li>Rheology</li>
+<li>Seismic behviours</li>
+</ul>
+</div></div>
+</div>
+<aside class="notes">
+<ul>
+<li>Last piece to the modern view of the Earth’s <span class="alert">layered structure</span></li>
+<li>During evolution → Earth differentiated and stratified
+<ul>
+<li>Iron core</li>
+<li>Silicate mantle</li>
+<li>Light crust</li>
+</ul></li>
+<li>Seismic velocity jumps = <span class="alert">phase transitions</span>, not chemical boundaries</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="structure-of-the-earth-crust" class="slide level2">
+<h2>Structure of the Earth: <span class="alert">Crust</span></h2>
+<div class="columns">
+<div class="column" style="width:65%;">
+<table class="caption-top">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 31%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th><strong>Oceanic crust</strong></th>
+<th><strong>Continental crust</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Thickness</strong></td>
+<td>6–7 km</td>
+<td>30–70 km</td>
+</tr>
+<tr class="even">
+<td><strong>Density</strong></td>
+<td>~2.9–3.0 g·cm⁻³</td>
+<td>~2.7 g·cm⁻³</td>
+</tr>
+<tr class="odd">
+<td><strong>Composition</strong></td>
+<td>Mafic</td>
+<td>Felsic to intermediate</td>
+</tr>
+<tr class="even">
+<td><strong>Age range</strong></td>
+<td>0–200 Ma</td>
+<td>Up to ~4 Ga</td>
+</tr>
+<tr class="odd">
+<td><strong>Recycling</strong></td>
+<td>Easily subducted</td>
+<td>Rarely subducted</td>
+</tr>
+</tbody>
+</table>
+<div class="fragment">
+<p>→ The <strong>Mohorovičić</strong> discontinuity - or <span class="alert">Moho</span>:</p>
+<ul>
+<li>Region in the <span class="alert">lithosphere</span> defined by distinct changes in <span class="alert">velocities of seismic waves</span></li>
+<li>Depth: <strong>Ocean floors</strong>: 5-10 km - <strong>Continental crust</strong>: 20-90 km</li>
+</ul>
+</div>
+</div><div class="column" style="width:35%;">
+<p><img data-src="img/class2/earth_section.png" class="img-up-75"></p>
+</div></div>
+<aside class="notes">
+<p>The Moho is the boundary between: - Crust (felsic to mafic rocks) - Upper mantle (ultramafic peridotite) It was discovered by Andrija Mohorovičić in 1909 from a sudden increase in seismic wave speeds.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Property</th>
+<th>Crust</th>
+<th>Upper Mantle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rock type</td>
+<td>Basalt / Granite</td>
+<td>Peridotite</td>
+</tr>
+<tr class="even">
+<td>Density</td>
+<td>~2.7–3.0 g/cm³</td>
+<td>~3.3–3.4 g/cm³</td>
+</tr>
+<tr class="odd">
+<td>Vp (P-wave)</td>
+<td>~6–7 km/s</td>
+<td>~8–8.5 km/s</td>
+</tr>
+<tr class="even">
+<td>Vs (S-wave)</td>
+<td>~3.5–4 km/s</td>
+<td>~4.5–4.8 km/s</td>
+</tr>
+</tbody>
+</table>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="structure-of-the-earth-upper-mantle" class="slide level2">
+<h2>Structure of the Earth: <span class="alert">Upper mantle</span></h2>
+<div class="columns">
+<div class="column" style="width:65%;">
+<ul>
+<li><strong>Lithosphere</strong>: <span class="alert">Rigid</span> part of crust + upper mantle (10-280 km thick)
+<ul>
+<li>Long term → <span class="alert">Ductile</span> deformation</li>
+<li>Short term → <span class="alert">Brittle</span> failure</li>
+<li><strong>= Plate tectonics</strong> → earthquakes</li>
+</ul></li>
+</ul>
+<div class="fragment">
+<ul>
+<li><strong>Astenosphere</strong>: Upper part of upper mantle below lithosphere (100-700 km thick)
+<ul>
+<li>Deeper → warmer</li>
+<li><span class="alert">Ductile</span> deformation though solid</li>
+<li>Acts as a <span class="alert">viscous fluid</span> over <span class="alert">long timescales</span></li>
+</ul></li>
+</ul>
+</div>
+</div><div class="column" style="width:35%;">
+<p><img data-src="img/class2/earth_section.png" class="img-up-75"></p>
+</div></div>
+<aside class="notes">
+<ul>
+<li>Thickness of the lithosphere is considered to be the depth to the isotherm associated with the transition between brittle and viscous behavior.[2] The temperature at which olivine becomes ductile (~1,000 °C or 1,830 °F) is often used to set this isotherm because olivine is generally the weakest mineral in the upper mantle</li>
+<li>Lithosphere + astenosphere ± = same
+<ul>
+<li>Same composition</li>
+<li>Solid</li>
+</ul></li>
+<li>Behaviour changes</li>
+</ul>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Lithosphere</th>
+<th>Asthenosphere</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Temperature</td>
+<td>Lower</td>
+<td>Higher</td>
+</tr>
+<tr class="even">
+<td>Viscosity</td>
+<td>Very high</td>
+<td>Lower (but still huge)</td>
+</tr>
+<tr class="odd">
+<td>Dominant deformation</td>
+<td>Elastic / brittle</td>
+<td>Ductile creep</td>
+</tr>
+<tr class="even">
+<td>Stress storage</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>Earthquakes</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>Long-term flow</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="structure-of-the-earth-mantle" class="slide level2">
+<h2>Structure of the Earth: <span class="alert">Mantle</span></h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<ul>
+<li><span class="alert">Compositional</span> layer</li>
+<li>± solid but can flow</li>
+<li>Different <strong>rheologies</strong></li>
+</ul>
+<div class="fragment">
+<ul>
+<li><strong>Upper mantle</strong> → 410 km deep
+<ul>
+<li><span class="alert">Directly sampled</span>!</li>
+</ul></li>
+<li><strong>Transition zone</strong> → 670 km deep
+<ul>
+<li><span class="alert">Mineralogical phase boundary</span></li>
+</ul></li>
+<li><strong>Lower mantle</strong> → 2890 km deep</li>
+</ul>
+</div>
+</div><div class="column" style="width:48%;">
+<p><img data-src="img/class2/earth_section_2.png"></p>
+</div></div>
+<aside class="notes">
+<p><strong>Transition zone</strong> - Impacts convection - Some subduction slabs cannot penetrate deeper</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<!-- 
+
+Grove and Till, Encyclopedia
+
+
+- ~ 84% of the Earth’s volume
+
+he upper mantle begins at the Mohorovicic discontinuity (or moho) and extends to a depth of 410 km. The trans ition zone extends to 670 km, and the remainder and volumetrically most abundant lower mantle extends down to the coreemantle boundary
+
+The first boundary, “the moho,” marks the profound change in composition that occurs at the transition between the Earth’s crust and mantle. The immediately adjacent upper mantle is the part of the vast solid interior of the Earth about which we know the most, and it is within this region that melting processes lead to the generation of magmas.
+
+Below upper mantle: same composition, different phases - not observed, but modelled and consistant with experiments + seismics
+ -->
+</section>
+<section id="what-is-the-structure-of-the-earth" class="slide level2">
+<h2>What is the structure of the Earth?</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" checked=""><strong>What is the structure of the Earth?</strong></label>
+<ul>
+<li>Mantle is <span class="alert">± solid</span></li>
+<li>Flows like a <span class="alert">± liquid</span> over long time scales</li>
+</ul></li>
+</ul>
+<div class="fragment">
+<ul class="task-list">
+<li><label><input type="checkbox"><strong>Where does magma/lava come from?</strong></label></li>
+<li><label><input type="checkbox">What allows magma to rise to the surface?</label></li>
+</ul>
+</div>
+</section></section>
+<section>
+<section id="where-does-magmalava-come-from" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Where does magma/lava come from?</h1>
+
+</section>
+<section id="melting-the-source-peridotite" class="slide level2">
+<h2>Melting the source: <span class="alert">Peridotite</span></h2>
+<div class="columns">
+<div class="column" style="width:50;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/peridotite.jpeg"></p>
+<figcaption>Lherzolite - <a href="https://www.mindat.org/photo-810894.html">Source</a></figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:50;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/peridotite.png"></p>
+<figcaption><a href="https://en.wikipedia.org/wiki/Peridotite#/media/File:Peridotite_Olivine-Orthopyroxene-Clinopyroxene_-_Common_Peridotites_highlighted.png">Source</a></figcaption>
+</figure>
+</div>
+</div></div>
+<blockquote>
+<p>Dense, coarse-grained ultramafic igneous rock composed primarily of olivine, with lesser amounts of pyroxene. It forms in the upper mantle and is high in magnesium and iron, containing less than (45%) silica</p>
+</blockquote>
+</section>
+<section id="simple-fluids-water" class="slide level2">
+<h2>Simple fluids → <span class="alert">water</span></h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<ul>
+<li>One phase / composition</li>
+<li>One melting curve (solid–liquid equilibrium)</li>
+</ul>
+<p><strong>Key features:</strong></p>
+<ul>
+<li>Sharp phase boundaries</li>
+<li>No temperature interval of partial melting</li>
+<li>Solid ↔︎ liquid transition occurs at a single T for a given P</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><img data-src="img/class2/h20_phase.png"></p>
+</div></div>
+</section>
+<section id="complex-fluids-magma" class="slide level2">
+<h2>Complex fluids → <span class="alert">magma</span></h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<ul>
+<li>Several phases / compositions</li>
+<li>Different minerals melt at different temperatures</li>
+<li>Melting → <span class="alert">temperature interval</span></li>
+</ul>
+<p><strong>Key features:</strong></p>
+<ul>
+<li><span class="alert">Solidus</span> = temperature where first melt appears</li>
+<li><span class="alert">Liquidus</span> = temperature where last crystal disappears</li>
+</ul>
+</div><div class="column" style="width:5%;">
+
+</div><div class="column" style="width:45%;">
+<p><img data-src="img/class2/magma_liquidus_solidus.png" class="img-up-50" style="width:85.0%"></p>
+</div></div>
+<aside class="notes">
+<ul>
+<li>Many components (SiO₂, Al₂O₃, FeO, MgO, CaO, Na₂O, K₂O, H₂O…)</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="peridotite-solidus-vs-geotherm" class="slide level2">
+<h2>Peridotite solidus vs geotherm</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<p><img data-src="img/class2/solidus-vs-geotherm-01.png" class="img-up-50" style="width:60.0%"></p>
+</div>
+</section>
+<section id="melting-it-happen-through" class="slide level2">
+<h2>Melting it happen through…</h2>
+<div class="columns">
+<div class="column" style="width:33%;">
+<p><img data-src="img/class2/solidus-vs-geotherm-02.png"></p>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<p>→ Shift geotherm <span class="alert">upwards</span></p>
+</div>
+</div><div class="column" style="width:33%;">
+<div class="fragment">
+<p><img data-src="img/class2/solidus-vs-geotherm-03.png"></p>
+<div style="width:100%; display:flex; justify-content:center;text-align: center">
+<p>→ Shift geotherm to the <span class="alert">right</span></p>
+</div>
+</div>
+</div><div class="column" style="width:33%;">
+<div class="fragment">
+<p><img data-src="img/class2/solidus-vs-geotherm-04.png"></p>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<p>→ Decrease <span class="alert">solidus</span></p>
+</div>
+</div>
+</div></div>
+<div class="fragment">
+<div class="columns">
+<div class="column" style="width:33%;">
+<div style="width:100%; display:flex; justify-content:center;text-align: center">
+<p><strong>Decompression</strong></p>
+</div>
+</div><div class="column" style="width:33%;">
+<div style="width:100%; display:flex; justify-content:center;text-align: center">
+<p><strong>Increased T°C</strong></p>
+</div>
+</div><div class="column" style="width:33%;">
+<div style="width:100%; display:flex; justify-content:center;text-align: center">
+<p><strong>Hydratation</strong></p>
+</div>
+</div></div>
+</div>
+</section>
+<section id="broad-geodynamic-contexts" class="slide level2">
+<h2>Broad geodynamic contexts</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<p><img data-src="img/class2/geodynamics.png" class="img-up-50"></p>
+</div>
+</section>
+<section id="fusion-conditions-mantle" class="slide level2">
+<h2>Fusion conditions: <span class="alert">Mantle</span></h2>
+<div class="columns">
+<div class="column" style="width:35%;">
+<ul>
+<li><strong><span class="alert">Liquidus</span> is never reached</strong>
+<ul>
+<li>Fusion is always <span class="alert">partial</span></li>
+<li><strong>Partial melting</strong></li>
+<li>2-20% extracted from solid matrix</li>
+</ul></li>
+</ul>
+</div><div class="column" style="width:65%;">
+<p><img data-src="img/class2/chazot_solidus.png" class="img-up-50" style="width:100.0%"></p>
+</div></div>
+</section>
+<section id="fusion-conditions-crust" class="slide level2">
+<h2>Fusion conditions: <span class="alert">Crust</span></h2>
+<div class="columns">
+<div class="column" style="width:35%;">
+<ul>
+<li><strong>Crustal <span class="alert">anaxtesis</span></strong>
+<ul>
+<li>Thickening of continental crust</li>
+<li>Intrusion</li>
+<li>100% melting possible (though rare)</li>
+</ul></li>
+</ul>
+</div><div class="column" style="width:65%;">
+<p><img data-src="img/class2/chazot_anatexie.png" class="img-up-50" style="width:100.0%"></p>
+</div></div>
+<aside class="notes">
+<ul>
+<li>Orogénèse → accumulation d’éléments radioactifs dans les roches granitiques → prolonge géotherme</li>
+<li>Aussi possible si intrusions</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="melting-initiation" class="slide level2">
+<h2>Melting initiation</h2>
+<div class="columns">
+<div class="column" style="width:60%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/chazot_grains.png" style="width:100.0%"></p>
+<figcaption><span class="citation" data-cites="Chazot2017">Chazot et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2017</a>)</span></figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:40%;">
+<!-- ![@daines2015](img/class2/grains.png) -->
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/parfitt.png"></p>
+<figcaption><span class="citation" data-cites="parfitt2023fundamentals">Parfitt et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2023</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<ul>
+<li>Melt starts accumulating at <span class="alert">triple junctions</span></li>
+<li>Lithostatic + pore pressure → stress → <span class="alert">crack</span> → <span class="alert">vein</span></li>
+</ul>
+</div>
+</section>
+<section id="how-does-the-melt-escape-the-matrix" class="slide level2">
+<h2>How does the melt escape the matrix?</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<p><img data-src="img/class2/grains_sketch.png"></p>
+</div>
+<div class="columns">
+<div class="column" style="width:35%;">
+<p><strong>Darcy’s law</strong>: <span class="math inline">\(q = \frac{K}{\eta} \frac{dP}{dx}\)</span></p>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:61%;">
+<p><span class="math inline">\(q\)</span>: <span class="alert">flux of melt</span> volume of melt per unit time passing a unit cross-sectional area perpendicular to the flow direction</p>
+</div></div>
+<div class="callout callout-tip callout-style-simple">
+<div class="callout-body">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-content">
+<p>Under pression/temperature conditions in the upper mantle, <span class="alert">melts</span> have <strong>lower densities</strong> than <span class="alert">solid</span>.</p>
+</div>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>What <strong>drives</strong> the melt to escape?
+<ul>
+<li>Density contrast → buoyancy</li>
+<li>Pressure contrast → pressure gradient in upper mantle → crust</li>
+</ul></li>
+<li>What allows the melt to escape?
+<ul>
+<li>Melting creates porosity</li>
+<li>Coalescence connects pores and creates permeability</li>
+<li>Percolation = movement of melt through an already connected pore network</li>
+</ul></li>
+<li>What prevents the melt to escape?
+<ul>
+<li>Viscosity</li>
+<li>Permeability</li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="formulate-an-intuition-based-model" class="slide level2">
+<h2>Formulate an intuition-based model!</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<p><img data-src="img/class2/grains_sketch.png"></p>
+</div>
+<p>Using <span class="alert">Darcy’s law</span> as a framework, use your intuition to identify what <span class="alert">quantitie</span>/<span class="alert">physical processes</span></p>
+<ul>
+<li><strong>drive</strong> the melt to escape?</li>
+<li><strong>allow</strong> the melt to escape?</li>
+<li><strong>prevent</strong> the melt from escaping?</li>
+</ul>
+<aside class="notes">
+<p>Try and construct a narrative of what happens, highlighting when which process/quantity is important</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="two-phase-porous-flow" class="slide level2">
+<h2>Two-phase porous flow</h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<p><strong>Darcy’s law</strong>: <span class="math inline">\(q = \frac{K}{\eta} \frac{dP}{dx}\)</span></p>
+<ul>
+<li><span class="math inline">\(q \ [LT^{-1}]\)</span>: Flux of melt</li>
+<li><span class="math inline">\(K \ [L^2]\)</span>: Permeability</li>
+<li><span class="math inline">\(\eta \ [ML^{-1}T^{-1}]\)</span>: Fluid viscosity</li>
+<li><span class="math inline">\(dP/dx \ [ML^{-2}T^{-2}]\)</span>: Pressure gradient</li>
+</ul>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<p><strong>Permeability:</strong> <span class="math inline">\(K = \frac{d^{2}\,\phi^{\,n}}{C}\)</span></p>
+<ul>
+<li><span class="math inline">\(K \ [L^{2}]\)</span>: Permeability</li>
+<li><span class="math inline">\(d \ [L]\)</span>: Grain size</li>
+<li><span class="math inline">\(\phi \ [dimensionless]\)</span>: Porosity melt fraction</li>
+<li><span class="math inline">\(n \ [dimensionless]\)</span>: Porosity exponent</li>
+<li><span class="math inline">\(C \ [dimensionless]\)</span>: Geometric tortuosity</li>
+</ul>
+</div></div>
+</section>
+<section id="melting-the-rock" class="slide level2">
+<h2>Melting the rock</h2>
+<div class="columns">
+<div class="column" style="width:66%;">
+<p><strong><span class="alert">Rock</span></strong>:</p>
+<ul>
+<li><span class="alert">Subsolidus</span>: No melt</li>
+<li><span class="alert">Supersolidus</span>: Unconnected melt pockets</li>
+</ul>
+<div class="fragment">
+<p><strong>Melt connectivity transition</strong>:</p>
+<ul>
+<li>Gabbro: ~ 1% melt</li>
+<li>Granite: ~7% melt</li>
+</ul>
+</div>
+</div><div class="column" style="width:33%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/sparks_mush-04.png"></p>
+<figcaption>Subsolidus rock</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/sparks_mush-05.png" class="img-up-50"></p>
+<figcaption><span class="img-up-50">Supersolidus rock, after <span class="citation" data-cites="Sparks2019">Sparks et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2019</a>)</span></span></figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section id="from-melt-to-mush" class="slide level2">
+<h2>From <span class="alert">melt</span> to <span class="alert">mush</span></h2>
+<div class="columns">
+<div class="column" style="width:66%;">
+<p><strong>Melt</strong> → <strong><span class="alert">Mush</span></strong>:</p>
+<ul>
+<li>Large reduction in <span class="alert">effective viscosity</span> and <span class="alert">strength</span></li>
+<li>Rheology controlled by <span class="alert">crystalline network</span></li>
+</ul>
+<div class="fragment">
+<p><strong>Mush-magma transition</strong>:</p>
+<ul>
+<li>Typically 30–50% melt</li>
+<li>Depends on crystal size distribution and shape, and shear rate</li>
+</ul>
+</div>
+</div><div class="column" style="width:33%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/sparks_mush-06.png"></p>
+<figcaption>Melt-poor mush</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/sparks_mush-07.png" class="img-up-50"></p>
+<figcaption><span class="img-up-50">Melt-rich mush, after <span class="citation" data-cites="Sparks2019">Sparks et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2019</a>)</span></span></figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section id="from-mush-to-magma" class="slide level2">
+<h2>From <span class="alert">mush</span> to <span class="alert">magma</span></h2>
+<div class="columns">
+<div class="column" style="width:66%;">
+<p><strong>Mush</strong> → <strong><span class="alert">Magma</span></strong>: Large reduction in <span class="alert">effective viscosity</span> and <span class="alert">strength</span></p>
+<ul>
+<li>Rheology controlled by <span class="alert">melt</span></li>
+</ul>
+<div class="fragment">
+<ul>
+<li><span class="alert">Mush</span>: Non-eruptible</li>
+<li><span class="alert">Magma</span>: Eruptible</li>
+</ul>
+</div>
+</div><div class="column" style="width:33%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/sparks_mush-08.png"></p>
+<figcaption>Crystal-poor magma</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/sparks_mush-09.png" class="img-up-50"></p>
+<figcaption><span class="img-up-50">Crystal-rich magma, after <span class="citation" data-cites="Sparks2019">Sparks et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2019</a>)</span></span></figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section id="where-does-magma-come-from" class="slide level2">
+<h2>Where does magma come from?</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" checked=""><strong>What is the structure of the Earth?</strong></label>
+<ul>
+<li>Mantle is <span class="alert">± solid</span></li>
+<li>Flows like a <span class="alert">± liquid</span> over long time scales</li>
+</ul></li>
+<li><label><input type="checkbox" checked=""><strong>Where does magma/lava come from?</strong></label>
+<ul>
+<li>Melting of upper mantle (dominantly), crust possible</li>
+<li>Melting require <span class="alert">extra mechanism</span> for geotherm to cross solidus</li>
+</ul></li>
+</ul>
+<div class="fragment">
+<ul class="task-list">
+<li><label><input type="checkbox"><strong>What allows magma to rise to the surface?</strong></label></li>
+</ul>
+</div>
+</section></section>
+<section>
+<section id="what-allows-magma-to-rise" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>What allows magma to rise?</h1>
+
+</section>
+<section id="the-earth-machine" class="slide level2">
+<h2>The Earth machine</h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<p><strong>Heat</strong></p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/heat_source.png" style="width:80.0%"></p>
+<figcaption><span class="citation" data-cites="lockwood2022_volcanoes">Lockwood et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2022</a>)</span></figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<p><strong>Density</strong></p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/detay_section.png" class="img-up-50" style="width:70.0%"></p>
+<figcaption><span class="img-up-50"><span class="citation" data-cites="Detay2017">Detay (<a href="#/bibliography" role="doc-biblioref" onclick="">2017</a>)</span></span></figcaption>
+</figure>
+</div>
+</div></div>
+</section>
+<section id="the-earth-gradients" class="slide level2">
+<h2>The Earth <span class="alert">gradients</span></h2>
+<p><span style="font-size: 0.5em;">&nbsp;</span></p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 13%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Layer</th>
+<th style="text-align: right;">Depth range (km)</th>
+<th style="text-align: right;">Density min (g/cm³)</th>
+<th style="text-align: right;">Density max (g/cm³)</th>
+<th style="text-align: right;">Temp min (°C)</th>
+<th style="text-align: right;">Temp max (°C)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Lithosphere</strong></td>
+<td style="text-align: right;">0–100</td>
+<td style="text-align: right;">1.02</td>
+<td style="text-align: right;">3.38</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1091</td>
+</tr>
+<tr class="even">
+<td><strong>Asthenosphere</strong></td>
+<td style="text-align: right;">100–250</td>
+<td style="text-align: right;">3.36</td>
+<td style="text-align: right;">3.44</td>
+<td style="text-align: right;">1123</td>
+<td style="text-align: right;">1371</td>
+</tr>
+<tr class="odd">
+<td><strong>Upper mantle</strong></td>
+<td style="text-align: right;">250–660</td>
+<td style="text-align: right;">3.44</td>
+<td style="text-align: right;">4.15</td>
+<td style="text-align: right;">1373</td>
+<td style="text-align: right;">1600</td>
+</tr>
+<tr class="even">
+<td><strong>Lower mantle</strong></td>
+<td style="text-align: right;">660–2890</td>
+<td style="text-align: right;">4.16</td>
+<td style="text-align: right;">7.36</td>
+<td style="text-align: right;">1603</td>
+<td style="text-align: right;">3698</td>
+</tr>
+<tr class="odd">
+<td><strong>Outer core</strong></td>
+<td style="text-align: right;">2890–5150</td>
+<td style="text-align: right;">7.70</td>
+<td style="text-align: right;">12.45</td>
+<td style="text-align: right;">3700</td>
+<td style="text-align: right;">5198</td>
+</tr>
+<tr class="even">
+<td><strong>Inner core</strong></td>
+<td style="text-align: right;">5150–6371</td>
+<td style="text-align: right;">12.48</td>
+<td style="text-align: right;">13.09</td>
+<td style="text-align: right;">5200</td>
+<td style="text-align: right;">6000</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mantle-convection" class="slide level2">
+<h2>Mantle convection</h2>
+<div width="50%">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/convection.png"></p>
+<figcaption><a href="https://www.dggv.de/en/portfolio/3-5-convection-currents-in-the-earths-mantle/">Source</a></figcaption>
+</figure>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>Driven by temperature contrasts → primary heat from earth formation + radioactivity</li>
+<li>Simple to imagine, complex in practice
+<ul>
+<li>Mantle plumes are still debated</li>
+<li>Probably different shallow/deep regions of convection</li>
+</ul></li>
+<li>If ridge push dominated, plates would move symmetrically away from ridges — they don’t.</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="plate-tectonics" class="slide level2">
+<h2>Plate tectonics</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/detay_plates.png" style="width:80.0%"></p>
+<figcaption>Principal plates today and their velocities (cm yr<sup>-1</sup>). After <span class="citation" data-cites="Detay2017">Detay (<a href="#/bibliography" role="doc-biblioref" onclick="">2017</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+<div class="img-up-50" style="width:100%; display:flex; justify-content:center; text-align: center">
+<p><strong><span class="alert">Divergent</span></strong>, <strong><span class="alert-blue">convergent</span></strong> and <strong><span class="alert-green">transform</span></strong> plate boundaries</p>
+</div>
+<aside class="notes">
+<ul>
+<li>Dozen major plates + numerous minor ones</li>
+<li>Compare the spreading velocities
+<ul>
+<li>Those attached to subducting plates are faster</li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="age-of-the-oceanic-crust" class="slide level2">
+<h2>Age of the oceanic crust</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<p><img data-src="img/class2/2008_age_of_oceans_plates.jpg" class="img-up-50"></p>
+</div>
+<aside class="notes">
+<p>Where are the plates</p>
+<ul>
+<li>Young → creation</li>
+<li>Older → recycling</li>
+<li>Old → passive margin</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="driving-forces" class="slide level2">
+<h2>Driving forces</h2>
+<div class="columns">
+<div class="column" style="width:40%;">
+<p><strong>Driving forces</strong>:</p>
+<ul>
+<li>Ridge push</li>
+<li>Slab pull</li>
+</ul>
+<p><strong>Resisting forces</strong>:</p>
+<ul>
+<li>Trench friction</li>
+<li>Basal drag</li>
+</ul>
+</div><div class="column" style="width:60%;">
+<p><span style="font-size: 0.5em;">&nbsp;</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/forces.png"></p>
+<figcaption><a href="http://jupiter.ethz.ch/~gfdteaching/dymali/2017/downloads/dymali-Lecture5-SubductionDynamics.pdf">Source</a></figcaption>
+</figure>
+</div>
+</div></div>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="fragment">
+<p><strong>→ What force (<span class="alert">ridge push</span>/<span class="alert">slab pull</span>) dominantly drives plate motion?</strong></p>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li>In other words,
+<ul>
+<li>continental plates are slow (due to increased drag)</li>
+<li>and oceanic plates that are attached to subduction zones are fast</li>
+</ul></li>
+<li>These results imply that slab pull is the primary driving force of plate motion</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="geodynamic-contexts-of-volcanism" class="slide level2">
+<h2>Geodynamic contexts of volcanism</h2>
+<p><span style="font-size: 0.5em;">&nbsp;</span></p>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/chazot_context.png"></p>
+<figcaption><span class="citation" data-cites="Chazot2017">Chazot et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2017</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section id="divergence-mid-oceanic-ridges" class="slide level2">
+<h2>Divergence: <span class="alert">Mid oceanic ridges</span></h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<p><img data-src="img/class2/mor_sketch.png"></p>
+</div>
+<ul>
+<li>Most active volcanic feature on Earth</li>
+<li>65’000 km long</li>
+</ul>
+</section>
+<section id="divergence-types-of-ridges" class="slide level2">
+<h2>Divergence: <span class="alert">Types of ridges</span></h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<h3 id="slow">Slow</h3>
+<p><img data-src="img/class2/chazot_dorsales-01.png"></p>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<div class="fragment" data-fragment-index="1">
+<h3 id="intermediate-fast">Intermediate / fast</h3>
+<p><img data-src="img/class2/chazot_dorsales-02.png"></p>
+</div>
+</div></div>
+<div class="r-stack">
+<div class="fragment fade-out" data-fragment-index="1" style="font-size: 0.7em;">
+<ul>
+<li>1-5 cm yr<sup>-1</sup> (→ <em>Mid-atlantic ridge</em>)</li>
+<li>10-20 km width, focus of volcanism within graben</li>
+<li>Normal faults → hydrothermal systems</li>
+<li>Limited magma production → discontinuous in time and space</li>
+<li>No magma reservoir → coalescence of small magma pockets</li>
+<li>Usually small edifices → destroyed by plate movements</li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="1" style="font-size: 0.7em;">
+<ul>
+<li>Intermediate: (→ <em>Juan de Fuca</em>) to fast: 9-18 5-9 yr<sup>-1</sup> (→ <em>Southeastern Indian ridge</em>)</li>
+<li>Axial dome → central ridge &lt;5 km width + no graben</li>
+<li>Off axis volcanoes up to tens of km from center</li>
+<li>Some ± mature magma reservoir</li>
+<li>Higher magma supply → diversity in emplacement processes</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="convergence-subduction" class="slide level2">
+<h2>Convergence: <span class="alert">Subduction</span></h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<ul>
+<li>40’000 km</li>
+<li>Importance of age
+<ul>
+<li>Young → thin → hot → <span class="alert">flat</span> (10-30°)</li>
+<li>Old → thick → cold → <span class="alert">steep</span> (up to 80°)</li>
+</ul></li>
+</ul>
+<div class="fragment">
+<ul>
+<li><strong>Steep</strong>:
+<ul>
+<li><span class="alert">Slab rollback</span> + <span class="alert">break-off</span></li>
+<li>Can reach <span class="alert">lower mantle</span></li>
+</ul></li>
+</ul>
+</div>
+</div><div class="column" style="width:52%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/flatslab.png"></p>
+<figcaption>Steep (top) vs flat (bottom) slabs (<a href="https://www.usgs.gov/media/images/comparison-steep-subduction-and-flat-slab-subduction">Source</a>)</figcaption>
+</figure>
+</div>
+</div></div>
+<aside class="notes">
+<ul>
+<li>Faible pendage: Cascades, Paama, Costa Rica, Chili central, Andes australes</li>
+<li>Pendage élevé: Marainnes</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="convergence-types-of-arcs" class="slide level2">
+<h2>Convergence: <span class="alert">Types of arcs</span></h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/chazot_arcs.png"></p>
+<figcaption>Arc types after <span class="citation" data-cites="Chazot2017">Chazot et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2017</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+<p>Classification based on <span class="alert">geodynamic context</span> + nature of the <span class="alert">lithosphere</span></p>
+<ul>
+<li>Reflect <span class="alert">accretion speeds</span></li>
+<li>Variable <span class="alert">length</span> + <span class="alert">duration</span></li>
+</ul>
+<aside class="notes">
+<ul>
+<li>Arcs intraoceaniques: plaque oceanique</li>
+<li>Continentaux: continental thickness of 20-40 km</li>
+<li>Plus epais → andin → altiplano</li>
+</ul>
+<p><strong>accretion speeds</strong></p>
+<ul>
+<li>Atlantic + mediteranean: 2 arcs</li>
+<li>Indian: 1 huge (Sumatra + Java)</li>
+<li>Rest: Pacific</li>
+</ul>
+<p><strong>age</strong> Philippines/Indonesia = micro-plates, rapidly changing</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="convergence-complexity" class="slide level2">
+<h2>Convergence: <span class="alert">Complexity</span></h2>
+<div class="columns">
+<div class="column" style="width:40%;">
+<h3 id="japan">Japan</h3>
+<p><img data-src="img/class2/chazot_arc_japan.png" class="img-up-50"></p>
+</div><div class="column" style="width:60%;">
+<div class="fragment" data-fragment-index="1">
+<h3 id="aeolian-islands">Aeolian islands</h3>
+<p><img data-src="img/class2/chazot_arc_aeolian.png" class="img-up-50"></p>
+</div>
+</div></div>
+<div class="columns">
+<div class="column" style="width:40%;">
+<div class="img-up-50">
+<ul>
+<li>4 subduction zones</li>
+<li>Different ages</li>
+</ul>
+</div>
+</div><div class="column" style="width:60%;">
+<div class="fragment img-up-50" data-fragment-index="1">
+<ul>
+<li>2 subduction zones</li>
+<li>3 different plates</li>
+</ul>
+</div>
+</div></div>
+</section>
+<section id="intraplate" class="slide level2">
+<h2>Intraplate</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/chazot_types.png" style="width:80.0%"></p>
+<figcaption>Intraplate volcanoes younger than 1 Ma (<span class="citation" data-cites="Chazot2017">Chazot et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2017</a>)</span>)</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section id="intraplate-plumes-hot-spots" class="slide level2">
+<h2>Intraplate: <span class="alert">Plumes &amp; hot spots</span></h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<div class="r-stack">
+<div class="fragment fade-out" data-fragment-index="1">
+<ul>
+<li>Tomography → down to 400-500 km depth</li>
+<li>Long- vs short-lived → differences in magma production</li>
+<li>Very complex, still debated → several models</li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="1">
+<p><strong>3 main types:</strong></p>
+<ol type="1">
+<li><strong>Major</strong> → directly from D layer</li>
+<li><strong>Secondary</strong> → lower mantle dome</li>
+<li>Shallow from astenosphere convection</li>
+</ol>
+</div>
+</div>
+</div><div class="column" style="width:52%;">
+<p><img data-src="img/class2/chazot_plume_2.png"></p>
+</div></div>
+</section>
+<section id="intraplate-continental" class="slide level2">
+<h2>Intraplate: <span class="alert">Continental</span></h2>
+<div class="columns">
+<div class="column" style="width:60%;">
+<p><strong>Mostly lithospheric material</strong></p>
+<p>Massif central:</p>
+<ul>
+<li><span class="alert">Thermal anomaly</span> → lithosphere thinning</li>
+<li><span class="alert">Astenosphere flux</span> → Alpes</li>
+<li><span class="alert">Thermal erosion</span></li>
+</ul>
+<div class="fragment img-up-50">
+<p>Other sources of astenosphere flux:</p>
+<ul>
+<li>Slab break-off → <em>Etna</em></li>
+<li>MOR subduction</li>
+<li>Convection around cratons</li>
+<li>Hot spots → <em>Canary island</em>s</li>
+</ul>
+</div>
+</div><div class="column" style="width:40%;">
+<p><img data-src="img/class2/chazot_massif-central.png"></p>
+</div></div>
+</section>
+<section id="intraplate-large-igneous-provinces" class="slide level2">
+<h2>Intraplate: <span class="alert">Large igneous provinces</span></h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/self_lips.png"></p>
+<figcaption><span class="citation" data-cites="Self2014">Self et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2014</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+<aside class="notes">
+<ol type="1">
+<li><span class="alert">Large</span>: A&gt;10<sup>5</sup> km<sup>2</sup>, V&gt;10<sup>5</sup> km<sup>3</sup>,</li>
+<li><span class="alert">Long</span>: Up to 50 Ma, multiple paroxysms (1-5 Ma) → 75% of the volume</li>
+<li><span class="alert">Intraplate</span></li>
+</ol>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="intraplate-lips-traps-and-oceanic-plateaux" class="slide level2">
+<h2>Intraplate LIPS: <span class="alert">Traps and Oceanic plateaux</span></h2>
+<div class="columns">
+<div class="column" style="width:30%;">
+<ul>
+<li>Large volumes + short durations → Ma</li>
+<li>High (5-15%) fusion rates from plume head</li>
+<li>Diameter → 500’s km</li>
+<li>Importance for strategic minerals</li>
+</ul>
+</div><div class="column" style="width:70%;">
+<p><img data-src="img/class2/chazot_trap.png"></p>
+</div></div>
+</section>
+<section id="intraplate-lips-colombia-river-flood" class="slide level2">
+<h2>Intraplate LIPS: <span class="alert">Colombia River Flood</span></h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/crfb.png" style="width:90.0%"></p>
+<figcaption><span class="citation" data-cites="Kasbohm2018">Kasbohm and Schoene (<a href="#/bibliography" role="doc-biblioref" onclick="">2018</a>)</span>, <span class="citation" data-cites="Kasbohm2022">Kasbohm (<a href="#/bibliography" role="doc-biblioref" onclick="">2022</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Miocene → 17-15.5 Ma</li>
+<li>175’000 km<sup>3</sup> in 1.5 Ma, maximum thickness of 3’500 m</li>
+<li>300 individual flows of mean volume = 580 km<sup>3</sup></li>
+<li>Maximum flow length = 600 km <span class="alert">without changes</span> in composition</li>
+</ul>
+</div>
+</section>
+<section id="intraplate-lips-rifts" class="slide level2">
+<h2>Intraplate LIPS: <span class="alert">Rifts</span></h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<h3 id="passive-rifting">Passive rifting</h3>
+<p>Driven by <span class="alert">far-field plate extension</span></p>
+<p><img data-src="img/class2/rift_passive.png" class="img-up-50" style="width:90.0%"></p>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<h3 id="active-rifting">Active rifting</h3>
+<p>Driven by <span class="alert">mantle plume</span></p>
+<p><img data-src="img/class2/rift_active.png" class="img-up-50" style="width:90.0%"></p>
+</div></div>
+<div class="img-up-75" style="width:100%; display:flex; justify-content:center; text-align: center">
+<p>→ <strong>Ratio of <span class="alert">tectonic</span> vs <span class="alert">volcanic</span> drivers in accomodating <span class="alert">extension</span></strong></p>
+</div>
+</section>
+<section id="intraplate-lips-active-rift" class="slide level2">
+<h2>Intraplate LIPS: <span class="alert">Active rift</span></h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<p><strong>Ethiopian rift</strong></p>
+<ul>
+<li>Two episodes of traps followed by recent volcanism</li>
+<li>Mainly astenosphere → storage close to Moho</li>
+</ul>
+</div><div class="column" style="width:52%;">
+<p><img data-src="img/class2/chazot_ethiopia.png"></p>
+</div></div>
+<div class="fragment">
+<ul>
+<li><span class="alert">Axial volcanoes</span> → <em>Erta Ale</em>, <em>Oldoino Lengay</em>
+<ul>
+<li>Composition: <span class="alert">plumes</span></li>
+</ul></li>
+<li><span class="alert">Marginal volcanoes</span> → <em>Kilimandjaro</em>
+<ul>
+<li>Composition: <span class="alert">lithospheric component</span> → 40 km-thick crust</li>
+<li>Convection around <em>Tanzanian craton</em></li>
+</ul></li>
+</ul>
+</div>
+</section>
+<section id="interacting-contexts-mor-plume" class="slide level2">
+<h2>Interacting contexts: <span class="alert">MOR-Plume</span></h2>
+<div class="r-stack">
+<div class="fragment fade-out" data-fragment-index="0">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/chazot_hotspot_ridge.png" class="img-up-50"></p>
+<figcaption><span class="img-up-50">Location of main current hot spot in relation to MOR (<span class="citation" data-cites="Chazot2017">Chazot et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2017</a>)</span>)</span></figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment" data-fragment-index="0">
+<div class="columns">
+<div class="column" style="width:60%;">
+<ol type="1">
+<li><span class="alert">Independent</span>, plume gets nearer</li>
+<li><span class="alert">Onset of interaction</span>→ geochemical indication of mixing</li>
+<li><span class="alert">Overlap</span> → <span class="alert">increase</span> in magma supply → oceanic plateau / island (<em>Iceland</em>)</li>
+<li>Some overlap, <span class="alert">decrease</span> in magma supply (<em>Galápagos</em>, <em>Açores</em>)</li>
+<li><span class="alert">Independent systems</span>, no indication of mixing</li>
+</ol>
+</div><div class="column" style="width:40%;">
+<p><img data-src="img/class2/chazot_iceland.png" class="img-up-75" style="width:90.0%"></p>
+</div></div>
+</div>
+</div>
+</section>
+<section id="interacting-contexts-back-arc-bassin" class="slide level2">
+<h2>Interacting contexts: <span class="alert">Back-arc bassin</span></h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/class2/backarc.png" style="width:70.0%"></p>
+<figcaption><span class="citation" data-cites="Stern2010">Stern and Dickinson (<a href="#/bibliography" role="doc-biblioref" onclick="">2010</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+<div class="img-up-50">
+<ul>
+<li>Transition from <span class="alert">convergence</span> → <span class="alert">divergence</span></li>
+<li>Often associated with slab <span class="alert">rollback</span>, <span class="alert">retreat</span> or <span class="alert">break-off</span></li>
+</ul>
+</div>
+</section>
+<section id="how-does-magma-rise" class="slide level2">
+<h2>How does magma rise??</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" checked=""><strong>What is the structure of the Earth?</strong></label>
+<ul>
+<li>Mantle is <span class="alert">± solid</span></li>
+<li>Flows like a <span class="alert">± liquid</span> over long time scales</li>
+</ul></li>
+<li><label><input type="checkbox" checked=""><strong>Where does magma/lava come from?</strong></label>
+<ul>
+<li>Melting of upper mantle (dominantly), crust possible</li>
+<li>Melting require <span class="alert">extra mechanism</span> for geotherm to cross solidus</li>
+</ul></li>
+<li><label><input type="checkbox" checked=""><strong>What allows magma to rise to the surface?</strong></label>
+<ul>
+<li>Heat gradient → <span class="alert">convection</span></li>
+<li>Density gradient → <span class="alert">buoyancy</span></li>
+<li>= <strong>Plate tectonics</strong></li>
+</ul></li>
+</ul>
+</section></section>
+<section>
+<section id="take-home-messages" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Take home messages</h1>
+
+</section>
+<section id="summary" class="slide level2">
+<h2>Summary</h2>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="internal-earth-structure">Internal Earth Structure</h3>
+<blockquote>
+<p>The Earth is internally layered with distinct compositional and rheological boundaries. The mantle is solid but behaves as a viscous fluid over geological timescales, flowing through convection.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="partial-melting-requirements">Partial Melting Requirements</h3>
+<blockquote>
+<p>Magma forms through partial melting of mantle rock (peridotite), which requires one of three mechanisms - i) decompression, ii) increased temperature or iii) hydration - to bring the geotherm across the solidus.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="degrees-of-melting">Degrees of Melting</h3>
+<blockquote>
+<p>Melting in the mantle is always partial (2–20% melt), never reaching the liquidus temperature. In contrast, crustal anatexis can occasionally produce complete melting (~100%).</p>
+</blockquote>
+</section>
+<section id="summary-1" class="slide level2">
+<h2>Summary</h2>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="melt-escape-mechanics">Melt Escape Mechanics</h3>
+<blockquote>
+<p>Melt escapes from solid rock through interconnected pore networks, driven by density contrasts and pressure gradients → less dense melt buoyantly rises through the surrounding rock.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="melt-transitions">Melt Transitions</h3>
+<blockquote>
+<p>The progression from isolated melt pockets → mush → magma depends on melt fraction (~1% connectivity threshold, 30–50% mush-to-magma transition), determining whether material is eruptible or not.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="magma-ascent-balance">Magma Ascent Balance</h3>
+<blockquote>
+<p>The rise of magma depends on the competition between buoyancy (driving force from density contrasts) and viscosity/mechanical resistance (resisting force), modulated by crustal stress and plate geometry.</p>
+</blockquote>
+</section>
+<section id="summary-2" class="slide level2">
+<h2>Summary</h2>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="plate-tectonics-as-primary-driver">Plate Tectonics as primary driver:</h3>
+<blockquote>
+<p>Plate motion, driven primarily by slab pull, controls where and how magma forms globally by modulating pressure, temperature, and stress in the crust and mantle.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="mid-ocean-ridge-volcanism">Mid-Ocean Ridge Volcanism</h3>
+<blockquote>
+<p>The largest volcanic features on Earth (65,000 km), mid-ocean ridges continuously produce magma via decompression melting as plates diverge.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="subduction-zone-volcanism">Subduction Zone Volcanism</h3>
+<blockquote>
+<p>Subduction generates volcanoes through hydration of the descending slab and decompression melting in the mantle wedge above.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="intraplate-volcanism">Intraplate Volcanism</h3>
+<blockquote>
+<p>Intraplate volcanism is complex and reflects diverse processes (e.g., plume activity, lithospheric thinning, and astenospheric flow).</p>
+</blockquote>
+</section></section>
+<section>
+<section id="exercise" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Exercise</h1>
+
+</section>
+<section id="outline" class="slide level2">
+<h2>Outline</h2>
+<div class="columns">
+<div class="column" style="width:60%;">
+<ul>
+<li>Some partial melting has created a batch of magma at depth</li>
+</ul>
+<div class="fragment">
+<p><strong>Aim</strong>:</p>
+<ul>
+<li>Identify <strong>processes</strong>/<strong>properties</strong> that <span class="alert">drive</span>/<span class="alert">resist</span> the magma to rise to the surface
+<ul>
+<li><span class="alert">Intrinsic</span> → magma-related</li>
+<li><span class="alert">Extrinsic</span> → host rock-related</li>
+</ul></li>
+</ul>
+</div>
+</div><div class="column" style="width:5%;">
+
+</div><div class="column img-up-75" style="width:35%;">
+<p><img data-src="img/class3/volcano_section_luca.png" class="img-up-75"></p>
+</div></div>
+</section>
+<section id="intrinsic-parameters" class="slide level2">
+<h2>Intrinsic parameters</h2>
+<div class="columns">
+<div class="column" style="width:60%;">
+<ul>
+<li><strong>Magma = melt + crystals + volatiles</strong></li>
+<li>At depth:
+<ul>
+<li>Volatiles = dissolved</li>
+<li>Crystals = absent/small</li>
+</ul></li>
+</ul>
+<div class="fragment">
+<ul>
+<li><strong>How will these phase change with:</strong>
+<ul>
+<li>Time?</li>
+<li>Depth?</li>
+<li>Temperature?</li>
+</ul></li>
+</ul>
+</div>
+<div class="fragment">
+<ul>
+<li><strong>What <span class="alert">properties</span> do these phases control?</strong></li>
+</ul>
+</div>
+</div><div class="column" style="width:5%;">
+
+</div><div class="column img-up-75" style="width:35%;">
+<p><img data-src="img/class3/volcano_section_luca.png" class="img-up-75"></p>
+</div></div>
+</section>
+<section id="extrinsic-parameters" class="slide level2">
+<h2>Extrinsic parameters</h2>
+<div class="columns">
+<div class="column" style="width:60%;">
+<ul>
+<li><strong>Thermal</strong> gradient</li>
+<li><strong>Pressure</strong> gradient</li>
+<li><strong>Behaviour</strong> → ductile vs brittle</li>
+<li><strong>Heterogeneities</strong>
+<ul>
+<li>Composition</li>
+<li>Density</li>
+<li>…</li>
+</ul></li>
+<li><strong>Stresses</strong> → geodynamics</li>
+<li><strong>Mature</strong>/<strong>immature</strong> systems</li>
+</ul>
+</div><div class="column" style="width:5%;">
+
+</div><div class="column img-up-75" style="width:35%;">
+<p><img data-src="img/class3/volcano_section_luca.png" class="img-up-75"></p>
+</div></div>
+</section>
+<section id="questions" class="slide level2">
+<h2>Questions</h2>
+<div class="columns">
+<div class="column" style="width:60%;">
+<ol type="1">
+<li>What allows <span class="alert">melt</span> to escape the deep reservoir?</li>
+<li>What allows/controls alert <span class="alert">melt ascent</span>?</li>
+<li>What controls whether melt with <span class="alert">rise</span>, <span class="alert">stop</span>, create a <span class="alert">new reservoir</span>?</li>
+<li>What controls <span class="alert">melt evolution</span> in shallow storage?</li>
+<li>What causes magma to <span class="alert">reach the surface</span>?</li>
+<li>What controls <span class="alert">explosive</span> vs <span class="alert">effusive</span> eruptions?</li>
+</ol>
+</div><div class="column" style="width:5%;">
+
+</div><div class="column img-up-75" style="width:35%;">
+<p><img data-src="img/class3/volcano_section_luca.png" class="img-up-75"></p>
+</div></div>
+<!-- 
+- Start with intuition: *"One is lighter than the other"*
+- Formulate a physical assumption: *"There must be a pressure gradient"*
+
+
+Mobility?
+What drives it?
+What stops it?
+
+Magma cools because the crust is cooler than the magma
+- Cooling → crystallisation → increased viscosity
+As it rises, magma decompresses
+- Bubble formation → buoyancy
+- Loss of volatiles → increased in melt viscosity
+
+Magma propagation
+- Storage and ascent are influenced by the mechanical properties and behavior of the crust, including its ability to deform, flow, or fracture
+- Will magma stall because of increased viscosity? Or will bubble expansion accelerate magma to the surface in an explosive eruption?
+
+
+
+porosity
+permeability
+coalescence → percolation
+pressure gradient:
+  density difference → buoyancy → **main barrier** = resistance
+  static load
+
+resistance:
+  viscosity increases more rapidly than buoyancy
+  → if vertical gradient opposes rise, can it spread laterally?
+
+- Explosive vs Effusive
+- Eruption vs no eruption
+
+
+From Burgisser and Degruyter:
+
+Small-scale magmatic processes that are important at **shallow levels** concern the three phases that make magma. 
+
+1. **melt**, contains dissolved volatiles that have evolving solubilities and that are regulated by chemical reactions. 
+2. **gas bubbles** that successively nucleate, grow, and coalesce, possibly creating pathways for the gas to escape from the magma. 
+3. **crystals** that also nucleate, grow, and may change shape during ascent. 
+
+There are four main large-scale magmatic processes. 
+
+1. how magma as a whole (melt, bubbles, and crystals) flows under stress, which drove scientists to study its rheological properties. 
+2. how the gas can escape out of the foamy magma, which brought forth the concept of outgassing.
+3. how the geometry of the volcanic conduit influences magma ascent, which involves the characterization of the various plumbing systems feeding volcanoes.
+4. interactions between the magma-filled conduit and the rest of the volcanic edifice.
+ -->
+</section></section>
+<section>
+<section id="references" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>References</h1>
+
+</section>
+<section id="bibliography" class="slide level2 smaller scrollable">
+<h2>Bibliography</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Chazot2017" class="csl-entry" role="listitem">
+Chazot G, Lénat J-F, Maury RC, et al (2017) <span>Volcanologie</span>. De Boeck Supérieur, Louvain-la-Neuve Paris
+</div>
+<div id="ref-Detay2017" class="csl-entry" role="listitem">
+Detay M (2017) <span>Traité de volcanologie physique</span>, 2nd edn. Lavoisier, Paris
+</div>
+<div id="ref-Kasbohm2022" class="csl-entry" role="listitem">
+Kasbohm J (2022) Flood basalt buildup warms climate. Nature Geoscience 15:342–343. <a href="https://doi.org/10.1038/s41561-022-00944-z">https://doi.org/10.1038/s41561-022-00944-z</a>
+</div>
+<div id="ref-Kasbohm2018" class="csl-entry" role="listitem">
+Kasbohm J, Schoene B (2018) Rapid eruption of the <span>Columbia River</span> flood basalt and correlation with the mid-<span>Miocene</span> climate optimum. Science Advances 4:eaat8223. <a href="https://doi.org/10.1126/sciadv.aat8223">https://doi.org/10.1126/sciadv.aat8223</a>
+</div>
+<div id="ref-lockwood2022_volcanoes" class="csl-entry" role="listitem">
+Lockwood JP, Hazlett RW, de la Cruz-Reyna S (2022) Volcanoes: <span>Global</span> perspectives, 2nd edn. Wiley-Blackwell
+</div>
+<div id="ref-parfitt2023fundamentals" class="csl-entry" role="listitem">
+Parfitt E, Wilson L, Kerber L (2023) Fundamentals of physical volcanology, 2nd edn. Wiley-Blackwell
+</div>
+<div id="ref-Self2014" class="csl-entry" role="listitem">
+Self S, Schmidt A, Mather TA (2014) <a href="https://doi.org/10.1130/2014.2505(16)">Emplacement characteristics, time scales, and volcanic gas release rates of continental flood basalt eruptions on <span>Earth</span></a>. In: Volcanism, <span>Impacts</span>, and <span>Mass Extinctions</span>: <span>Causes</span> and <span>Effects</span>. Geological Society of America
+</div>
+<div id="ref-Sparks2019" class="csl-entry" role="listitem">
+Sparks RSJ, Annen C, Blundy JD, et al (2019) Formation and dynamics of magma reservoirs. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences 377:20180019. <a href="https://doi.org/10.1098/rsta.2018.0019">https://doi.org/10.1098/rsta.2018.0019</a>
+</div>
+<div id="ref-Stern2010" class="csl-entry" role="listitem">
+Stern RJ, Dickinson WR (2010) The <span>Gulf</span> of <span>Mexico</span> is a <span>Jurassic</span> backarc basin. Geosphere 6:739–754. <a href="https://doi.org/10.1130/GES00585.1">https://doi.org/10.1130/GES00585.1</a>
+</div>
+</div>
+
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="class2_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="class2_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/reveal-animate/plugin.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/reveal-animate/svg.min.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/reveal-animate/js-yaml.min.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/verticator/verticator.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="class2_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="class2_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'chalkboard': {"buttons":true},
+'animate': {"autoplay":true},
+'verticator': {"themetag":"h1","color":"","inversecolor":"","skipuncounted":false,"clickable":true,"position":"auto","offset":"3vmin","autogenerate":true,"tooltip":"title","scale":0.75,"debug":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'fast',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1050,
+
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, RevealAnimate, Verticator, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script>
+    (function () {
+      function boot() {
+        if (!window.Reveal) return setTimeout(boot, 50);
+
+        function update() {
+          const slides = Array.from(document.querySelectorAll(".reveal .slides section"))
+            .filter(s => !s.classList.contains("stack"))
+            // ignore hidden slides
+            .filter(s => s.getAttribute("data-visibility") !== "hidden");
+
+          const groups = new Map();
+
+          for (const slide of slides) {
+            const h = slide.querySelector("h1, h2, h3");
+            if (!h) continue;
+            const t = h.textContent.trim();
+            if (!groups.has(t)) groups.set(t, []);
+            groups.get(t).push(h);
+          }
+
+          for (const [title, hs] of groups.entries()) {
+            if (hs.length < 2) continue;
+            hs.forEach((h, i) => {
+              h.textContent = `${title} (${i + 1}/${hs.length})`;
+            });
+          }
+        }
+
+        Reveal.on("ready", update);
+        update();
+      }
+
+      boot();
+    })();
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>

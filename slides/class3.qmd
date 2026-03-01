@@ -7,26 +7,93 @@ date: "March 2, 2026"
 # suppress-bibliography: true
 --- 
 
+# https://e5k.github.io/Volcano/ {background-color="#2F4647" style="font-size: 0.8em;"}
 
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class1/qr.png){width=40%}
+:::
+
+## Intraplate LIPS: [Active rift]{.alert}
+
+:::: {.columns}
+::: {.column width="48%"}
+**Ethiopian rift**
+
+- [Marginal volcanoes]{.alert} → *Kilimandjaro*
+  - Composition: [lithospheric component]{.alert}
+  - Convection around *Tanzanian craton*
+
+:::
+
+::: {.column width="52%"}
+
+::: {.r-stack .stack-top}
+::: {.fragment .fade-out data-fragment-index="1"}
+![](img/class2/chazot_ethiopia.png)
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@Adams2018](img/class3/tanzanian_craton.jpg){width=95%}
+:::
+:::
+
+
+
+:::
+::::
+
+::: {.notes}
+
+- [Afar plume](https://www.researchgate.net/publication/364763837_A_complex_mantle_plume_head_below_East_Africa-Arabia_shaped_by_the_lithosphere-asthenosphere_boundary_topography/figures?lo=1) (maybe merged with Kenya and Levant plumes) 
+- Lithospheric contamination by [Tanzanian craton](https://www.researchgate.net/publication/327821244_Relationships_Between_Lithospheric_Structures_and_Rifting_in_the_East_African_Rift_System_A_Rayleigh_Wave_Tomography_Study/figures?lo=1) → craton splits the rift
+
+**Tanzanian craton**:
+
+- Archean in age (~2.5–3.0 billion years old)
+- Very thick lithospheric roots → Cold, rigid mantle lithosphere
+- Chemically depleted, buoyant mantle
+
+:::
 
 
 ## Last week on...
 
-We developed an [intuition]{.alert} about factors controlling generation and transport of magma...
 
-- [ ] **Intrinsic characteristics of the magma**
+:::: {.columns}
+::: {.column width="63%"}
+- [x] **Intrinsic characteristics of the magma**
     - Density, rheology (→viscosity), compressibility
     - f(chemical composition, dissolved/exsolved gas content, temperature, crystallinity)<sub>x,y,z,t</sub>
-- [ ] **Extrinsic parameters** 
+- [x] **Extrinsic parameters** 
     - Density, strength, and stress state of the surrounding crust
     - Pre-existing weaknesses and structures in the crust
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="33%"}
+![](img/class3/volcano_section_luca.png){.img-up-75}
+:::
+::::
+
+
+<!-- We developed an [intuition]{.alert} about factors controlling generation and transport of magma... -->
+
+
 
 
 ## Today's objectives
 
 
-- Review the concept of [viscosity]{.alert} and [density]{.alert} how they affect **rheology** and, in turn, understand their roles in magma [generation]{.alert} and [transportation]{.alert}
-- Review the [main mechanisms]{.alert} for [magma transportation]{.alert} and [storage]{.alert} at **depth**
+- [ ] Review the concept of [viscosity]{.alert} and [density]{.alert} how they affect **rheology** and, in turn, understand their roles in magma [generation]{.alert} and [transportation]{.alert}
+- [ ] Review the [main mechanisms]{.alert} for [magma transportation]{.alert} and [storage]{.alert} at **depth**
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+### Exercise
+
+- Computation of density and viscosity
 
 ## Magma phases
 
@@ -149,17 +216,19 @@ We developed an [intuition]{.alert} about factors controlling generation and tra
 ::: {.notes}
 
 **SiO₂ melt:**
-Structure = a fully polymerized 3D network of SiO₄ tetrahedra
-Tetrahedra are linked by bridging oxygens (BO)
-No free oxygens, no charge-balancing cations → very high viscosity 
+
+- Structure = a fully polymerized 3D network of SiO₄ tetrahedra
+- Tetrahedra are linked by bridging oxygens (BO)
+- No free oxygens, no charge-balancing cations → very high viscosity 
 
 **Network forming ions (Si⁴⁺, Al³⁺)**
-Occupy tetrahedral sites
-Create or extend the polymerized network
-Increase the number of bridging oxygens
-More network formers → more connectivity → ore BO → higher viscosity
 
-**Network-modifying ions** (Na⁺, K⁺, Ca²⁺, Mg²⁺, Fe²⁺)
+- Occupy tetrahedral sites
+- Create or extend the polymerized network
+- Increase the number of bridging oxygens
+- More network formers → more connectivity → ore BO → higher viscosity
+
+- **Network-modifying ions** (Na⁺, K⁺, Ca²⁺, Mg²⁺, Fe²⁺)
 
 
 :::
@@ -270,6 +339,11 @@ More network formers → more connectivity → ore BO → higher viscosity
 :::
 
 ::: {.notes}
+
+- $\eta$ → eta 
+- $\dot{\gamma}$ → gamma
+- $\tau$ → tau
+- $\nu$ → nu
 
 - **Dynamic viscosity**: force required to move a fluid → “How hard is it to deform this stuff?”
   - Shear resistance
@@ -382,18 +456,18 @@ More network formers → more connectivity → ore BO → higher viscosity
 
 
 :::: {.columns}
-::: {.column width="48%"}
+::: {.column width="100%"}
 
-![@LESHER2015113](img/class3/lesher_spera_encyclopedia-01.png){width=85%}
-
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-![@Giordano2008](img/class3/giordano-02.png)
+![@LESHER2015113](img/class3/lesher_spera_encyclopedia-01.png){width=40%}
 
 :::
+<!-- ::: {.column width="4%"} -->
+<!-- ::: -->
+<!-- ::: {.column width="48%"} -->
+
+<!-- ![@Giordano2008](img/class3/giordano-02.png) -->
+
+<!-- ::: -->
 ::::
 
 ::: {.img-up-50 style="font-size: 0.8em;"}
@@ -429,7 +503,7 @@ More network formers → more connectivity → ore BO → higher viscosity
 
 ::: {.img-up-50 style="font-size: 0.8em;"}
 - Both **crystal** [fraction]{.alert} and [shape]{.alert} affect viscosity
-- $\Phi_c$: **Critical value** → particles start to interact → [yield strength]{.alert}
+- $\Phi_c$: **Critical value** → particles start to interact
 - $\Phi_m$: **Maximum packing** → hyper-concentration → deformation depends on [solid fraction]{.alert}
 
 :::
@@ -487,6 +561,12 @@ More network formers → more connectivity → ore BO → higher viscosity
 ![@LESHER2015113](img/class3/lesher_spera_encyclopedia-04.png){width=90%}
 :::
 ::::
+
+::: {.notes}
+
+- 1 GPa → base of continental crust ~ moho
+
+:::
 
 
 ---
@@ -648,7 +728,7 @@ Relationship between [melt]{.alert} and [host rock]{.alert} properties control *
 | [Density]{.alert}         | Melt < Host                  | Melt ≤ or ≈ Host                   | Melt > Host (mafic) or < (felsic)      |
 | [Buoyancy]{.alert}        | Strongly positive            | Weakly positive / neutral          | Variable (often stress-controlled)     |
 | [Host behavior]{.alert}   | Solid-state creep            | Plastic                       | Brittle fracture / faulting            |
-| [Melt mobility]{.alert}   | Porous flow / channelization | Diapir          | Dyke propagation                       |
+| [Melt mobility]{.alert}   | Porous flow / channelization | Diapir          | Dike propagation                       |
 
 :::
 
@@ -671,6 +751,11 @@ Relationship between [melt]{.alert} and [host rock]{.alert} properties control *
 :::
 ::::
 
+::: {.notes}
+
+Centrifuge experiments (at  2000 g) of rise of lighter viscous material (1400 kg/m3; layers 2 and 2′) into denser viscous material (1480-1560 kg/m3; layers 3, 4 and 5); c schematic section view of the model before deformation; d section of model after 310 s in the centrifuge; e section of model after 505 s (Ramberg 1981)
+
+:::
 
 ## Diapir rise
 
@@ -679,8 +764,8 @@ Relationship between [melt]{.alert} and [host rock]{.alert} properties control *
 
 - Rise → make space by return flow → plastic / creep
 - Heat conducted from diapir to host rock
-  - Increase $\eta$ host rock
-  - Decrease $\eta$ intrusion
+  - Decrease $\eta$ host rock
+  - Increase $\eta$ intrusion
 - $\eta$ host rock increases towards surface as host rock cools
 - Base of the continental crust → most plumes halt
 
@@ -755,6 +840,11 @@ Simple model based on Stokes' law
 
 → Ignoring exchanges of heat, evolution of viscosity etc
 
+- $9\eta$ → considers diapir is rigid
+  - No internal deformation
+  - No slip boundary
+- $3\eta$ → considers diapir can deform → drag is reduced
+
 :::
 
 --- 
@@ -809,7 +899,7 @@ Option 3: **Change in stress field**
 - LNB: Depends on diapir composition
   - **Mantle plume:** Base of lithosphere
   - **Mafic**: Moho
-  - **Graint**: Mid crust
+  - **Granit**: Mid crust
 
 - Large diapirs might melt the crust through heat transfer → e.g. create a secondary rhyolite diapir rising through the shallow crust above
   - If sufficient supply, plume will flatten and increase strain rate
@@ -832,7 +922,7 @@ Option 3: **Change in stress field**
 :::
 
 ::: {.fragment data-fragment-index="2"}
-- Criteria for onset of [hydraulic fracturation]{.alert} → **dykes**
+- Criteria for onset of [hydraulic fracturation]{.alert} → **dikes**
 :::
 
 :::
@@ -863,8 +953,8 @@ Option 3: **Change in stress field**
 
 ::: {.notes}
 
-> Diapirs may be a viable means for the rise of magma in the crust although, because of the limitations discussed in the previous section, **they are likely not the predominant mode, especially at shallow levels**
-
+> Diapirs possible rise of magma in the crust but **likely not the predominant mode, especially at shallow levels**
+- However → can contribute to fracturing host rock
 - First chart: red = buoyancy of a plume coming from the Moho
 
 :::
@@ -1423,6 +1513,74 @@ competing forces between regional and edifice
 
 :::
 
+
+# Take home messages {background-color="#2F4647"}
+
+## Summary
+
+<span style="font-size: 0.5em;"></span>
+
+### Viscosity is key to rheology
+
+> Viscosity measures how a fluid deforms to the application of a stress. It is a key property controlling magma flow and can range over 10+ orders of magnitude. Silica polymerisation controls viscosity, with felsic melts being more viscous than mafic ones.
+
+<span style="font-size: 0.5em;"></span>
+
+### Viscosity is modulated by temperature and water
+
+> Viscosity changes as a function of temperature, which can induce an Arrhenain behaviour. Water content too: in felsic magma - which are more sensible to water content than mafic ones, 2 wt% H₂O can lower viscosity by 5 orders of magnitude. 
+
+<span style="font-size: 0.5em;"></span>
+
+### Crystals create a critical threshold 
+
+> Crystal fraction controls whether a magma behaves as a fluid or a solid; reaching the critical packing fraction (Φc) introduces yield strength, and exceeding maximum packing (Φm) locks the system into rigid behavior.
+
+
+## Summary
+
+<span style="font-size: 0.5em;"></span>
+
+### Density contrasts drive buoyancy 
+
+> At depth, silicate melts are 10–20% less dense than equivalent solids, creating the buoyant forces driving ascent. However, density contrasts change dramatically from mantle to crust. 
+
+<span style="font-size: 0.5em;"></span>
+
+### Diapirs rise until stress ≥ buoyancy
+
+> Diapir ascent is controlled by the balance between buoyancy-driven rise and host rock viscous resistance. Most mafic plumes halt at the base of the continental crust, whereas felsic plumes can penetrate the crust (e.g., subduction).
+
+<span style="font-size: 0.5em;"></span>
+
+### Dike formation
+
+> When the host rock becomes brittle, magma transport is dominated by magma-filled fractures. Dikes are sub-vertical fractures that propagate perpendicular to the least principal stress by focusing stress at their tips. They dominantly propagate independently of pre-existing fractures.
+
+## Summary
+
+<span style="font-size: 0.5em;"></span>
+
+### Dike propagation
+
+> Dike ascent and its trajectory through the crust depends on internal factors (magma excess pressure, volatiles), external factors (regional and local stress, properties of the layers it penetrates), and interactions between them (buoyancy forces). Ascent stops when magma supply decreases, host rock becomes stronger than buoyancy, dikes cool, or crystallization increases viscosity.
+
+<span style="font-size: 0.5em;"></span>
+
+### Sill formation
+
+> When a dike reaches neutral buoyancy or a structurally stronger layer, sills can form. If sufficient magmatic pressure remains in the system (e.g., magma supply, residual buoyancy and the dike's tail), sub-horizontal intrusions can form. With time and with sufficient deep magma supply to create repeated intrusions, the emplacement of a system of sills can initiate the formation of a magma chamber.
+
+<!-- 
+---
+
+
+## Questions to think about
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+- Why are the rise speeds of diapirs and dikes so different?
+- Why does magma rising from the mantle not necessarily reach the surface to erupt? -->
 
 
 # References {background-color="#2F4647"}

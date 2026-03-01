@@ -117,8 +117,8 @@ date: "February 16, 2026"
 ### From source to impacts
 
 - Generation and supply of melt from the mantle
-- Accumulation of magma in crustal reservoirs and 
-- Transport of magma between and within storage regions and to the surface
+- Accumulation of magma in crustal reservoirs
+- Transport of magma between storage regions and to surface
 - Interactions with society
 
 ::: {.fragment}
