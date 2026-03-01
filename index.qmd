@@ -47,17 +47,21 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
 ### 2 mars: Melt properties & transport at depth                                                           
 
 - **Assistant** [Simon Thivet](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/simon-thivet) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Material:**
-- **TP:** Viscosity, density, solubility
+- **Material:** [HTML](slides/class3.html) - [PDF](slides/class3.pdf)
+- **Encyclopedia chapters:** 
+  - Chapter 5 - Thermodynamic and Transport Properties of Silicate Melts and Magma
+  - Chapter 6 - Chemical Thermodynamics and the Study of Magmas
+  - Chapter 10 - Magma Transport in Dikes
+- **TP:** Calculation of viscosity & density
 
 ### 9 mars: Transport & storage shallow level                                            
 
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Material:**
+- **Material:** 
 - **TP:** Monitoring & surface deformation
 
 ### 16 mars: Eruption triggering & effusive vs explosive                                                            
- 
+
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
 - **Material:**
 - **TP:** Bubble regime in the conduit

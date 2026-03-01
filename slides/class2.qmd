@@ -531,6 +531,11 @@ Under pression/temperature conditions in the upper mantle, [melts]{.alert} have 
 :::
 
 ::: {.notes}
+
+- **Driver**: Density contrast
+- **Allows**: Porosity + permeability
+- **Prevents**: Viscosity
+
 - What **drives** the melt to escape?
   - Density contrast → buoyancy
   - Pressure contrast → pressure gradient in upper mantle → crust
@@ -550,7 +555,7 @@ Under pression/temperature conditions in the upper mantle, [melts]{.alert} have 
 ![](img/class2/grains_sketch.png)
 :::
 
-Using [Darcy's law]{.alert} as a framework, use your intuition to identify what [quantitie]{.alert}/[physical processes]{.alert}
+Using [Darcy's law]{.alert} as a framework, use your intuition to identify what [quantity]{.alert}/[physical processes]{.alert}
 
 - **drive** the melt to escape?
 - **allow** the melt to escape?
@@ -932,8 +937,12 @@ force of plate motion
 
 
 ::: {.notes}
+
+
 - Faible pendage: Cascades, Paama, Costa Rica, Chili central, Andes australes
-- Pendage élevé: Marainnes
+- Pendage élevé: Mariannes
+  - Slab retreat
+  - Can reach lower mantle → crust recycling
 :::
 
 
@@ -953,9 +962,11 @@ Classification based on [geodynamic context]{.alert} + nature of the [lithospher
 
 ::: {.notes}
 
-- Arcs intraoceaniques: plaque oceanique
-- Continentaux: continental thickness of 20-40 km
-- Plus epais → andin → altiplano
+- **Arcs intraoceaniques**: plaque oceanique
+  - Usually one is **colder/heavier** → Isu-Bonin
+  - Or there was the formation of an oceanic plateau
+- **Péri-continentaux**: continental thickness of 20-40 km
+- **Andin**: Plus epais → andin → altiplano
 
 
 **accretion speeds**
@@ -1153,7 +1164,7 @@ Driven by [mantle plume]{.alert}
 ::: {.column width="48%"}
 **Ethiopian rift**
 
-- Two episodes of traps followed by recent volcanism
+- Large mantle plume
 - Mainly astenosphere → storage close to Moho
 
 :::
@@ -1171,6 +1182,14 @@ Driven by [mantle plume]{.alert}
 - [Marginal volcanoes]{.alert} → *Kilimandjaro*
   - Composition: [lithospheric component]{.alert} → 40 km-thick crust
   - Convection around *Tanzanian craton*
+:::
+
+::: {.notes}
+
+- [Afar plume](https://www.researchgate.net/publication/364763837_A_complex_mantle_plume_head_below_East_Africa-Arabia_shaped_by_the_lithosphere-asthenosphere_boundary_topography/figures?lo=1) (maybe merged with Kenya and Levant plumes) 
+- Lithospheric contamination by [Tanzanian craton](https://www.researchgate.net/publication/327821244_Relationships_Between_Lithospheric_Structures_and_Rifting_in_the_East_African_Rift_System_A_Rayleigh_Wave_Tomography_Study/figures?lo=1) → craton splits the rift
+
+
 :::
 
 
@@ -1407,8 +1426,8 @@ Driven by [mantle plume]{.alert}
 ::: {.column width="60%"}
 
 1. What allows [melt]{.alert} to escape the deep reservoir?
-2. What allows/controls alert [melt ascent]{.alert}?
-3. What controls whether melt with [rise]{.alert}, [stop]{.alert}, create a [new reservoir]{.alert}?
+2. What controls alert [melt ascent]{.alert}?
+3. What controls whether melt will [rise]{.alert}, [stop]{.alert}, create a [new reservoir]{.alert}?
 4. What controls [melt evolution]{.alert} in shallow storage?
 5. What causes magma to [reach the surface]{.alert}?
 6. What controls [explosive]{.alert} vs [effusive]{.alert} eruptions?
