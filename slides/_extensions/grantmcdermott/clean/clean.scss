@@ -460,11 +460,16 @@ span[data-code-cell] {
   margin-top: 1.5em;
 }
 
+
 .reveal {
   background-color: #fafafa; /* light gray */
 }
 // wrappers to adjust image
 
+.img-up-25 {
+  position: relative;
+  top: -25px;
+}
 .img-up-50 {
   position: relative;
   top: -50px;
@@ -472,6 +477,14 @@ span[data-code-cell] {
 .img-up-75 {
   position: relative;
   top: -75px;
+}
+.img-up-100 {
+  position: relative;
+  top: -100px;
+}
+.img-up-150 {
+  position: relative;
+  top: -150px;
 }
 .img-down-50 {
   position: relative;
@@ -558,4 +571,5 @@ span[data-code-cell] {
 .reveal .stack-top figcaption {
   position: static !important;
 }
+
 

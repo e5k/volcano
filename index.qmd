@@ -26,75 +26,75 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
 ### 16 février: The evolution of volcanology                                                                         
 
 - **Assistant** [Simon Thivet](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/simon-thivet)
-- **Material:** [HTML](slides/class1.html) - [PDF](slides/class1.pdf)
+- **Teaching material:** [HTML](slides/class1.html) - [PDF](slides/class1.pdf)
+- **TP:** Phenomenon description
 - **Encyclopedia chapters:** 
   - Introduction
   - History of Volcanology
-- **TP:** Phenomenon description
 
 ### 23 février: How and where does magma form?                                                                         
 
 - **Assistant** [Simon Thivet](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/simon-thivet)
-- **Material:** [HTML](slides/class2.html) - [PDF](slides/class2.pdf)
+- **Teaching material:** [HTML](slides/class2.html) - [PDF](slides/class2.pdf)
+- **TP:** Intuitive deduction of physical and chemical processes
 - **Encyclopedia chapters:** 
   - Chapter 1 - Melting the Earth's Upper Mantle
   - Chapter 2 - Migration of Melt
   - Chapter 3 - Plate Tectonics and Volcanism
   - Chapter 4 - The Composition and Origin of Magmas
   - Chapter 10 - Magma Transport in Dikes
-- **TP:** Intuitive deduction of physical and chemical processes
 
 ### 2 mars: Melt properties & transport at depth                                                           
 
 - **Assistant** [Simon Thivet](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/simon-thivet) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Material:** [HTML](slides/class3.html) - [PDF](slides/class3.pdf)
+- **Teaching material:** [HTML](slides/class3.html) - [PDF](slides/class3.pdf)
+- **TP:** Calculation of viscosity & density - [Exercise](exercises/class3/MeltMagmaProp.pdf) - [Answer sheet](exercises/class3/MeltMagmaProp.xlsx) - [Corrections](exercises/class3/MeltMagmaProp_ANSWERS.xlsx)
 - **Encyclopedia chapters:** 
   - Chapter 5 - Thermodynamic and Transport Properties of Silicate Melts and Magma
   - Chapter 6 - Chemical Thermodynamics and the Study of Magmas
   - Chapter 10 - Magma Transport in Dikes
-- **TP:** Calculation of viscosity & density
 
 ### 9 mars: Transport & storage shallow level                                            
 
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Material:** 
+- **Teaching material:** 
 - **TP:** Monitoring & surface deformation
 
 ### 16 mars: Eruption triggering & effusive vs explosive                                                            
 
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Material:**
+- **Teaching material:**
 - **TP:** Bubble regime in the conduit
 
 ### 23 mars: Phenomena and deposits I: Dormant/unrest & effusive   
 
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Material:**
+- **Teaching material:**
 - **TP:** Rheology of lava flows
 
 ### 30 mars: Phenomena and deposits II: Explosive                                                                    
 
-- **Assistant** [Allan Fries](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/allan-fries) & [Carolina Diaz Vecc](https://www.linkedin.com/in/carolinadiazvecino/)
-- **Material:**
+- **Assistant** [Allan Fries](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/allan-fries) & [Carolina Diaz Veccino](https://www.linkedin.com/in/carolinadiazvecino/)
+- **Teaching material:**
 - **TP:** Analogue modelling of density currents
 
 ### 13 avril: Volcano morphology & eruption classification                                
 
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Material:**
+- **Teaching material:**
 - **TP:** Calculation of tephra volumes 
 
 ### 20 avril: Case study                                                                                    
 
 - **Lecturer:** [Simon Thivet](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/simon-thivet)
 - **Assistant**
-- **Material:**
+- **Teaching material:**
 - **TP:** 
 
 ### 27 avril: Hazard assessment                                                                                      
 
 - **Assistant**
-- **Material:**
+- **Teaching material:**
 - **TP:** Questions / revision / discussion
 
 
