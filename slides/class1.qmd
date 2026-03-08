@@ -13,7 +13,7 @@ date: "February 16, 2026"
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![](img/class1/qr.png){width=40%}
+![](img/class1/qr.png){width=40% .lightbox}
 :::
 
 
@@ -31,7 +31,7 @@ date: "February 16, 2026"
 ::: {.column width="2%"}
 :::
 ::: {.column width="48%"}
-![Cotopaxi volcano](img//class1/cotopaxi.jpeg){width=80%}
+![Cotopaxi volcano](img//class1/cotopaxi.jpeg){width=80% .lightbox}
 :::
 ::::
 
@@ -54,7 +54,7 @@ date: "February 16, 2026"
 ::: {.column width="2%"}
 :::
 ::: {.column width="48%"}
-![Plymouth, Montserrat, West Indies](img//class1/plymouth.jpg){width=80%}
+![Plymouth, Montserrat, West Indies](img//class1/plymouth.jpg){width=80% .lightbox}
 :::
 ::::
 
@@ -80,7 +80,7 @@ date: "February 16, 2026"
 ::: {.column width="2%"}
 :::
 ::: {.column width="48%"}
-![Vulcanian explosion, Sakurajima, Japan](img//class1/sakurajima.png){width=80%}
+![Vulcanian explosion, Sakurajima, Japan](img//class1/sakurajima.png){width=80% .lightbox}
 :::
 ::::
  
@@ -104,7 +104,7 @@ date: "February 16, 2026"
 ::: {.column width="2%"}
 :::
 ::: {.column width="48%"}
-![Tube around Pu‘u ‘Ō‘ō](img//class1/tube.jpeg){width=80%}
+![Tube around Pu‘u ‘Ō‘ō](img//class1/tube.jpeg){width=80% .lightbox}
 :::
 ::::
 
@@ -156,7 +156,7 @@ Lifetimes of magmatic systems and processes vary widely from the
 
 :::
 ::: {.column width="70%"}
-![@UNDRR2025GAR](img//class1/gar.png)
+![@UNDRR2025GAR](img//class1/gar.png){ .lightbox}
 :::
 ::::
 
@@ -207,7 +207,7 @@ Complex **risk perception**
 
 :::
 ::: {.column width="48%"}
-![Agung 2020 (Sumatra) - Reuters](img//class1/agung2020.jpeg){width=80%}
+![Agung 2020 (Sumatra) - Reuters](img//class1/agung2020.jpeg){width=80% .lightbox}
 :::
 ::::
 
@@ -220,7 +220,7 @@ Complex **risk perception**
 
 <!-- ### Complex relationship with the Earth's spheres -->
 
-![NASA's Goddard Space Flight Center](img//class1/earth_system_diagram_print.jpg){width=80%}
+![NASA's Goddard Space Flight Center](img//class1/earth_system_diagram_print.jpg){width=80% .lightbox}
 
 :::
 ::::
@@ -234,7 +234,7 @@ Complex **risk perception**
 
 → ~**850 million** people live within 100 km of an active volcano
 
-![Country exposure to active volcanoes](img//class1/absolute_exposure_map_100km.png){width=80%}
+![Country exposure to active volcanoes](img//class1/absolute_exposure_map_100km.png){width=80% .lightbox}
 
 :::
 ::::
@@ -384,7 +384,7 @@ Please don't hesitate to come and talk to me if there is any issue about class/f
 :::
 ::: {.column}
 
-![@Sigurdsson2015d](img//class1/book_encyclopaedia.jpg)
+![@Sigurdsson2015d](img//class1/book_encyclopaedia.jpg){ .lightbox}
 
 :::
 ::::
@@ -407,7 +407,7 @@ Please don't hesitate to come and talk to me if there is any issue about class/f
 :::
 ::: {.column}
 
-![@lockwood2022_volcanoes](img//class1/book_perspectives.jpeg)
+![@lockwood2022_volcanoes](img//class1/book_perspectives.jpeg){ .lightbox}
 
 :::
 ::::
@@ -429,7 +429,7 @@ Please don't hesitate to come and talk to me if there is any issue about class/f
 :::
 ::: {.column}
 
-![@Cashman2013](img//class1/how_cashman2.png)
+![@Cashman2013](img//class1/how_cashman2.png){ .lightbox}
 
 :::
 ::::
@@ -453,7 +453,7 @@ Please don't hesitate to come and talk to me if there is any issue about class/f
 :::
 ::: {.column}
 
-![@Chazot2017](img//class1/book_chazot.png){width=60%}
+![@Chazot2017](img//class1/book_chazot.png){width=60% .lightbox}
 
 :::
 ::::
@@ -476,7 +476,7 @@ Please don't hesitate to come and talk to me if there is any issue about class/f
 :::
 ::: {.column}
 
-![@Detay2017](img//class1/book_detay.png){width=60%}
+![@Detay2017](img//class1/book_detay.png){width=60% .lightbox}
 
 :::
 ::::
@@ -518,7 +518,7 @@ Please don't hesitate to come and talk to me if there is any issue about class/f
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-![Hephaestus, ca. 430-420 B.C.](img//class1/Hephaestus.jpg)
+![Hephaestus, ca. 430-420 B.C.](img//class1/Hephaestus.jpg){ .lightbox}
 :::
 ::::
 
@@ -541,7 +541,7 @@ Please don't hesitate to come and talk to me if there is any issue about class/f
 - Volcanic products used for cement and sulfur
 :::
 ::: {.column}
-![Grotte Chauvet, 36-40 ky ago](img//class1/chauvet.jpeg)
+![Grotte Chauvet, 36-40 ky ago](img//class1/chauvet.jpeg){ .lightbox}
 :::
 ::::
 
@@ -597,7 +597,7 @@ Volcanic eruptions were long interpreted through mythological and religious fram
 
 :::
 ::: {.column}
-![Popocatépetl and Iztaccíhuatl by Jose Maria Velasco (1878), myth of Popoca and Mixtli](img//class1/tepeyac.jpg)
+![Popocatépetl and Iztaccíhuatl by Jose Maria Velasco (1878), myth of Popoca and Mixtli](img//class1/tepeyac.jpg){ .lightbox}
 
 :::
 :::: 
@@ -645,7 +645,7 @@ First [naturalistic]{.alert} explanation
 - Theory persists for ~2000 years
 :::
 ::: {.column}
-![Anaxagoras (c.500—428 BC)](img//class1/anaxagoras.png)
+![Anaxagoras (c.500—428 BC)](img//class1/anaxagoras.png){ .lightbox}
 :::
 :::: 
 
@@ -669,7 +669,7 @@ Greek philosophers (e.g. Anaxagoras, Aristotle) proposed that eruptions were cau
 
 :::
 ::: {.column}
-![Angelica Kauffmann, 1785. Oil on canvas](img//class1/vesuvius.jpeg)
+![Angelica Kauffmann, 1785. Oil on canvas](img//class1/vesuvius.jpeg){ .lightbox}
 :::
 :::: 
 
@@ -695,7 +695,7 @@ Roman thinkers, especially Seneca, attributed volcanic heat to combustion of sul
 
 :::
 ::: {.column}
-![Newton (1704), *Opticks: or, A Treatise of the Reflexions, Refractions, Inflexions and Colours of Light*](img//class1/Opticks.jpg){width=80%}
+![Newton (1704), *Opticks: or, A Treatise of the Reflexions, Refractions, Inflexions and Colours of Light*](img//class1/Opticks.jpg){width=80% .lightbox}
 :::
 :::: 
 
@@ -731,7 +731,7 @@ volcanology
 
 :::
 ::: {.column}
-![Descartes (1644), *Principia philosophiae*](img//class1/descartes.jpeg)
+![Descartes (1644), *Principia philosophiae*](img//class1/descartes.jpeg){ .lightbox}
 :::
 :::: 
 
@@ -756,7 +756,7 @@ Descartes and successors proposed that Earth formed as a molten body retaining p
 
 :::
 ::: {.column}
-![Relationship between columnar basalts and volcanoes](img//class1/basalts.png)
+![Relationship between columnar basalts and volcanoes](img//class1/basalts.png){ .lightbox}
 :::
 ::::
 
@@ -786,7 +786,7 @@ Descartes and successors proposed that Earth formed as a molten body retaining p
 
 :::
 ::: {.column}
-![William Hamilton, Vesuvius 1767](img//class1/vesuvius1767.png){width=75%}
+![William Hamilton, Vesuvius 1767](img//class1/vesuvius1767.png){width=75% .lightbox}
 :::
 ::::
 
@@ -816,7 +816,7 @@ The geologist who first demonstrated the volcanic origin of basalt was Nicholas 
 
 :::
 ::: {.column}
-![Experiments on whinstone and lava, Hall (1805)](img//class1/hall.jpeg)
+![Experiments on whinstone and lava, Hall (1805)](img//class1/hall.jpeg){ .lightbox}
 :::
 ::::
 
@@ -947,7 +947,7 @@ A fundamental breakthrough: rocks can melt not by heating, but by pressure decre
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-![Holmes (1929), *Radioactivity and earth movements*](img//class1/convection.png)
+![Holmes (1929), *Radioactivity and earth movements*](img//class1/convection.png){ .lightbox}
 
 :::
 ::::
@@ -986,7 +986,7 @@ A fundamental breakthrough: rocks can melt not by heating, but by pressure decre
 
 ::: {.column}
 
-![First imagery of a guyot by @Hess1946Drowned](img//class1/Guyot_Hess.png)
+![First imagery of a guyot by @Hess1946Drowned](img//class1/Guyot_Hess.png){ .lightbox}
 
 :::
 ::::
@@ -1011,7 +1011,7 @@ A fundamental breakthrough: rocks can melt not by heating, but by pressure decre
 
 ::: {.column}
 
-![Harry Hess](img//class1/hess.jpg)
+![Harry Hess](img//class1/hess.jpg){ .lightbox}
 
 :::
 ::::
@@ -1038,7 +1038,7 @@ A fundamental breakthrough: rocks can melt not by heating, but by pressure decre
 
 :::
 ::: {.column}
-![Phase equilibrium diagram in Bowen (1912)](img//class1/phase.png)
+![Phase equilibrium diagram in Bowen (1912)](img//class1/phase.png){ .lightbox}
 :::
 ::::
 
@@ -1095,7 +1095,7 @@ Not one single profile to be a good volcanologist / scientist!
 :::
 ::: {.column width="48%"}
 
-![George Poulett Scrope](img//class1/poulett.png){width=70%}
+![George Poulett Scrope](img//class1/poulett.png){width=70% .lightbox}
 
 :::
 ::::
@@ -1123,7 +1123,7 @@ Not one single profile to be a good volcanologist / scientist!
 :::
 ::: {.column width="48%"}
 
-![James D. Dana](img//class1/dana.png){width=80%}
+![James D. Dana](img//class1/dana.png){width=80% .lightbox}
 
 :::
 ::::
@@ -1152,7 +1152,7 @@ Not one single profile to be a good volcanologist / scientist!
 :::
 ::: {.column width="48%"}
 
-![Lacroix (second from the left) on Mt Pelée](img//class1/lacroix.png){width=80%}
+![Lacroix (second from the left) on Mt Pelée](img//class1/lacroix.png){width=80% .lightbox}
 
 :::
 ::::
@@ -1188,7 +1188,7 @@ Not one single profile to be a good volcanologist / scientist!
 :::
 ::: {.column width="48%"}
 
-![Thomas Jaggar](img//class1/jaggar.png){width=80%}
+![Thomas Jaggar](img//class1/jaggar.png){width=80% .lightbox}
 
 :::
 ::::
@@ -1219,7 +1219,7 @@ Not one single profile to be a good volcanologist / scientist!
 :::
 ::: {.column width="48%"}
 
-![Perret  with an improvised  “seismometer” at the Campi Flegrei,](img//class1/perret.png){width=80%}
+![Perret  with an improvised  “seismometer” at the Campi Flegrei,](img//class1/perret.png){width=80% .lightbox}
 
 :::
 ::::
@@ -1248,7 +1248,7 @@ Not one single profile to be a good volcanologist / scientist!
 > @Cashman2013
 > :::
 
-![](img//class1/how_cashman.png)
+![](img//class1/how_cashman.png){ .lightbox}
 
 ---
 
@@ -1281,13 +1281,13 @@ Not one single profile to be a good volcanologist / scientist!
 
 ## How do we classify volcanoes?
 
-![@britannica_volcano](img//class1/britannica_morpho.png)
+![@britannica_volcano](img//class1/britannica_morpho.png){ .lightbox}
 
 ---
 
 ## How do we classify eruptions?
 
-![@britannica_volcano](img//class1/britannica_style.png)
+![@britannica_volcano](img//class1/britannica_style.png){ .lightbox}
 
 ---
 
@@ -1333,7 +1333,7 @@ Not one single profile to be a good volcanologist / scientist!
 :::
 ::: {.column width="48%"}
 
-![Ida Slater (1881–1969)](img//class1/ida-slater.png){width=70%}
+![Ida Slater (1881–1969)](img//class1/ida-slater.png){width=70% .lightbox}
 
 :::
 ::::
@@ -1390,7 +1390,7 @@ Describe the [specific criteria]{.alert} of the **phenomenon/phenomena** you obs
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-![Newton discovers gravity](img//class1/newton.png){width=80%}
+![Newton discovers gravity](img//class1/newton.png){width=80% .lightbox}
 
 :::
 ::::

@@ -16,7 +16,7 @@ date: "March 2, 2026"
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![](img/class1/qr.png){width=40%}
+![](img/class1/qr.png){width=40% .lightbox}
 :::
 
 ## Intraplate LIPS: [Active rift]{.alert}
@@ -35,11 +35,11 @@ date: "March 2, 2026"
 
 ::: {.r-stack .stack-top}
 ::: {.fragment .fade-out data-fragment-index="1"}
-![](img/class2/chazot_ethiopia.png)
+![](img/class2/chazot_ethiopia.png){ .lightbox}
 :::
 
 ::: {.fragment data-fragment-index="1"}
-![@Adams2018](img/class3/tanzanian_craton.jpg){width=95%}
+![@Adams2018](img/class3/tanzanian_craton.jpg){width=95% .lightbox}
 :::
 :::
 
@@ -78,7 +78,7 @@ date: "March 2, 2026"
 ::: {.column width="4%"}
 :::
 ::: {.column width="33%"}
-![](img/class3/volcano_section_luca.png){.img-up-75}
+![](img/class3/volcano_section_luca.png){.img-up-75 .lightbox}
 :::
 ::::
 
@@ -107,13 +107,13 @@ date: "March 2, 2026"
 
 ::: {.r-stack}
 ::: {.fragment .fade-out data-fragment-index="1"}
-![](img/class3/Melt_0.png)
+![](img/class3/Melt_0.png){ .lightbox}
 :::
 ::: {.fragment .fade-in-then-out data-fragment-index="1"}
-![](img/class3/Melt_1.png)
+![](img/class3/Melt_1.png){ .lightbox}
 :::
 ::: {.fragment .fade-in-then-out data-fragment-index="2"}
-![](img/class3/Melt_2.png)
+![](img/class3/Melt_2.png){ .lightbox}
 :::
 :::
 
@@ -193,27 +193,27 @@ date: "March 2, 2026"
 ::: {.column width=33%}
 ### Solid silica
 
-![](img/class3/silica_si_solid.png)
+![](img/class3/silica_si_solid.png){ .lightbox}
 :::
 ::: {.column width=33%}
 ::: {.fragment }
 ### Liquid silica
 
-![](img/class3/silica_si_liquid.png)
+![](img/class3/silica_si_liquid.png){ .lightbox}
 :::
 :::
 ::: {.column width=33%}
 ::: {.fragment }
 ### Liquid melt
 
-![](img/class3/silica_melt.png)
+![](img/class3/silica_melt.png){ .lightbox}
 :::
 :::
 ::::
 
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class3/silica_legend.png)
+![](img/class3/silica_legend.png){ .lightbox}
 :::
 
 
@@ -265,12 +265,12 @@ date: "March 2, 2026"
 ::: {.column width=33%}
 ### Liquid melt
 
-![](img/class3/silica_melt.png)
+![](img/class3/silica_melt.png){ .lightbox}
 :::
 ::::
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class3/silica_legend.png)
+![](img/class3/silica_legend.png){ .lightbox}
 :::
 
 ---
@@ -281,7 +281,7 @@ date: "March 2, 2026"
 
 ::: {.fragment .fade-out data-fragment-index="1"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class3/Fractional_crystallization.svg.png)
+![](img/class3/Fractional_crystallization.svg.png){ .lightbox}
 :::
 :::
 
@@ -292,11 +292,11 @@ date: "March 2, 2026"
 
 :::: {.columns}
 ::: {.column width="45%"}
-![](img/class3/nbo-t.png){.img-up-55 width=100%}
+![](img/class3/nbo-t.png){.img-up-55 width=100% .lightbox}
 :::
 
 ::: {.column width="55%"}
-![](img/class3/tas.png){.img-up-55 width=100%}
+![](img/class3/tas.png){.img-up-55 width=100% .lightbox}
 :::
 ::::
 :::
@@ -311,19 +311,19 @@ date: "March 2, 2026"
 
 ::: {.fragment .fade-out data-fragment-index="1"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class3/viscosity_1.png)
+![](img/class3/viscosity_1.png){ .lightbox}
 :::
 :::
 
 ::: {.fragment .fade-in-then-out data-fragment-index="1"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class3/viscosity_2.png)
+![](img/class3/viscosity_2.png){ .lightbox}
 :::
 :::
 
 ::: {.fragment .fade-in data-fragment-index="2"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class3/viscosity_3.png)
+![](img/class3/viscosity_3.png){ .lightbox}
 :::
 :::
 
@@ -368,7 +368,7 @@ date: "March 2, 2026"
 ## Ranges of viscosity
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class3/viscosity_ranges.png)
+![](img/class3/viscosity_ranges.png){ .lightbox}
 :::
 
 ::: {.notes}
@@ -387,19 +387,19 @@ date: "March 2, 2026"
 :::: {.columns}
 ::: {.column width="33%"}
 
-![](img/class3/viscosity_4.png)
+![](img/class3/viscosity_4.png){ .lightbox}
 
 :::
 ::: {.column width="33%"}
 
 ::: {.fragment data-fragment-index="1"}
-![](img/class3/viscosity_5.png)
+![](img/class3/viscosity_5.png){ .lightbox}
 :::
 
 :::
 ::: {.column width="33%"}
 ::: {.fragment data-fragment-index="2"}
-![](img/class3/viscosity_6.png)
+![](img/class3/viscosity_6.png){ .lightbox}
 :::
 :::
 ::::
@@ -421,7 +421,7 @@ date: "March 2, 2026"
 :::: {.columns}
 ::: {.column width="48%"}
 
-![@LESHER2015113](img/class3/lesher_spera_encyclopedia-02.png){width=85%}
+![@LESHER2015113](img/class3/lesher_spera_encyclopedia-02.png){width=85% .lightbox}
 
 :::
 ::: {.column width="4%"}
@@ -431,11 +431,11 @@ date: "March 2, 2026"
 ::: {.r-stack}
 
 <!-- ::: {.fragment .fade-out data-fragment-index="1"}
-![@Giordano2008](img/class3/giordano-01.png)
+![@Giordano2008](img/class3/giordano-01.png){ .lightbox}
 ::: -->
 
 ::: {.fragment data-fragment-index="1"}
-![@Giordano2008](img/class3/arrhenian.png){width=85%}
+![@Giordano2008](img/class3/arrhenian.png){width=85% .lightbox}
 :::
 
 :::
@@ -463,7 +463,7 @@ date: "March 2, 2026"
 :::: {.columns}
 ::: {.column width="100%"}
 
-![@LESHER2015113](img/class3/lesher_spera_encyclopedia-01.png){width=40%}
+![@LESHER2015113](img/class3/lesher_spera_encyclopedia-01.png){width=40% .lightbox}
 
 :::
 <!-- ::: {.column width="4%"} -->
@@ -489,7 +489,7 @@ date: "March 2, 2026"
 :::: {.columns}
 ::: {.column width="48%"}
 
-![@Frontoni2022](img/class3/frontoni.png){width=85%}
+![@Frontoni2022](img/class3/frontoni.png){width=85% .lightbox}
 
 :::
 ::: {.column width="4%"}
@@ -499,7 +499,7 @@ date: "March 2, 2026"
 
 
 ::: {.fragment data-fragment-index="1"}
-![@Laumonier2014](img/class3/laumonier_crystal.png){width=95%}
+![@Laumonier2014](img/class3/laumonier_crystal.png){width=95% .lightbox}
 :::
 
 
@@ -523,7 +523,7 @@ date: "March 2, 2026"
 
 ::: {.fragment .fade-out data-fragment-index="1"}
 
-![@Frontoni2022](img/class3/frontoni.png){width=85%}
+![@Frontoni2022](img/class3/frontoni.png){width=85% .lightbox}
 :::
 
 ::: {.fragment data-fragment-index="1"}
@@ -541,7 +541,7 @@ date: "March 2, 2026"
 
 ::: {.column width="50%"}
 
-![](img/class3/viscosity_full.png){.img-up-75 width=110%}
+![](img/class3/viscosity_full.png){.img-up-75 width=110% .lightbox}
 
 :::
 ::::
@@ -558,12 +558,12 @@ date: "March 2, 2026"
 :::: {.columns}
 ::: {.column width="50%"}
 
-![@LESHER2015113](img/class3/lesher_spera_encyclopedia-03.png){width=90%}
+![@LESHER2015113](img/class3/lesher_spera_encyclopedia-03.png){width=90% .lightbox}
 
 :::
 
 ::: {.column width="50%"}
-![@LESHER2015113](img/class3/lesher_spera_encyclopedia-04.png){width=90%}
+![@LESHER2015113](img/class3/lesher_spera_encyclopedia-04.png){width=90% .lightbox}
 :::
 ::::
 
@@ -644,11 +644,11 @@ Silicate melts are [10–20% less dense]{.alert} than the compositionally equiva
 ::: {.r-stack}
 
 ::: {.fragment .fade-out data-fragment-index="1"}
-![](img/class3/buoyancy.png){width=75%}
+![](img/class3/buoyancy.png){width=75% .lightbox}
 :::
 
 ::: {.fragment data-fragment-index="1"}
-![@Best2002](img/class3/best.png){width=100%}
+![@Best2002](img/class3/best.png){width=100% .lightbox}
 :::
 
 :::
@@ -700,15 +700,15 @@ Silicate melts are [10–20% less dense]{.alert} than the compositionally equiva
 :::: {.columns}
 ::: {.column width="35%"}
 **Lithostatic pressure**
-![](img/class3/best_forces.png)
+![](img/class3/best_forces.png){ .lightbox}
 :::
 ::: {.column width="40%"}
 **Melt** → [cracks]{.alert}
-![](img/class3/parfitt.png)
+![](img/class3/parfitt.png){ .lightbox}
 :::
 ::: {.column width="25%"}
 **Melt** [segregation]{.alert}
-![](img/class3/parfitt_mush.png)
+![](img/class3/parfitt_mush.png){ .lightbox}
 :::
 ::::
 
@@ -752,7 +752,7 @@ Relationship between [melt]{.alert} and [host rock]{.alert} properties control *
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-![@acocella2021volcano](img/class3/acocella_diapir_0.png)
+![@acocella2021volcano](img/class3/acocella_diapir_0.png){ .lightbox}
 :::
 ::::
 
@@ -778,7 +778,7 @@ Centrifuge experiments (at  2000 g) of rise of lighter viscous material (1400 kg
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-![@acocella2021volcano](img/class3/acocella_diapir.png)
+![@acocella2021volcano](img/class3/acocella_diapir.png){ .lightbox}
 :::
 ::::
 
@@ -831,7 +831,7 @@ $U = \frac{R^2 g \Delta\rho}{3\eta_{host}}$
 
 
 ::: {.column width="30%"}
-![](img/class3/diapir.png){.img-up-50}
+![](img/class3/diapir.png){.img-up-50 .lightbox}
 :::
 ::::
 
@@ -892,7 +892,7 @@ Option 3: **Change in stress field**
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-![@acocella2021volcano](img/class3/acocella_lnb.png)
+![@acocella2021volcano](img/class3/acocella_lnb.png){ .lightbox}
 :::
 ::::
 
@@ -938,15 +938,15 @@ Option 3: **Change in stress field**
 ::: {.r-stack}
 
 ::: {.fragment .fade-out data-fragment-index="1"}
-![Roque de los Muchachos, © H. Zell](img/class3/taburiente.jpg)
+![Roque de los Muchachos, © H. Zell](img/class3/taburiente.jpg){ .lightbox}
 :::
 
 ::: {.fragment .fade-in-then-out .img-up-75 data-fragment-index="1"}
-![@acocella2021volcano](img/class3/acocella_dyke_init1.png)
+![@acocella2021volcano](img/class3/acocella_dyke_init1.png){ .lightbox}
 :::
 
 ::: {.fragment .img-up-75 data-fragment-index="2"}
-![@acocella2021volcano](img/class3/acocella_dyke_init2.png)
+![@acocella2021volcano](img/class3/acocella_dyke_init2.png){ .lightbox}
 :::
 
 
@@ -970,7 +970,7 @@ Option 3: **Change in stress field**
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![](img/class3/intrusions.png){.img-up-50}
+![](img/class3/intrusions.png){.img-up-50 .lightbox}
 :::
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center" .img-up-50}
@@ -1023,15 +1023,15 @@ Option 3: **Change in stress field**
 ::: {.r-stack .stack-top}
 
 ::: {.fragment .fade-out data-fragment-index="1"}
-![Dike / Ruapehu volcano, NZ](img/class3/dyke.jpeg)
+![Dike / Ruapehu volcano, NZ](img/class3/dyke.jpeg){ .lightbox}
 :::
 
 ::: {.fragment .fade-in-then-out data-fragment-index="1"}
-![@Caricchi2021](img/class3/volcano_section_luca.png)
+![@Caricchi2021](img/class3/volcano_section_luca.png){ .lightbox}
 :::
 
 ::: {.fragment data-fragment-index="2"}
-![@Gudmundsson2025](img/class3/gudmunsson_dike.png)
+![@Gudmundsson2025](img/class3/gudmunsson_dike.png){ .lightbox}
 :::
 :::
 
@@ -1077,15 +1077,15 @@ Option 3: **Change in stress field**
 
 
 ::: {.fragment .fade-out data-fragment-index="1"}
-![@SCHOFIELD2021313](img/class3/sill.png)
+![@SCHOFIELD2021313](img/class3/sill.png){ .lightbox}
 :::
 
 ::: {.fragment .fade-in-then-out data-fragment-index="1"}
-![@acocella2021volcano](img/class3/sill_morpho.png)
+![@acocella2021volcano](img/class3/sill_morpho.png){ .lightbox}
 :::
 
 ::: {.fragment data-fragment-index="2"}
-![@Gudmundsson2020](img/class3/gudmundsson_chamber.png)
+![@Gudmundsson2020](img/class3/gudmundsson_chamber.png){ .lightbox}
 :::
 ::: 
 
@@ -1114,7 +1114,7 @@ stike slip → décrochante
 
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![@acocella2021volcano](img/class3/acocella_stress.png)
+![@acocella2021volcano](img/class3/acocella_stress.png){ .lightbox}
 :::
 
 ::: {.notes}
@@ -1151,7 +1151,7 @@ From @Gudmundsson2020
 :::
 
 ::: {.column width="30%" .img-up-50}
-![From E. Rivalta](img/class3/rivalta.png)
+![From E. Rivalta](img/class3/rivalta.png){ .lightbox}
 :::
 ::::
 
@@ -1214,7 +1214,7 @@ From @Gudmundsson2020
 
 ::: {.column width="57%"}
 
-![](img/class3/dike.png)
+![](img/class3/dike.png){ .lightbox}
 
 :::
 ::::
@@ -1270,7 +1270,7 @@ From @Gudmundsson2020
 
 ::: {.column width="57%"}
 
-![](img/class3/dike.png)
+![](img/class3/dike.png){ .lightbox}
 
 :::
 ::::
@@ -1296,7 +1296,7 @@ From @Gudmundsson2020
 ::: {.fragment .fade-out data-fragment-index="1"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![](img/class3/dike_scenario.png)
+![](img/class3/dike_scenario.png){ .lightbox}
 
 :::
 :::
@@ -1304,7 +1304,7 @@ From @Gudmundsson2020
 ::: {.fragment .fade-in-then-out data-fragment-index="1"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![](img/class3/dike_deflection.png)
+![](img/class3/dike_deflection.png){ .lightbox}
 
 :::
 :::
@@ -1312,7 +1312,7 @@ From @Gudmundsson2020
 ::: {.fragment .fade-in-then-out data-fragment-index="2"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![Credit: A Gudmundsson](img/class3/dike_tom.png){width=80%}
+![Credit: A Gudmundsson](img/class3/dike_tom.png){width=80% .lightbox}
 
 :::
 :::
@@ -1320,7 +1320,7 @@ From @Gudmundsson2020
 ::: {.fragment data-fragment-index="3"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![](img/class3/accocella_dike_chamber.png){width=80%}
+![](img/class3/accocella_dike_chamber.png){width=80% .lightbox}
 
 :::
 :::
@@ -1350,7 +1350,7 @@ $\nu$: Poisson's ratio measures the deformation in material in a direction perpe
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![Credit: IMO](img/class3/reykjanes.png)
+![Credit: IMO](img/class3/reykjanes.png){ .lightbox}
 
 :::
 :::
@@ -1359,7 +1359,7 @@ $\nu$: Poisson's ratio measures the deformation in material in a direction perpe
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![Credit: IMO](img/class3/reykjanes_map.jpg)
+![Credit: IMO](img/class3/reykjanes_map.jpg){ .lightbox}
 
 :::
 :::
@@ -1368,7 +1368,7 @@ $\nu$: Poisson's ratio measures the deformation in material in a direction perpe
 ::: {.fragment .fade-in-then-out data-fragment-index="2"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![Credit: USGS/HVO](img/class3/lerz2.jpg)
+![Credit: USGS/HVO](img/class3/lerz2.jpg){ .lightbox}
 
 :::
 :::
@@ -1376,7 +1376,7 @@ $\nu$: Poisson's ratio measures the deformation in material in a direction perpe
 ::: {.fragment .fade-in-then-out data-fragment-index="3"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![Credit: USGS/HVO](img/class3/lerz.jpg)
+![Credit: USGS/HVO](img/class3/lerz.jpg){ .lightbox}
 
 :::
 :::
@@ -1384,7 +1384,7 @@ $\nu$: Poisson's ratio measures the deformation in material in a direction perpe
 ::: {.fragment data-fragment-index="4"}
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![Credit: USGS](img/class3/kilauea.png)
+![Credit: USGS](img/class3/kilauea.png){ .lightbox}
 
 :::
 :::
@@ -1411,12 +1411,12 @@ Fissure swarms → flat → no deflection
 - Balance between [buoyancy]{.alert} and [stress]{.alert}
 - [Halt]{.alert} or [deflection]{.alert}
 
-![© E. Rivalta](img/class3/rivalta_edifice.png)
+![© E. Rivalta](img/class3/rivalta_edifice.png){ .lightbox}
 
 :::
 
 ::: {.fragment data-fragment-index="1"}
-![@Aksit2025](img/class3/aksit2025.png)
+![@Aksit2025](img/class3/aksit2025.png){ .lightbox}
 :::
 
 
@@ -1439,7 +1439,7 @@ Fissure swarms → flat → no deflection
 :::
 
 ::: {.fragment data-fragment-index="1"}
-![](img/class3/edifice.png)
+![](img/class3/edifice.png){ .lightbox}
 :::
 
 
@@ -1477,7 +1477,7 @@ competing forces between regional and edifice
 :::
 ::: {.column width="48%"}
 
-![@acocella2021volcano](img/class3/acocella_dike_stop.png){width=80%}
+![@acocella2021volcano](img/class3/acocella_dike_stop.png){width=80% .lightbox}
 
 :::
 ::::
@@ -1491,7 +1491,7 @@ competing forces between regional and edifice
 
 **Intrusion morphology**
 
-![](img/class3/acocella_intrusion_morpho.png)
+![](img/class3/acocella_intrusion_morpho.png){ .lightbox}
 
 
 :::
@@ -1503,7 +1503,7 @@ competing forces between regional and edifice
 ::: {.fragment }
 **Dike morphology**
 
-![](img/class3/acocella_dike_morpho.png)
+![](img/class3/acocella_dike_morpho.png){ .lightbox}
 
 :::
 
