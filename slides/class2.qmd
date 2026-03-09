@@ -48,7 +48,7 @@ Mundus Subterraneus, Kircher, 1665
 :::
 
 ::: {.column width="48%"}
-![[S and P waves ([Source](https://opentextbc.ca/physicalgeologyearle/wp-content/uploads/sites/145/2016/06/shadow-2.png))]{.img-up-75}](img/class2/seismic.png){width=70% .img-up-75}
+![[S and P waves ([Source](https://opentextbc.ca/physicalgeologyearle/wp-content/uploads/sites/145/2016/06/shadow-2.png))]{.img-up-75}](img/class2/seismic.png){width=70% .img-up-75 .lightbox}
 :::
 ::::
 
@@ -58,10 +58,10 @@ Mundus Subterraneus, Kircher, 1665
 
 ::: {.r-stack}
 ::: {.current-visible}
-![](img/class2/waves.png){width=80% .img-up-50}
+![](img/class2/waves.png){width=80% .img-up-50 .lightbox}
 :::
 ::: {.fragment .current-visible}
-![](img/class2/waves.gif){width=80% .img-up-50}
+![](img/class2/waves.gif){width=80% .img-up-50 .lightbox}
 :::
 
 :::
@@ -81,7 +81,7 @@ Mundus Subterraneus, Kircher, 1665
 
 :::
 ::: {.column}
-![Velocity and profiles ([Source](https://seismo.berkeley.edu/wiki_cider/File:Fig1_Ref_Mod_Earth_PREM.png))](img/class2/velocity.png){width=100%}
+![Velocity and profiles ([Source](https://seismo.berkeley.edu/wiki_cider/File:Fig1_Ref_Mod_Earth_PREM.png))](img/class2/velocity.png){width=100% .lightbox}
 :::
 ::::
 
@@ -146,7 +146,7 @@ Mundus Subterraneus, Kircher, 1665
 
 ::: {.column width="35%"}
 
-![](img/class2/earth_section.png){.img-up-75}
+![](img/class2/earth_section.png){.img-up-75 .lightbox}
 
 :::
 ::::
@@ -191,7 +191,7 @@ It was discovered by Andrija Mohorovičić in 1909 from a sudden increase in sei
 
 ::: {.column width="35%"}
 
-![](img/class2/earth_section.png){.img-up-75}
+![](img/class2/earth_section.png){.img-up-75 .lightbox}
 
 :::
 ::::
@@ -239,7 +239,7 @@ It was discovered by Andrija Mohorovičić in 1909 from a sudden increase in sei
 :::
 
 ::: {.column width="48%"}
-![](img/class2/earth_section_2.png)
+![](img/class2/earth_section_2.png){ .lightbox}
 :::
 ::::
 
@@ -291,13 +291,13 @@ Below upper mantle: same composition, different phases - not observed, but model
 :::: {.columns}
 ::: {.column width="50"}
 
-![Lherzolite - [Source](https://www.mindat.org/photo-810894.html)](img/class2/peridotite.jpeg)
+![Lherzolite - [Source](https://www.mindat.org/photo-810894.html)](img/class2/peridotite.jpeg){ .lightbox}
 
 :::
 
 ::: {.column width="50"}
 
-![[Source](https://en.wikipedia.org/wiki/Peridotite#/media/File:Peridotite_Olivine-Orthopyroxene-Clinopyroxene_-_Common_Peridotites_highlighted.png)](img/class2/peridotite.png)
+![[Source](https://en.wikipedia.org/wiki/Peridotite#/media/File:Peridotite_Olivine-Orthopyroxene-Clinopyroxene_-_Common_Peridotites_highlighted.png)](img/class2/peridotite.png){ .lightbox}
 
 :::
 ::::
@@ -322,7 +322,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 
 ::: {.column width="50%"}
 
-![](img/class2/h20_phase.png)
+![](img/class2/h20_phase.png){ .lightbox}
 
 :::
 ::::
@@ -348,7 +348,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 :::
 ::: {.column width="45%"}
 
-![](img/class2/magma_liquidus_solidus.png){width=85% .img-up-50}
+![](img/class2/magma_liquidus_solidus.png){width=85% .img-up-50 .lightbox}
 
 :::
 ::::
@@ -362,7 +362,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![](img/class2/solidus-vs-geotherm-01.png){width=60% .img-up-50}
+![](img/class2/solidus-vs-geotherm-01.png){width=60% .img-up-50 .lightbox}
 
 :::
 
@@ -372,7 +372,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 ::: {.column width="33%"}
 
 
-![](img/class2/solidus-vs-geotherm-02.png)
+![](img/class2/solidus-vs-geotherm-02.png){ .lightbox}
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 → Shift geotherm [upwards]{.alert}
@@ -384,7 +384,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 ::: {.fragment }
 
 
-![](img/class2/solidus-vs-geotherm-03.png)
+![](img/class2/solidus-vs-geotherm-03.png){ .lightbox}
 
 ::: {style="width:100%; display:flex; justify-content:center;text-align: center"}
 → Shift geotherm to the [right]{.alert}
@@ -397,7 +397,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 ::: {.fragment }
 
 
-![](img/class2/solidus-vs-geotherm-04.png)
+![](img/class2/solidus-vs-geotherm-04.png){ .lightbox}
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 → Decrease [solidus]{.alert}
@@ -434,7 +434,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 ## Broad geodynamic contexts
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class2/geodynamics.png){.img-up-50}
+![](img/class2/geodynamics.png){.img-up-50 .lightbox}
 :::
 
 ## Fusion conditions: [Mantle]{.alert}
@@ -449,7 +449,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 :::
 
 ::: {.column width="65%"}
-![](img/class2/chazot_solidus.png){width=100% .img-up-50}
+![](img/class2/chazot_solidus.png){width=100% .img-up-50 .lightbox}
 :::
 ::::
 
@@ -467,7 +467,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 :::
 
 ::: {.column width="65%"}
-![](img/class2/chazot_anatexie.png){width=100% .img-up-50}
+![](img/class2/chazot_anatexie.png){width=100% .img-up-50 .lightbox}
 :::
 ::::
 
@@ -484,12 +484,12 @@ Below upper mantle: same composition, different phases - not observed, but model
 
 :::: {.columns}
 ::: {.column width="60%"}
-![@Chazot2017](img/class2/chazot_grains.png){width=100%}
+![@Chazot2017](img/class2/chazot_grains.png){width=100% .lightbox}
 :::
 
 ::: {.column width="40%"}
 <!-- ![@daines2015](img/class2/grains.png) -->
-![@parfitt2023fundamentals](img/class2/parfitt.png)
+![@parfitt2023fundamentals](img/class2/parfitt.png){ .lightbox}
 :::
 ::::
 
@@ -504,7 +504,7 @@ Below upper mantle: same composition, different phases - not observed, but model
 ## How does the melt escape the matrix?
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class2/grains_sketch.png)
+![](img/class2/grains_sketch.png){ .lightbox}
 :::
 
 
@@ -552,7 +552,7 @@ Under pression/temperature conditions in the upper mantle, [melts]{.alert} have 
 ## Formulate an intuition-based model!
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class2/grains_sketch.png)
+![](img/class2/grains_sketch.png){ .lightbox}
 :::
 
 Using [Darcy's law]{.alert} as a framework, use your intuition to identify what [quantity]{.alert}/[physical processes]{.alert}
@@ -617,7 +617,7 @@ Try and construct a narrative of what happens, highlighting when which process/q
 
 ::: {.column width="33%"}
 
-![Subsolidus rock](img/class2/sparks_mush-04.png)
+![Subsolidus rock](img/class2/sparks_mush-04.png){ .lightbox}
 
 ![[Supersolidus rock, after @Sparks2019]{.img-up-50}](img/class2/sparks_mush-05.png){.img-up-50}
 
@@ -650,7 +650,7 @@ Try and construct a narrative of what happens, highlighting when which process/q
 
 ::: {.column width="33%"}
 
-![Melt-poor mush](img/class2/sparks_mush-06.png)
+![Melt-poor mush](img/class2/sparks_mush-06.png){ .lightbox}
 
 ![[Melt-rich mush, after @Sparks2019]{.img-up-50}](img/class2/sparks_mush-07.png){.img-up-50}
 
@@ -681,7 +681,7 @@ Try and construct a narrative of what happens, highlighting when which process/q
 
 ::: {.column width="33%"}
 
-![Crystal-poor magma](img/class2/sparks_mush-08.png)
+![Crystal-poor magma](img/class2/sparks_mush-08.png){ .lightbox}
 
 ![[Crystal-rich magma, after @Sparks2019]{.img-up-50}](img/class2/sparks_mush-09.png){.img-up-50}
 
@@ -715,7 +715,7 @@ Try and construct a narrative of what happens, highlighting when which process/q
 
 **Heat**
 
-![@lockwood2022_volcanoes](img/class2/heat_source.png){width=80%}
+![@lockwood2022_volcanoes](img/class2/heat_source.png){width=80% .lightbox}
 
 :::
 ::: {.column width="4%"}
@@ -751,7 +751,7 @@ Try and construct a narrative of what happens, highlighting when which process/q
 ## Mantle convection
 
 ::: {width=50%}
-![[Source](https://www.dggv.de/en/portfolio/3-5-convection-currents-in-the-earths-mantle/)](img/class2/convection.png)
+![[Source](https://www.dggv.de/en/portfolio/3-5-convection-currents-in-the-earths-mantle/)](img/class2/convection.png){ .lightbox}
 :::
 
 ::: {.notes}
@@ -766,7 +766,7 @@ Try and construct a narrative of what happens, highlighting when which process/q
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
-![Principal plates today and their velocities (cm yr<sup>-1</sup>). After @Detay2017](img/class2/detay_plates.png){width=80%}
+![Principal plates today and their velocities (cm yr<sup>-1</sup>). After @Detay2017](img/class2/detay_plates.png){width=80% .lightbox}
 
 :::
 
@@ -787,7 +787,7 @@ Try and construct a narrative of what happens, highlighting when which process/q
 ## Age of the oceanic crust
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class2/2008_age_of_oceans_plates.jpg){.img-up-50}
+![](img/class2/2008_age_of_oceans_plates.jpg){.img-up-50 .lightbox}
 :::
 
 ::: {.notes}
@@ -820,7 +820,7 @@ Where are the plates
 
 <span style="font-size: 0.5em;">&nbsp;</span>
 
-![[Source](http://jupiter.ethz.ch/~gfdteaching/dymali/2017/downloads/dymali-Lecture5-SubductionDynamics.pdf)](img/class2/forces.png)
+![[Source](http://jupiter.ethz.ch/~gfdteaching/dymali/2017/downloads/dymali-Lecture5-SubductionDynamics.pdf)](img/class2/forces.png){ .lightbox}
 
 :::
 ::::
@@ -848,14 +848,14 @@ force of plate motion
 <span style="font-size: 0.5em;">&nbsp;</span>
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![@Chazot2017](img/class2/chazot_context.png)
+![@Chazot2017](img/class2/chazot_context.png){ .lightbox}
 :::
 
 
 ## Divergence: [Mid oceanic ridges]{.alert}
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class2/mor_sketch.png)
+![](img/class2/mor_sketch.png){ .lightbox}
 :::
 
 - Most active volcanic feature on Earth
@@ -867,7 +867,7 @@ force of plate motion
 :::: {.columns}
 ::: {.column width="48%"}
 ### Slow
-![](img/class2/chazot_dorsales-01.png)
+![](img/class2/chazot_dorsales-01.png){ .lightbox}
 
 :::
 ::: {.column width="4%"}
@@ -877,7 +877,7 @@ force of plate motion
 ::: {.fragment data-fragment-index="1"}
 
 ### Intermediate / fast
-![](img/class2/chazot_dorsales-02.png)
+![](img/class2/chazot_dorsales-02.png){ .lightbox}
 :::
 
 :::
@@ -928,7 +928,7 @@ force of plate motion
 
 ::: {.column width="52%"}
 
-![Steep (top) vs flat (bottom) slabs ([Source](https://www.usgs.gov/media/images/comparison-steep-subduction-and-flat-slab-subduction))](img/class2/flatslab.png)
+![Steep (top) vs flat (bottom) slabs ([Source](https://www.usgs.gov/media/images/comparison-steep-subduction-and-flat-slab-subduction))](img/class2/flatslab.png){ .lightbox}
 
 :::
 ::::
@@ -949,7 +949,7 @@ force of plate motion
 ## Convergence: [Types of arcs]{.alert}
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![Arc types after @Chazot2017](img/class2/chazot_arcs.png)
+![Arc types after @Chazot2017](img/class2/chazot_arcs.png){ .lightbox}
 :::
 
 
@@ -987,7 +987,7 @@ Philippines/Indonesia = micro-plates, rapidly changing
 
 ### Japan
 
-![](img/class2/chazot_arc_japan.png){.img-up-50}
+![](img/class2/chazot_arc_japan.png){.img-up-50 .lightbox}
 
 
 :::
@@ -996,7 +996,7 @@ Philippines/Indonesia = micro-plates, rapidly changing
 ::: {.fragment data-fragment-index="1"}
 
 ### Aeolian islands
-![](img/class2/chazot_arc_aeolian.png){.img-up-50}
+![](img/class2/chazot_arc_aeolian.png){.img-up-50 .lightbox}
 :::
 :::
 ::::
@@ -1022,7 +1022,7 @@ Philippines/Indonesia = micro-plates, rapidly changing
 ## Intraplate
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![Intraplate volcanoes younger than 1 Ma (@Chazot2017)](img/class2/chazot_types.png){ width=80%}
+![Intraplate volcanoes younger than 1 Ma (@Chazot2017)](img/class2/chazot_types.png){ width=80% .lightbox}
 :::
 
 ## Intraplate: [Plumes & hot spots]{.alert}
@@ -1051,7 +1051,7 @@ Philippines/Indonesia = micro-plates, rapidly changing
 :::
 
 ::: {.column width="52%"}
-![](img/class2/chazot_plume_2.png)
+![](img/class2/chazot_plume_2.png){ .lightbox}
 :::
 ::::
 
@@ -1082,7 +1082,7 @@ Other sources of astenosphere flux:
 :::
 
 ::: {.column width="40%"}
-![](img/class2/chazot_massif-central.png)
+![](img/class2/chazot_massif-central.png){ .lightbox}
 :::
 ::::
 
@@ -1090,7 +1090,7 @@ Other sources of astenosphere flux:
 ## Intraplate: [Large igneous provinces]{.alert}
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![@Self2014](img/class2/self_lips.png)
+![@Self2014](img/class2/self_lips.png){ .lightbox}
 :::
 
 ::: {.notes}
@@ -1112,7 +1112,7 @@ Other sources of astenosphere flux:
 :::
 
 ::: {.column width="70%"}
-![](img/class2/chazot_trap.png)
+![](img/class2/chazot_trap.png){ .lightbox}
 
 :::
 ::::
@@ -1120,7 +1120,7 @@ Other sources of astenosphere flux:
 ## Intraplate LIPS: [Colombia River Flood]{.alert}
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![@Kasbohm2018, @Kasbohm2022](img/class2/crfb.png){width=90%}
+![@Kasbohm2018, @Kasbohm2022](img/class2/crfb.png){width=90% .lightbox}
 :::
 
 ::: {style="font-size: 0.8em;"}
@@ -1138,7 +1138,7 @@ Other sources of astenosphere flux:
 
 Driven by [far-field plate extension]{.alert}
 
-![](img/class2/rift_passive.png){width=90% .img-up-50}
+![](img/class2/rift_passive.png){width=90% .img-up-50 .lightbox}
 
 :::
 ::: {.column width="4%"}
@@ -1149,7 +1149,7 @@ Driven by [far-field plate extension]{.alert}
 
 Driven by [mantle plume]{.alert}
 
-![](img/class2/rift_active.png){width=90% .img-up-50}
+![](img/class2/rift_active.png){width=90% .img-up-50 .lightbox}
 
 :::
 ::::
@@ -1171,7 +1171,7 @@ Driven by [mantle plume]{.alert}
 
 ::: {.column width="52%"}
 
-![](img/class2/chazot_ethiopia.png)
+![](img/class2/chazot_ethiopia.png){ .lightbox}
 
 :::
 ::::
@@ -1213,7 +1213,7 @@ Driven by [mantle plume]{.alert}
 :::
 
 ::: {.column width="40%"}
-![](img/class2/chazot_iceland.png){.img-up-75 width="90%"}
+![](img/class2/chazot_iceland.png){.img-up-75 width="90%" .lightbox}
 :::
 ::::
 :::
@@ -1223,7 +1223,7 @@ Driven by [mantle plume]{.alert}
 ## Interacting contexts: [Back-arc bassin]{.alert}
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![@Stern2010](img/class2/backarc.png){width=70%}
+![@Stern2010](img/class2/backarc.png){width=70% .lightbox}
 :::
 
 ::: {.img-up-50}
@@ -1346,7 +1346,7 @@ Driven by [mantle plume]{.alert}
 
 ::: {.column width="35%" .img-up-75}
 
-![](img/class3/volcano_section_luca.png){.img-up-75}
+![](img/class3/volcano_section_luca.png){.img-up-75 .lightbox}
 
 :::
 ::::
@@ -1382,7 +1382,7 @@ Driven by [mantle plume]{.alert}
 
 ::: {.column width="35%" .img-up-75}
 
-![](img/class3/volcano_section_luca.png){.img-up-75}
+![](img/class3/volcano_section_luca.png){.img-up-75 .lightbox}
 
 :::
 ::::
@@ -1412,7 +1412,7 @@ Driven by [mantle plume]{.alert}
 
 ::: {.column width="35%" .img-up-75}
 
-![](img/class3/volcano_section_luca.png){.img-up-75}
+![](img/class3/volcano_section_luca.png){.img-up-75 .lightbox}
 
 :::
 ::::
@@ -1440,7 +1440,7 @@ Driven by [mantle plume]{.alert}
 
 ::: {.column width="35%" .img-up-75}
 
-![](img/class3/volcano_section_luca.png){.img-up-75}
+![](img/class3/volcano_section_luca.png){.img-up-75 .lightbox}
 
 :::
 ::::

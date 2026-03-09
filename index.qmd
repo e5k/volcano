@@ -42,7 +42,6 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
   - Chapter 2 - Migration of Melt
   - Chapter 3 - Plate Tectonics and Volcanism
   - Chapter 4 - The Composition and Origin of Magmas
-  - Chapter 10 - Magma Transport in Dikes
 
 ### 2 mars: Melt properties & transport at depth                                                           
 
@@ -54,11 +53,16 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
   - Chapter 6 - Chemical Thermodynamics and the Study of Magmas
   - Chapter 10 - Magma Transport in Dikes
 
-### 9 mars: Transport & storage shallow level                                            
+### 9 mars: Transport & storage at shallow level                                            
 
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Teaching material:** 
-- **TP:** Monitoring & surface deformation
+- **Teaching material:**  [HTML](slides/class4.html) - [PDF](slides/class4.pdf)
+- **TP:** Monitoring & surface deformation - [Exercise](exercises/class4/DeformationAndMonitoring.pdf) - [Answer sheet](exercises/class4/DeformationAndMonitoring.xlsx)
+- **Encyclopedia chapters:** 
+  - Chapter 7 - Volatiles in Magmas
+  - Chapter 8 - Magma Chambers
+  - Chapter 9 - Rates of Magma Ascent and Storage
+  - Chapter 11 - Magma Ascent and Degassing at Shallow Levels
 
 ### 16 mars: Eruption triggering & effusive vs explosive                                                            
 
@@ -98,7 +102,11 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
 - **TP:** Questions / revision / discussion
 
 
-> This course has benefited from the course initially taught by Tom Sheldrake, for which he is being thanked!
+::: {.callout-note}
+## Acknowledgement
+This course has benefited from the course initially taught by Tom Sheldrake, for which he is being thanked!
+:::
+
 
 
 ## Infos pour les TP

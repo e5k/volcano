@@ -7,7 +7,8 @@ date: "March 16, 2026"
 # suppress-bibliography: true
 --- 
 
-
+4. Rise to(wards) the surface
+   1. Chapt 7.4 of Acocella
 
 
 ## Last week on...

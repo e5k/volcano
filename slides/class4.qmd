@@ -1,6 +1,6 @@
 ---
 title: "Melt properties at shallow levels"
-subtitle: "Class 4 - Controls on magma ascent and storage"
+subtitle: "Class 4 - Conditions for magma reservoir emplacement"
 date: "March 9, 2026"
 format:
   clean-revealjs:
@@ -13,17 +13,16 @@ jupyter: python3
 
 
 
-Sparks 2019 → from melt to mush to magma
-
-
-1. Sills to magma chambers
-2. Solubility
-3. What are magma chambers → **transcrustal** magmatic systems → we focus on the upper one that will or won't bring magma to surface
-4. Rise to(wards) the surface
-   1. Chapt 7.4 of Acocella
-
-
 # Question from last week {background-color="#2F4647"}
+
+::: {.notes}
+
+- HTML
+  - Speaker view → lecture notes
+- PDF: changed so each step is printed
+- 
+:::
+
 
 
 ## Viscosity of silica melts
@@ -62,19 +61,19 @@ Sparks 2019 → from melt to mush to magma
 ::: {.r-stack .stack-top}
 
 ::: {.fragment .fade-out data-fragment-index="1"}
-![](img/class4/tetra.png)
+![](img/class4/tetra.png){.lightbox}
 :::
 
 ::: {.fragment .fade-in-then-out data-fragment-index="1"}
-![](img/class3/silica_si_liquid.png)
+![](img/class3/silica_si_liquid.png){.lightbox}
 :::
 
 ::: {.fragment .fade-in-then-out data-fragment-index="2"}
-![](img/class4/network-modifier.png)
+![](img/class4/network-modifier.png){.lightbox}
 :::
 
 ::: {.fragment data-fragment-index="3"}
-![](img/class3/nbo-t.png){ width=100%}
+![](img/class3/nbo-t.png){ width=100% .lightbox}
 :::
 
 :::
@@ -87,7 +86,7 @@ Sparks 2019 → from melt to mush to magma
 ::::
 <!-- 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-![](img/class3/silica_legend.png)
+![](img/class3/silica_legend.png){ .lightbox}
 ::: -->
 
 ::: {.notes}
@@ -114,19 +113,19 @@ stron bond to  O → disrupt the silicate network more efficiently → can parti
 
 ::: {.fragment .fade-out data-fragment-index="1"}
 
-![@Frontoni2022](img/class3/frontoni.png){width=85%}
+![@Frontoni2022](img/class3/frontoni.png){width=85%  .lightbox}
 
 :::
 
 ::: {.fragment .fade-in-then-out data-fragment-index="1"}
 
-![](img/class4/non-newtownian.png)
+![](img/class4/non-newtownian.png){ .lightbox}
 
 :::
 
 ::: {.fragment .fade-in-then-out data-fragment-index="2"}
 
-![@Laumonier2014](img/class3/laumonier_crystal.png){width=95%}
+![@Laumonier2014](img/class3/laumonier_crystal.png){width=95%  .lightbox}
 
 :::
 
@@ -140,13 +139,14 @@ stron bond to  O → disrupt the silicate network more efficiently → can parti
 
 
 
+
 :::
 
 :::
 
 ::: {.column width="50%"}
 
-![](img/class3/viscosity_full.png){.img-up-75 width=110%}
+![](img/class3/viscosity_full.png){.img-up-75 width=110% .lightbox}
 
 ::: {.img-up-75}
 > 💡 [Shear]{.alert} rate ≈ [Strain]{.alert} rate
@@ -179,7 +179,7 @@ stron bond to  O → disrupt the silicate network more efficiently → can parti
 :::
 
 
-## Spine {background-iframe="https://www.youtube.com/embed/h6B1myUKAS4?autoplay=1&mute=1&controls=0&loop=1&playlist=h6B1myUKAS4&modestbranding=1&rel=0" .no-title}
+## Spine back {background-video="videos/class4/msh.mp4" background-video-loop="true" background-video-muted="true" .no-title}
 
 ::: {.notes}
 The dacite during the 2004–2008 eruption had roughly:
@@ -219,7 +219,7 @@ The dacite during the 2004–2008 eruption had roughly:
 
 ::: {.column width="40%"}
 
-![@Chen2012](img/class4/crust_rheology.png){width=90%}
+![@Chen2012](img/class4/crust_rheology.png){width=90% .lightbox}
 
 :::
 ::::
@@ -239,7 +239,7 @@ The dacite during the 2004–2008 eruption had roughly:
 
 :::: {.columns}
 ::: {.column width="70%"}
-![@acocella2021volcano](img/class4/rheology.png)
+![@acocella2021volcano](img/class4/rheology.png){ .lightbox}
 :::
 
 ::: {.column width="30%" }
@@ -367,7 +367,7 @@ sns.set_context("notebook", font_scale=1.2)
 ::: 
 
 ::: {.column width="30%" .img-up.75}
-![](img/class3/volcano_section_luca.png){.img-up-75}
+![](img/class3/volcano_section_luca.png){.img-up-75 .lightbox}
 :::
 ::::
 
@@ -379,9 +379,9 @@ sns.set_context("notebook", font_scale=1.2)
 
 **Amalgamation of dike-fed sills**
 
-- What are the conditions required to
-  - initiate a magma "chamber" 
-  - keep it stable to grow?
+- What are the conditions required to:
+  - [initiate]{.alert} a magma "chamber"?
+  - keep it [stable]{.alert} to grow?
 
 ::: {.fragment }
 - Magma flux?
@@ -394,7 +394,7 @@ sns.set_context("notebook", font_scale=1.2)
 :::
 ::: {.column width="48%"}
 
-![@acocella2021volcano](img/class4/sill2magma-chamber.png)
+![@acocella2021volcano](img/class4/sill2magma-chamber.png){ .lightbox}
 
 :::
 ::::
@@ -434,13 +434,19 @@ sns.set_context("notebook", font_scale=1.2)
 :::: {.columns}
 ::: {.column width="48%"}
 
-![@He2021](img/class4/swave_perturbation.png){width=100%}
+Geophysical imaging, Datong VF
+
+![@He2021](img/class4/swave_perturbation.png){width=100% .lightbox}
 
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-Your content here
+
+Zircon ages, Taupo volcano
+
+![@Rubin2016](img/class4/taupo_zircons.png){width=60% .lightbox}
+
 :::
 ::::
 
@@ -451,20 +457,65 @@ Your content here
 
 :::
 
-## What is a "magma" chamber?
+## Magma reservoir
 
 :::: {.columns}
 ::: {.column width="48%"}
-Your content here
+
+- Deep portion of the volcano which includes
+  - Crystal- and melt-dominated region(s)
+  - Pockets of exsolved magmatic fluids
+- Can range from [Moho]{.alert} to [surface]{.alert} → **transcrustal magma reservoir**
+
+
+
+
+
 :::
 ::: {.column width="4%"}
 :::
-::: {.column width="48%"}
-Your content here
+::: {.column width="48%" .img-up-75}
+![@Sparks2019](img/class4/sparks_mush.png){width=80% .lightbox}
 :::
 ::::
 
 
+## Mush
+
+:::: {.columns}
+::: {.column width="48%"}
+
+- Dominant in [space]{.alert} and [time]{.alert}
+- Crystal-dominated → [non-eruptible]{.alert}
+  - 40-65% crystals framework
+  - Stops convection, allows melt segregation from crystals
+- Melt remobilised through [compaction]{.alert} and [percolation]{.alert}
+- Heated in short bursts → magma injection from deeper
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%" .img-up-75}
+![@Sparks2019](img/class4/sparks_mush.png){width=80% .lightbox}
+:::
+::::
+
+## Magma chambers
+
+:::: {.columns}
+::: {.column width="40%"}
+
+- [Short lived]{.alert}
+- Melt-dominated → [eruptible]{.alert}
+- Lower/middle crust → [differentiation]{.alert}
+- Upper crust → storage → [eruptions]{.alert}
+
+:::
+
+::: {.column width="60%"}
+![@Sparks2019](img/class4/sparks_chamber.png){ .lightbox}
+:::
+::::
 
 ## Transcrustal magma reservoir
 
@@ -473,11 +524,11 @@ Your content here
 ::: {.r-stack}
 
 ::: {.fragment .fade-out data-fragment-index="1"}
-![@acocella2021volcano](img/class4/magma-chamber-evol.png){width=70%}
+![@acocella2021volcano](img/class4/magma-chamber-evol.png){width=70% .lightbox}
 :::
 
 ::: {.fragment data-fragment-index="1"}
-![@acocella2021volcano](img/class4/acocella_mush.png){width=60%}
+![@acocella2021volcano](img/class4/acocella_mush.png){width=60% .lightbox}
 :::
 
 :::
@@ -488,34 +539,37 @@ Your content here
 ## Conceptual framework for stability
 
 :::: {.columns}
-::: {.column width="48%"}
+::: {.column width="40%"}
 
 ::: {style="font-size: 0.7em;"}
 **[Injection]{.alert} time-scale** → time to replenish the chamber mass
-\begin{equation}
+
+$$
 \tau_{\text{in}} =
 \frac{\rho_0 V_0}{\dot{M}_{\text{in}}}
 =
 \frac{4\pi}{3}
 \frac{\rho_0 R_0^{3}}{\dot{M}_{\text{in}}}
-\end{equation}
+$$
 
 
 ::: {.fragment data-fragment-index="1"}
 **[Cooling]{.alert} time scale** → time for heat to diffuse across the chamber
-\begin{equation}
+
+$$
 \tau_{\text{cool}} =
 \frac{R_0^{2}}{\kappa}
-\end{equation}
+$$
 :::
 
 
 ::: {.fragment data-fragment-index="2"}
 **[Relaxation]{.alert} time scale** → time for crust to relax stress by viscous deformation
-\begin{equation}
+
+$$
 \tau_{\text{relax}} =
 \frac{\eta r_0}{(\Delta P)_c}
-\end{equation}
+$$
 :::
 
 :::
@@ -523,9 +577,9 @@ Your content here
 :::
 ::: {.column width="4%"}
 :::
-::: {.column width="48%"}
+::: {.column width="56%"}
 
-![@Degruyter2014](img/class4/wim_framework.png)
+![@Degruyter2014](img/class4/wim_framework.png){ .lightbox}
 
 ::: {.fragment data-fragment-index="2"}
 ::: {style="font-size: 0.8em;" .img-up-50}
@@ -547,6 +601,728 @@ Your content here
 $\eta_{r0}$ = rock viscosity
 
 :::
+
+
+
+# Crystallisation & volatiles {background-color="#2F4647"}
+
+
+## Crystallisation
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {style="font-size: 0.7em;"} 
+
+**[Undercooling]{.alert} controls crystal formation**
+
+**Low $\Delta\ T$**:
+
+- Low [nucleation]{.alert}, fast [growth]{.alert}
+- Few crystals, large phenocrysts
+- Slow cooling → large, deep reservoirs
+
+::: {.fragment data-fragment-index="1"}
+**Moderate $\Delta\ T$**:
+
+- Simultaneous [nucleation]{.alert} and [growth]{.alert}
+- Many crystals, [microlites]{.alert}
+- Shallow reservoirs, thick lava flows
+
+:::
+
+
+::: {.fragment data-fragment-index="2"}
+**Large $\Delta\ T$**:
+
+- Slow diffusion inhibits growth
+- Slow nucleation → glass
+:::
+
+:::
+:::
+
+::: {.column width="52%"}
+
+![](img/class4/undercooling.png){ .lightbox}
+
+:::
+::::
+
+::: {.notes}
+
+- **Large $\Delta\ T$**: cooler → no diffusion
+
+:::
+
+
+## How does a porphyritic texture form?
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Source: Wikipedia](img/class4/porphyritic.png){ .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![](img/class3/volcano_section_luca.png){ .lightbox}
+:::
+
+:::
+
+:::
+
+::: {.column width="52%"}
+![](img/class4/undercooling.png){ .lightbox}
+
+::: {.fragment data-fragment-index="1"}
+Importance of [rate]{.alert} of magma transfer and [staging]{.alert}
+:::
+
+:::
+::::
+
+
+
+## Volatiles
+
+:::: {.columns}
+::: {.column width="48%"}
+Why are volatiles important?
+
+
+::: {.fragment data-fragment-index="1"}
+- Change the solidus/liquidus
+:::
+
+::: {.fragment data-fragment-index="2"}
+- Modify viscosity/density
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack .stack-top}
+
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![](img/class4/pumice.png){ .lightbox}
+:::
+
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![](img/class2/solidus-vs-geotherm-04.png){ .lightbox}
+:::
+
+::: {.fragment data-fragment-index="2" .img-up-50}
+![](img/class3/lesher_spera_encyclopedia-01.png){width=70% .lightbox}
+![](img/class3/lesher_spera_encyclopedia-04.png){width=70% .lightbox}
+:::
+
+:::
+
+
+:::
+::::
+
+## Volatiles: [solubility]{.alert}
+
+:::: {.columns}
+::: {.column width="52%"}
+
+::: {style="font-size: 0.8em;"}
+
+**Volatile phases**: 
+
+- [H₂O]{.alert}: Most abundant → $\eta$, $\rho$, crystals
+- [CO₂]{.alert}: Exsolves at greater depth
+- SO₂, H₂S, ...
+
+**Solubility**: → [volatiles]{.alert} not always present as [bubbles]{.alert}
+
+- Formation of bubbles by diffusion once [saturation]{.alert}
+
+::: {.fragment data-fragment-index="1"}
+
+- [Pure diffusion]{.alert} is difficult, especially in silica-rich melts
+- Require large **supersaturation**
+- Alternative: [nucleii]{.alert}
+
+:::
+
+:::
+:::
+
+::: {.column width="48%" .img-up-75}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![@Burgisser2015](img/class4/wim_solubility.png){ .lightbox}
+:::
+
+
+::: {.fragment data-fragment-index="1"}
+![[@Gardner2023]{.img-up-50}](img/class4/nucleation_gardner.png){width=90% .img-up-50 .lightbox}
+:::
+:::
+
+:::
+::::
+
+
+## Volatiles: [viscosity]{.alert}
+
+:::: {.columns}
+::: {.column width="52%"}
+::: {style="font-size: 0.8em;"}
+**Do bubbles [increase]{.alert} or [decrease]{.alert} viscosity?**
+
+::: {.fragment data-fragment-index="1"}
+
+**Capillary number**: competition between
+
+- [Viscous forces]{.alert} deforming bubbles  
+- [Surface tension]{.alert} to keep bubbles spherical
+
+$Ca = \frac{\eta \dot{\gamma} R}{\sigma}$
+
+::: {style="font-size: 0.8em;"}
+- $\eta$ = melt viscosity  
+- $\dot{\gamma}$ = shear (strain) rate  
+- $R$ = bubble radius  
+- $\sigma$ = surface tension  
+:::
+
+<!-- - At **low strain rates**, bubbles behave like particles and **increase viscosity**.
+- At **high strain rates**, bubbles deform and can **reduce viscosity**.
+- At **very high gas fractions**, magma behaves like a **foam**, and the rheology becomes highly **non-Newtonian**.
+
+This explains why degassing can either:
+
+- **increase viscosity** (bubble suspension), or  
+- **decrease viscosity** (deformable bubbly flow),
+
+depending on **bubble fraction and flow conditions**. -->
+
+
+:::
+:::
+
+
+
+:::
+
+::: {.column width="48%" .img-up-50}
+
+::: {.fragment data-fragment-index="1"}
+
+![@Cashman2013](img/class4/ca.png){ .lightbox}
+
+::: {style="font-size: 0.7em;"}
+- $Ca<0.645$: [Surface tension]{.alert} dominates
+  - Spherical bubbles behave as rigid inclusion
+- $Ca>0.645$: [Viscous stress]{.alert} dominates
+  - Bubbles deform and align
+  - Lubrication
+:::
+
+:::
+
+
+:::
+::::
+
+::: {.notes}
+
+
+- Shear rate is one type of strain rate parallel to flow
+- Non newtownian behaviour
+  - Low Ca → shear thickening
+  - High Ca → shear thinning
+
+::: 
+
+## Volatiles: [second boiling]{.alert}
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {style="font-size: 0.8em;"}
+
+**Second boiling** = volatile exsolution caused by [crystallisation]{.alert}
+
+- Cooling → crystallisation
+- Volatile phases [remain in the melt]{.alert}
+- Saturation → exsolution
+
+→ Especially important for [evolved]{.alert}, [water-rich]{.alert} magmas
+
+::: {.fragment }
+**Feedback**
+
+- Melt enriched in $SiO_2$ → [increase]{.alert} $\eta$
+- Bubbles with high $Ca$ → [decrease]{.alert} $\eta$
+:::
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![@Tramontano2017](img/class4/second-boiling.png){ .lightbox}
+
+:::
+::::
+
+## CO₂ flushing
+
+:::: {.columns}
+::: {.column width="58%"}
+
+::: {style="font-size: 0.8em;"}
+- **CO₂ solubility < H₂O**
+  - [CO₂ exsolves at much greater depths]{.alert}
+- **CO₂ rise** 
+  - Pass through H₂O-rich melt 
+  - [Trigger water exsolution]{.alert}
+:::
+
+![@Caricchi2018](img/class4/luca_flushing.png){width=60% .lightbox}
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="38%" .img-up-75}
+![@Capriolo2020](img/class4/capriolo_flushing.png){ .lightbox}
+:::
+::::
+
+::: {.notes}
+- When the CO₂-rich gas passes through the magma:
+  - the gas and melt move toward volatile equilibrium
+  - CO₂ dissolves slightly in the melt
+  - H₂O exsolves from the melt into the gas
+- Because the incoming gas is CO₂-rich, the equilibrium forces:
+  - H₂O to partition from melt → gas
+:::
+
+## Compressibility
+
+<span style="font-size: 0.5em;"></span>
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![@Caricchi2021](img/class4/luca_compressibility.png){ .lightbox}
+
+:::
+
+
+# Where does the gas go? {background-color="#2F4647"}
+
+## Halemaumau {background-video="videos/class4/lavalake.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+::: {.notes}
+
+- **Lava lake** → Example of a reservoir with sufficient heat flux to convect and overturn
+- What do we see? → **exchange between magma and atmosphere**
+  - Gas
+  - Fountaining
+- Looks persistent in time
+
+:::
+
+## Cotopaxi {background-image="img/class4/cotopaxi.jpeg" background-size="cover" .no-title}
+
+
+
+## Building overpressure
+
+**Rise of magma** to a shallower (→ less [pressure]{.alert}) and [cooler]{.alert} crust
+
+```{mermaid}
+graph LR
+    A[Cooling] --> B[Crystallisation]
+    B --> C[Second Boiling]
+    C --> D[Volatile Exsolution]
+    
+    E[Decompression] --> F[Saturation]
+    F --> D
+    style D fill:#eb811b,stroke:#213737,stroke-width:2px,color:#fff
+
+    style A fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
+    style E fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
+```
+
+::: {.fragment .img-up-50}
+
+Can the cas **escape** the system?
+
+```{mermaid}
+graph LR
+    A[Can the gas escape?]
+    A --> B[Yes] --> C[Open system] 
+    A --> D[No] --> E[Closed system] --> F[Overpressure]
+
+    style A fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
+    style C fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
+    style E fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
+    style F fill:#eb811b,stroke:#213737,stroke-width:2px,color:#fff
+
+```
+:::
+
+
+::: {.notes}
+
+- Spectrum of open to closed degassing
+- Some volcanoes have shallow reservoir connected to surface, but not deep ones
+
+:::
+
+
+## Open vs closed degassing
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![](img/class4/open-vs-closed.png){ .lightbox}
+
+What parameters control open vs closed?
+
+:::
+
+::: {.notes}
+
+- Spectrum of open to closed degassing
+- Some volcanoes have shallow reservoir connected to surface, but not deep ones
+
+Processes:
+
+- Porosity/permeability?
+- Local stress?
+- Magma viscosity?
+
+:::
+
+## Conceptual framework for stability
+
+:::: {.columns}
+::: {.column width="40%"}
+
+::: {style="font-size: 0.7em;"}
+**[Injection]{.alert} time-scale** → time to replenish the chamber mass
+
+$$
+\tau_{\text{in}} =
+\frac{\rho_0 V_0}{\dot{M}_{\text{in}}}
+=
+\frac{4\pi}{3}
+\frac{\rho_0 R_0^{3}}{\dot{M}_{\text{in}}}
+$$
+
+
+::: {.fragment data-fragment-index="1"}
+**[Cooling]{.alert} time scale** → time for heat to diffuse across the chamber
+
+$$
+\tau_{\text{cool}} =
+\frac{R_0^{2}}{\kappa}
+$$
+:::
+
+
+::: {.fragment data-fragment-index="2"}
+**[Relaxation]{.alert} time scale** → time for crust to relax stress by viscous deformation
+
+$$
+\tau_{\text{relax}} =
+\frac{\eta r_0}{(\Delta P)_c}
+$$
+:::
+
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="56%"}
+
+![@Degruyter2014](img/class4/wim_framework.png){.lightbox}
+
+::: {.fragment data-fragment-index="2"}
+::: {style="font-size: 0.8em;" .img-up-50}
+- [x]{.alert}: supply of heat by injection / heat loss by conduction out to the crust
+- [y]{.alert}: viscous relaxation timescale / injection timescale
+:::
+
+:::
+
+:::
+::::
+
+::: {.notes}
+
+- time needed to replenish the chamber mass.
+- time for heat to diffuse across the chamber
+- time for the crust to relax stress by viscous deformation
+
+$\eta_{r0}$ = rock viscosity
+
+:::
+
+
+# Monitoring {background-color="#2F4647"}
+
+## Pre--event monitoring
+
+::: {.fragment }
+- **Surface deformation** → infers the geometry and volume of intrusion
+  - GPS, tiltmeter, [InSAR]{.alert} 
+- **Earthquakes** → infers whether magma/gas is propagating
+  - [Seismometers]{.alert}
+- **Gas monitoring** → infers depth of degassing, magma dehydration etc.
+  - MultiGAS, DOAS, FTIR, UV cameras, ± satellites
+
+:::
+
+## Surface deformation
+
+<!-- **Changes in magma pressure can be observed → [monitoring]{.alert}** -->
+
+:::: {.columns}
+::: {.column width="48%"}
+::: {style="font-size: 0.7em;"}
+**Deformation before 2011 eruption of Cordón Caulle (Chile)**
+:::
+![@Jay2014a](img/class4/deformation_cordon.png){ .lightbox}
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![National Geographics](img/class4/cordon.png){ .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+
+::: {style="font-size: 0.7em;"}
+**Deformation but no eruption → Santorini unrest in 2011 (Greece)**
+:::
+
+![@Papoutsis2013](img/class4/deformation_santorini.png){ .lightbox}
+:::
+
+:::
+
+
+:::
+::::
+
+
+## Surface deformation: [cyclicity]{.alert}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+![@NationalAcademyofSciences2017](img/class4/okmok.png){width=65% .lightbox}
+
+:::
+
+::: {.notes}
+Okmok volcano, Alaska, in 2002–2003, where each interference fringe (complete color spectrum) represents 2.83 cm of change in distance between satellite and ground. (b) 2008 eruption of Okmok. (c) The inflation-deflation cycle at Okmok volcano. The volume change in the magma reservoir is calculated from deformation recorded as in (a). The increase in volume after the 1997 eruption is interpreted as an influx of magma.
+:::
+
+
+## Earthquakes
+
+:::: {.columns}
+::: {.column width="48%"}
+
+::: {style="font-size: 0.8em;"}
+
+**Eyafjallajökull, 2011 (Iceland)**
+
+![@NationalAcademyofSciences2017](img/class4/eyja_eq.png){ .lightbox}
+
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.fragment data-fragment-index="1"}
+
+::: {style="font-size: 0.8em;"}
+
+**La Palma, 2021 (Spain)**
+
+```{=html}
+<video autoplay loop muted playsinline preload="auto" style="width:90%; height:auto;">
+  <source src="videos/class4/tajogaite_tremors.mp4" type="video/mp4">
+</video> 
+```
+
+:::
+:::
+
+:::
+::::
+
+::: {.notes}
+During the 2010 eruption of Eyjafjallajökull volcano, Iceland, seismicity (color-coded by date) extended into the mantle, revealing an interconnected magmatic system beneath the erupting volcano. This pattern of data suggests rapid ascent of magma from mantle depths during the course of a single eruption. S
+:::
+
+
+## Gas monitoring
+
+:::: {.columns}
+::: {.column width="45%"}
+
+::: {style="font-size: 0.8em;"}
+
+| Ratio         | Interpretation                 |
+| ------------- | ------------------------------ |
+| **CO₂ / SO₂** | Depth of degassing             |
+| **SO₂ / H₂S** | Temperature and oxidation      |
+| **H₂O / CO₂** | Magma dehydration              |
+| **SO₂ / CO₂** | Magma ascent vs deep gas input |
+
+
+:::
+
+:::
+
+::: {.column width="55%"}
+
+![@NationalAcademyofSciences2017](img/class4/etna.png){ .lightbox}
+
+
+:::
+::::
+
+::: {.notes}
+> The ratios of chemical species in volcanic gas are sensitive indicators of magma ascent, and so can be used to forecast eruptions. For the 2006 eruption of Mount Etna, zonation of crystals collected after the eruption revealed details of the timing of several magma intrusions (a) shown by black and yellow diamonds and blue triangles, especially the onset of intrusion during April–May 2006, prior to the main eruption. The CO2/SO2 ratio monitored in volcanic gas emissions at the surface (b) black line with open  circles) shows marked increases from a background value of about 5 to about 12 during the same time period just before the main eruption sequence, which erupted the zoned crystals shown in (a). This pre-eruption time period is also characterized by seismic events (magenta stars) occurring at 6–7 km and 10–15 km depths, likely indicating the intrusion of magma near those depths, altering the solubility of CO2 and SO2 in the magma and triggering the zoned growth of crystals. Orange arrows show the main eruption onset  (E) and black arrows show the onset of individual eruptive events on July 20 and October 28, 2006. Vertical grey bars mark periods of eruptive activity; white areas are times of quiescence
+:::
+
+
+# Take home messages {background-color="#2F4647"}
+
+## Summary {.scrollable}
+
+
+### Magma reservoirs
+
+> The concept of a large, liquid magma chamber active for $10^3$ to $10^5$ years has been disproved. The injection of hot magma in a cooler crust induces cooling by convection. This in turns leads to **crystallisation**, which through latent heat loss will accelerate cooling, and will stop convection once the crystal fraction reaches 45%. Maintaining a sufficient heat flux to keep the system molten requires an unrealistic mechanism. In addition, geophysical (e.g., S-wave velocity profiles) and geochronological (e.g., erupted crystal ages much older than eruption) evidences suggest that large, liquid magma chambers are not viable.
+
+<span style="font-size: 0.5em;"></span>
+
+### Transcrustal magma reservoirs
+
+> The modern view of regions of magma storage is a **transcrustal magma reservoir** resulting from the repeated injection of deeper, hotter magma that stalled in the crust. Magma reservoirs consist of i) a **mush** region, where a 45-65% crystal content both prevents convection and allows magma migration (→ *compaction*, *percolation*) and ii) short-lived, melt-rich **magma chambers** during periods of magma injection from deeper. Shallow magma chambers might initiate and feed eruptions.
+
+<span style="font-size: 0.5em;"></span>
+
+
+
+## Summary {.scrollable}
+
+### Magma chamber stability
+
+> Conditions for magma chamber development require an equilibrium between **injection time** ($\tau_{\text{in}}$), **cooling time** ($\tau_{\text{cool}}$) and **relaxation time** ($\tau_{\text{relax}}$), which represents the time-scale of the surround crust to adapt to deformation. 
+
+<span style="font-size: 0.5em;"></span>
+
+### Volatiles
+
+> Volatiles (H₂O, CO₂, SO₂, ...) change the solidus/liquidus and affect magma rheology. At depth, volatiles are *dissolved* in the magma, and evolve towards a gas phase with decreasing pressure, **solubility** is at saturation. Pure diffusion from supersaturation requires a lot of energy: bubble nucleation is enhanced if nucleii (e.g., microlites) are present. 
+
+<span style="font-size: 0.5em;"></span>
+
+### CO₂ flushing
+
+> Each volatile specie has its own solubility: typically, CO₂ exsolves deeper than H₂O or SO₂. The rise of deep, exsolved CO₂ into shallower melt regions can trigger H₂O exsolution. This process, known as **CO₂ flushing**, is an important trigger at open-systems volcanoes.
+
+
+
+
+## Summary {.scrollable}
+
+
+### Crystal growth 
+
+> The nucleation of crystals depends on the degree of **undercooling**, which represents the contrast of temperature between the magma and the *solidus*. In turns, this controls the balance between **crystal growth** and **nucleation** rates. Low $\Delta T$ promote the growth of few, large crystals, moderate $\Delta T$ promote numerous small crystals (*microlites*) and large $\Delta T$ inhibit both growth and nucleation. Crystal growth releases volatiles to the melt.
+
+<span style="font-size: 0.5em;"></span>
+
+### Second boiling
+
+> Crystal growth releases volatiles to the melt. If the melt is evolved, H₂O-rich and and saturated, the extra volatile pressure released by the crystallisation process will add to the pressure of the storage region, and can contribute to triggering eruptions
+
+<span style="font-size: 0.5em;"></span>
+
+### Overpressure
+
+> Overpressure in the magma chamber is required to initiate an eruption, and volatile exsolution is the main driver. However, once a volatile phase is exsolved, the magma becomes **compressible**, which will contribute to accommodating overpressure.
+
+# References {background-color="#2F4647"}
+
+## Bibliography {.scrollable}
+
+
+::: {#refs}
+::: 
+
+
+
+
+# Backup slides {background-color="#2F4647"}
+
+
+
+## Bubble regimes is not static
+
+:::: {.columns}
+::: {.column width="52%"}
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+::: {style="font-size: 0.8em;"}
+
+| Capillary number | Bubble behaviour | Rheological effect |
+|---|---|---|
+| $Ca \ll 1$ | bubbles remain spherical | viscosity increases (rigid inclusions) |
+| $Ca \sim 1$ | bubbles deform | viscosity decreases |
+| $Ca \gg 1$ | strongly deformed / foam-like flow | strong shear thinning |
+
+
+:::
+
+
+:::
+
+::: {.column width="48%"}
+
+![](img/class4/bubble_cycle.png){ .lightbox}
+
+:::
+::::
+
+[→]{.alert} **Everything is dynamic!**
+
+
+
+
 
 
 
@@ -644,773 +1420,3 @@ How does it cool? How fast does it cool?
 
 :::
 
-
-# Crystallisation & volatiles {background-color="#2F4647"}
-
-
-## Crystallisation
-
-:::: {.columns}
-::: {.column width="48%"}
-
-::: {style="font-size: 0.7em;"} 
-
-
-**[Undercooling]{.alert} controls crystal formation**
-
-**Low $\Delta\ T$**:
-
-- Low [nucleation]{.alert}, fast [growth]{.alert}
-- Few crystals, large phenocrysts
-- Slow cooling → large, deep reservoirs
-
-::: {.fragment data-fragment-index="1"}
-**Moderate $\Delta\ T$**:
-
-- Simultaneous [nucleation]{.alert} and [growth]{.alert}
-- Many crystals, [microlites]{.alert}
-- Shallow reservoirs, thick lava flows
-
-:::
-
-
-::: {.fragment data-fragment-index="2"}
-**Large $\Delta\ T$**:
-
-- Slow diffusion inhibits growth
-- Slow nucleation → glass
-:::
-
-
-:::
-
-
-:::
-
-::: {.column width="52%"}
-
-![](img/class4/undercooling.png)
-:::
-::::
-
-
-## How does a porphyritic texture form?
-
-:::: {.columns}
-::: {.column width="48%"}
-
-::: {.r-stack .stack-top}
-
-::: {.fragment .fade-out data-fragment-index="1"}
-![Source: Wikipedia](img/class4/porphyritic.png)
-:::
-
-::: {.fragment data-fragment-index="1"}
-![](img/class3/volcano_section_luca.png)
-:::
-
-:::
-
-:::
-
-::: {.column width="52%"}
-![](img/class4/undercooling.png)
-
-::: {.fragment data-fragment-index="1"}
-Importance of [rate]{.alert} of magma transfer!
-:::
-
-:::
-::::
-
-
-
-## Volatiles
-
-:::: {.columns}
-::: {.column width="48%"}
-Why are volatiles important?
-
-::: {.fragment data-fragment-index="1"}
-- Change the solidus/liquidus
-:::
-
-::: {.fragment data-fragment-index="2"}
-- Modify viscosity/density
-:::
-
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-::: {.r-stack .stack-top}
-
-::: {.fragment .fade-in-then-out data-fragment-index="1"}
-![](img/class2/solidus-vs-geotherm-04.png)
-:::
-
-::: {.fragment data-fragment-index="2" .img-up-50}
-![](img/class3/lesher_spera_encyclopedia-01.png){width=70%}
-![](img/class3/lesher_spera_encyclopedia-04.png){width=70%}
-:::
-
-:::
-
-
-:::
-::::
-
-## Volatiles: [solubility]{.alert}
-
-:::: {.columns}
-::: {.column width="52%"}
-
-::: {style="font-size: 0.8em;"}
-
-**Volatile phases**: 
-
-- [H₂O]{.alert}: Most abundant → $\eta$, $\rho$, crystals
-- [CO₂]{.alert}: Exsolves at greater depth
-- SO₂, H₂S, ...
-
-**Solubility**: → [volatiles]{.alert} not always present as [bubbles]{.alert}
-
-- Formation of bubbles by diffusion once [saturation]{.alert}
-
-::: {.fragment data-fragment-index="1"}
-
-- [Pure diffusion]{.alert} is difficult, especially in silica-rich melts
-- Require large **supersaturation**
-- Alternative: [nucleii]{.alert}
-
-:::
-
-:::
-:::
-
-::: {.column width="48%" .img-up-75}
-
-
-![@Burgisser2015](img/class4/wim_solubility.png)
-
-
-::: {.fragment data-fragment-index="1"}
-![[@Gardner2023]{.img-up-50}](img/class4/nucleation_gardner.png){width=90% .img-up-50}
-:::
-
-
-:::
-::::
-
-
-## Volatiles: [viscosity]{.alert}
-
-:::: {.columns}
-::: {.column width="52%"}
-::: {style="font-size: 0.8em;"}
-**Do bubbles [increase]{.alert} or [decrease]{.alert} viscosity?**
-
-::: {.fragment data-fragment-index="1"}
-
-**Capillary number**: competition between
-
-- [Viscous forces]{.alert} deforming bubbles  
-- [Surface tension]{.alert} to keep bubbles spherical
-
-$Ca = \frac{\eta \dot{\gamma} R}{\sigma}$
-
-::: {style="font-size: 0.8em;"}
-- $\eta$ = melt viscosity  
-- $\dot{\gamma}$ = shear (strain) rate  
-- $R$ = bubble radius  
-- $\sigma$ = surface tension  
-:::
-
-<!-- - At **low strain rates**, bubbles behave like particles and **increase viscosity**.
-- At **high strain rates**, bubbles deform and can **reduce viscosity**.
-- At **very high gas fractions**, magma behaves like a **foam**, and the rheology becomes highly **non-Newtonian**.
-
-This explains why degassing can either:
-
-- **increase viscosity** (bubble suspension), or  
-- **decrease viscosity** (deformable bubbly flow),
-
-depending on **bubble fraction and flow conditions**. -->
-
-
-:::
-:::
-
-
-
-:::
-
-::: {.column width="48%" .img-up-50}
-
-::: {.fragment data-fragment-index="1"}
-
-![@Cashman2013](img/class4/ca.png)
-
-::: {style="font-size: 0.8em;"}
-- $Ca<0.645$: [Surface tension]{.alert} dominates
-  - Spherical bubbles behave as rigid inclusion
-- $Ca>0.645$: [Viscous stress]{.alert} dominates
-  - Bubbles deform and align
-  - Lubrication
-:::
-
-:::
-
-
-:::
-::::
-
-::: {.notes}
-
-
-- Shear rate is one type of strain rate parallel to flow
-- Non newtownian behaviour
-  - Low Ca → shear thickening
-  - High Ca → shear thinning
-
-::: 
-
-## Volatiles: [second boiling]{.alert}
-
-:::: {.columns}
-::: {.column width="48%"}
-
-::: {style="font-size: 0.8em;"}
-
-**Second boiling** = volatile exsolution caused by [crystallisation]{.alert}
-
-- Cooling → crystallisation
-- Volatile phases [remain in the melt]{.alert}
-- Saturation → exsolution
-
-→ Especially important for [evolved]{.alert}, [water-rich]{.alert} magmas
-
-::: {.fragment }
-**Feedback**
-
-- Melt enriched in $SiO_2$ → [increase]{.alert} $\eta$
-- Bubbles with high $Ca$ → [decrease]{.alert} $\eta$
-:::
-:::
-
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-![@Tramontano2017](img/class4/second-boiling.png)
-
-:::
-::::
-
-
-# Where does the gas go? {background-color="#2F4647"}
-
-## Halemaumau {background-image="img/class4/halemaumau.jpeg" background-size="cover" .no-title}
-
-## Cotopaxi {background-image="img/class4/cotopaxi.jpeg" background-size="cover" .no-title}
-
-
-
-## Open vs closed systems
-
-**Rise of magma** to a shallower (→ less [pressure]{.alert}) and [cooler]{.alert} crust
-
-```{mermaid}
-graph LR
-    A[Cooling] --> B[Crystallisation]
-    B --> C[Second Boiling]
-    C --> D[Volatile Exsolution]
-    
-    E[Decompression] --> F[Saturation]
-    F --> D
-    style D fill:#eb811b,stroke:#213737,stroke-width:2px,color:#fff
-
-    style A fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
-    style E fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
-```
-
-::: {.fragment .img-up-50}
-
-Can the cas **escape** the system?
-
-```{mermaid}
-graph LR
-    A[Can the gas escape?]
-    A --> B[Yes] --> C[Open system] 
-    A --> D[No] --> E[Closed system] --> F[Overpressure]
-
-    style A fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
-    style C fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
-    style E fill:#2F4647,stroke:#213737,stroke-width:2px,color:#fff
-    style F fill:#eb811b,stroke:#213737,stroke-width:2px,color:#fff
-
-```
-:::
-
-
-::: {.notes}
-
-- Spectrum of open to closed degassing
-- Some volcanoes have shallow reservoir connected to surface, but not deep ones
-
-:::
-
-## Ground deformation → [monitoring]{.alert}
-
-<!-- **Changes in magma pressure can be observed → [monitoring]{.alert}** -->
-
-:::: {.columns}
-::: {.column width="48%"}
-::: {style="font-size: 0.8em;"}
-Deformation before 2011 eruption of Cordón Caulle
-:::
-![@Jay2014a](img/class4/deformation_cordon.png)
-
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-::: {.r-stack}
-
-::: {.fragment .fade-out data-fragment-index="1"}
-![National Geographics](img/class4/cordon.png)
-:::
-
-::: {.fragment data-fragment-index="1"}
-
-::: {style="font-size: 0.8em;"}
-Deformation but no eruption → Santorini 2011
-:::
-
-![@Papoutsis2013](img/class4/deformation_santorini.png)
-:::
-
-:::
-
-
-:::
-::::
-
-
-
-
-
-
-## Bubble regimes is not static
-
-:::: {.columns}
-::: {.column width="52%"}
-
-<span style="font-size: 0.5em;">&nbsp;</span>
-
-::: {style="font-size: 0.8em;"}
-
-| Capillary number | Bubble behaviour | Rheological effect |
-|---|---|---|
-| $Ca \ll 1$ | bubbles remain spherical | viscosity increases (rigid inclusions) |
-| $Ca \sim 1$ | bubbles deform | viscosity decreases |
-| $Ca \gg 1$ | strongly deformed / foam-like flow | strong shear thinning |
-
-
-:::
-
-
-:::
-
-::: {.column width="48%"}
-
-![](img/class4/bubble_cycle.png)
-
-:::
-::::
-
-[→]{.alert} **Everything is dynamic!**
-
-
-
-# What is a magma chamber? {background-color="#2F4647"}
-
-## The old and easy model
-
-
-:::: {.columns}
-::: {.column width="48%"}
-
-::: {.callout-warning}
-## How do you intuitively picture a magma chamber?
-
-:::
-
-
-::: {.fragment }
-
-::: {.callout-note}
-## Maybe...
-* A liquid reservoir?
-* A molten chamber?
-* A lava lake underground?
-:::
-
-:::
-
-
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-![](img/class4/gudmundsson_chamber.png){width="60%"}
-
-:::
-::::
-
-
-
-## Thermal constraint
-
-:::: {.columns}
-::: {.column width="48%"}
-
-::: {.callout-tip}
-## Observation
-
-* Magma temperature ≈ 1100–1200 °C
-* Crustal host rock ≈ 300–600 °C
-:::
-
-
-
-::: {.callout-warning}
-## Question
-If we inject a 5–10 km wide fully molten body into colder crust, what must happen?
-:::
-
-
-::: {.fragment data-fragment-index="2"}
-::: {.callout-important}
-## Question
-Can a large molten chamber survive that long?
-:::
-:::
-
-
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-
-::: {.fragment data-fragment-index="1"}
-Characteristic cooling timescale due to [conduction]{.alert}: 
-$t \sim \frac{r^2}{ \pi^2 \kappa}$
-
-
-```{python} 
-#| echo: false
-#| eval: true
-
-
-def temp(kappa, r):
-    # return (r * 1000) ** 2 / (kappa) / (60 * 60 * 24 * 365.25)
-    return (r * 1000) ** 2 / (np.pi**2 * kappa) / (60 * 60 * 24 * 365.25)
-
-kappa = 10**(-6)  # m2/s
-r = np.linspace(0.1, 100, 1000)
-t = temp(kappa, r)
-
-plt.figure(figsize=(4.8, 3))
-plt.plot(r, t, color="#eb811b", linewidth=2)
-plt.yscale('log')
-plt.yticks([1, 10, 100, 1000, 10000, 100000, 1000000, 10000000])
-plt.xlim(0, 10)
-plt.ylim(100, 1e6)
-
-# plt.title('Cooling time of a magma chamber due to conduction $t ~\\frac{r^2}{\\pi^2\\kappa}$')
-plt.xlabel('Magma chamber radius (km)')
-plt.ylabel('Time (years)')
-sns.despine()
-
-```
-
-::: {.callout-note}
-## Thermal diffusivity
-
-$\kappa$ → thermal diffusivity → $10^{-6}\ m^2\ s^{-1}$
-
-:::
-:::
-
-
-:::
-::::
-
-
-::: {.notes}
-
-How does it cool? How fast does it cool?
-
----
-
-- **Conductive heat loss**
-- **Latent heat** → energy released during crystallisation
-  - To keep it molten, a large input of energy is required
-- **Continuous supply energy is required to offset conduction + latent heat removal**
-  - Sustained high magma flux for 10⁵–10⁶ years is rare.
-
-- **Viscosity feedback**
-  - As crystallinity increases → *convection* shuts down → pure *conduction* → cooling accelerates locally
-
-:::
-
-
-## Thermal constraints: consequences
-
-- Hot body → convection → homogeneous reservoir
-  - Rayleigh number: $Ra = \frac{\rho g \beta \Delta T L^3}{\eta \kappa}$
-  - Convection if $Ra\geq10^3$
-
-::: {.fragment }
-- Cooling by conduction
-- Onset of crystallisation 
-  - Latent heat loss
-  - Above 40% crystals, convection becomes difficult
-
-:::
-
-::: {.fragment }
-::: {.callout-important}
-## Limitation
-**Large molten chambers are thermally unstable over geological timescales!**
-
-:::
-:::
-
-::: {.notes}
-- $\rho$ = density
-- $g$ = gravitational acceleration
-- $\beta$ = thermal expansion coefficient
-- $\Delta T$ = temperature difference
-- $L$ = characteristic length scale
-- $\eta$ = dynamic viscosity
-- $\kappa$ = thermal diffusivity
-:::
-
-
-## Convection → mixing
-
-:::: {.columns}
-::: {.column width="48%"}
-- Rayleigh number: $Ra = \frac{\rho g \beta \Delta T L^3}{\eta \kappa}$
-- Convection if $Ra\geq10^3$
-
-::: {style="font-size: 0.8em;" }
-- $g$ = gravity  
-- $\alpha$ = thermal expansivity  
-- $\Delta T$ = temperature contrast driving buoyancy  
-- $\nu = \dfrac{\eta}{\rho}$ = kinematic viscosity  
-- $\kappa$ = thermal diffusivity  
-:::
-
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-::: {.fragment }
-
-```{python} 
-#| echo: false
-#| eval: true
-
-
-
-def rayleigh(r, g=9.81, alpha=3e-5, dT=200, eta=100, rho=2700, kappa=10**-6):
-  v = eta/rho
-  return (g*alpha*dT*r**3)/(v*kappa)
-
-
-r = np.linspace(100, 5000, 250)
-Ra_bas = rayleigh(r)
-Ra_sil = rayleigh(r, eta=1e5)
-
-plt.figure(figsize=(4.8, 5))  # width, height in inches
-
-
-plt.plot(r, Ra_bas, color=orange, linewidth=2, label="Basaltic")
-plt.plot(r, Ra_sil, color=ink, linewidth=2, label="Silicic")
-plt.yscale('log')
-# plt.yticks([1, 10, 100, 1000, 10000, 100000, 1000000, 10000000])
-# plt.xlim(0, 10)
-# plt.ylim(100, 1e6)
-
-# # plt.title('Cooling time of a magma chamber due to conduction $t ~\\frac{r^2}{\\pi^2\\kappa}$')
-plt.xlabel('Magma chamber radius (m)')
-plt.ylabel('Ra number')
-plt.legend(frameon=False)
-sns.despine()
-
-```
-
-
-
-:::
-
-
-:::
-::::
-
-
-
-## Well-stirred reservoir {background-video="videos/class4/lavalake.mp4" background-video-loop="true" background-video-muted="true" .no-title}
-
-::: {.notes}
-
-- If the reservoir is [dominantly liquid]{.alert} and [convecting]{.alert}, **what would it look like once frozen?**
-  * Relatively uniform bulk composition
-  * Gradual differentiation trends
-  * Smooth mineral zoning
-
-→ **Because the liquid phase was well stirred**
-
-:::
-
-
-## What do plutonic rocks look like? 
-
-:::: {.columns}
-::: {.column width="48%"}
-
-
-**Many plutons show**:
-
-* Sharp compositional layering
-* Disequilibrium mineral zoning
-* Enclave swarms
-* Magma mingling textures
-
-**Indication of**:
-
-* Limited homogenization
-* Incremental assembly
-* Local chemical heterogeneity
-<!-- * Multiple injections -->
-
-:::
-
-
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-![@Jerram2018](img/class4/plutons.png){width=70%}
-
-:::
-::::
-
-
-::: {.notes}
-
-Pictures dont show a giant, long-lived, well-stirred liquid vat.
-
-- B Mafic enclaves with complex dendritic textures within granite resulting from ‘viscous fingering’ (disruption of the mafic fluid within a non-Newtonian granitic host), Maine, USA.
-- D Intrusion breccia showing more mafic (dark) angular fragments within a more felsic host, formed by magma mingling in a shallow sheet intrusion, Ardnamurcan, Scotland.
-
-:::
-
-## Geophysical constraints
-
-:::: {.columns}
-::: {.column width="48%"}
-
-::: {.callout-warning}
-## Question
-
-**If a chamber were 100% liquid, what would seismic waves look like?**
-:::
-
-::: {.fragment data-fragment-index="1"}
-- Seismic studies show [low-velocity zones]{.alert} 
-  - Indicate melt fractions of **5-20%**
-
-
-::: {.callout-important}
-## Limitation
-**Geophysical data do not support large fully molten reservoirs.**
-:::
-
-:::
-
-
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-
-::: {.r-stack .stack-top}
-
-::: {.fragment .fade-out data-fragment-index="1"}
-![Blue: S-waves; Black: P-Waves; @Paulatto2022](img/class4/swave.png)
-:::
-
-::: {.fragment data-fragment-index="1"}
-![@He2021](img/class4/swave_perturbation.png){width=100%}
-:::
-
-:::
-
-
-
-:::
-::::
-
-
-
-
-
-
-## Geochrnological constraints
-
-:::: {.columns}
-::: {.column width="48%"}
-
-[Zircon]{.alert} vs [eruption]{.alert} age →
-
-::: {.fragment }
-Zircons in erupted magmas can be **10⁴–10⁵ years older** than the eruption
-
-
-::: {.callout-warning}
-## Question
-**Where were these crystals stored for tens of thousands of years?**
-:::
-
-:::
-
-
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-
-![@Rubin2016](img/class4/taupo_zircons.png){width=70%}
-
-:::
-::::
-
-
-
-
-
-## References {.scrollable}
-
-::: {#refs}
-::: 
