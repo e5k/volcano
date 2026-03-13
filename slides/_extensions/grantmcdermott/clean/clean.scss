@@ -66,7 +66,7 @@ $selection-bg: $bg_light !default;
 .reveal p {
   // font-weight: 300;
   font-weight: lighter;
-  margin-top: 1.25em;
+  margin-top: 0.75em;
 }
 
 // title and headings
@@ -224,6 +224,7 @@ $selection-bg: $bg_light !default;
 
 // Unordered lists
 
+
 .reveal ul {
   // font-weight: 300;
   font-weight: lighter;
@@ -236,6 +237,8 @@ $selection-bg: $bg_light !default;
 
 .reveal ul ul {
   list-style: none;
+  padding-left: 1em;
+  margin-left: 0;
 
   li:before {
     content: $right-arrow;
@@ -575,5 +578,4 @@ span[data-code-cell] {
 .reveal .stack-top figcaption {
   position: static !important;
 }
-
 

@@ -1,19 +1,989 @@
 ---
-title: "To explode or to effuse?"
-subtitle: "Class 5 - Degassing and fragmentation processes"
+title: "Conduit processes"
+subtitle: "Class 5 - Finally reaching the surface!"
 date: "March 16, 2026"
 
 
 # suppress-bibliography: true
 --- 
 
-
-
-
 ## Last week on...
 
+**Magma chambers**
 
-## References
+::: {style="font-size: 0.8em;"}
+- Form by repeated sill injections
+- Result is a [transcrustal magma reservoir]{.alert}, dominantly composed of a [crystal mush]{.alert} (40-60% crystal fraction, 5-20% melt)
+- Melt remobilisation create short-lived, melt-rich [magma chambers]{.alert}
+- Stability depends on 3 timescales: [injection]{.alert}, [cooling]{.alert} and [relaxation]{.alert}
+:::
+
+::: {.fragment }
+
+**Magma evolution**
+
+::: {style="font-size: 0.8em;"}
+- Sill injection induces [cooling]{.alert}
+- **Cooling** → [crystallisation]{.alert} → controlled by [undercooling]{.alert}
+  - Small undercooling = [crystal growth]{.alert}, moderate = [nucleation]{.alert}, large = [no crystal]{.alert}
+- **Volatile exolution** → builds [overpressure]{.alert}
+  - Equilibrium, nucleii-driven, CO₂ flushing, second boiling
+- **Open** vs **close** system degassing
+:::
+
+:::
+
+
+## Today's objectives
+
+- [ ] Review how an [overpressure]{.alert} can **trigger** and eruption
+- [ ] Understand how a [dike]{.alert} becomes a **conduit**
+- [ ] Review [conduit processes]{.alert} for **mafic eruptions**
+
+### Exercise
+
+- Rheology of lava flows from analogue experiments
+
+
+# Eruption trigger {background-color="#2F4647"}
+
+## Source of overpressure
+
+:::: {.columns}
+::: {.column width="56%"}
+
+[Volume increase]{.alert} → **Overpressure**
+
+> **Overpressure (MPa)** $\Delta P = \frac{\Delta V}{V} \beta^{-1}$
+>
+> - $\beta$ = compressibility of the system
+> - $\beta^{-1}$ = bulk modulus (stiffness)
+
+*What causes overpressure?*
+
+::: {.fragment }
+> - Magma injection
+> - Volatile exsolution
+> - Cooling/crystallisation
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="40%" .img-up-50}
+![After @Caricchi2021](img/class5/luca_chamber.png){.lightbox}
+:::
+::::
+
+::: {.notes}
+> An overpressure in the magmatic chamber can be caused by
+> 
+> - Magma injection → pressure + buoyancy
+> - Volatile exsolution (from magma injection or CO2 flushing)
+> - Undercooling / crystallisation
+
+> **Overpressure (MPa)** $\Delta P = \frac{\Delta V}{V} \beta^{-1}$
+> 
+> - $\beta$ = compressibility of the system
+> - $\beta^{-1}$ = bulk modulus (stiffness)
+:::
+
+
+## Consequence of overpressure
+
+:::: {.columns}
+::: {.column width="56%"}
+
+**Overpressure** → [tangential stress]{.alert} to surrounding rock
+
+> - **Tangential stress** ($\sigma_{\phi}$): Stress (MPa) around the wall of a circular structure when pressurized from the inside.
+
+::: {.fragment }
+
+**Tangential stress** → [strain rate]{.alert} (→ try to deform)
+
+> - **Strain rate** ($\dot \gamma$): Deformation rate (s<sup>-1</sup>) of the host rock. 
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="40%" .img-up-50}
+![After @Caricchi2021](img/class5/luca_chamber.png){.lightbox}
+:::
+::::
+
+::: {.notes}
+
+> This overpressure creates a tangential stress, which creates a yield strength (i.e., deformation) of the surrounding rock
+
+- **Tangential (Hoop) stress** ($\sigma_{\phi}$): Circumferential stress (MPa) that develops around the wall of a cylindrical or circular structure when it is pressurized from the inside.
+- **Strain rate** ($\dot \gamma$): Deformation rate (s<sup>-1</sup>) of the host rock. 
+
+:::
+
+
+## Overpressure accommodation
+
+:::: {.columns}
+::: {.column width="56%"}
+
+- **Slow deformation** → [viscous]{.alert}
+- **Fast deformation** → [elastic]{.alert}
+
+
+> **Maxwell viscoelastic relation time** ($\tau_M$): Time-scale that characterises deformation rate → [relaxation time-scale $\tau_{relax}$]{.alert} 
+>
+> $$\tau_M = \frac{\eta}{G}$$
+> → $t< \tau_M$: Elastic behavior dominates
+> 
+> → $t> \tau_M$: Viscous behavior dominates
+
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="40%" .img-up-50}
+![After @Caricchi2021](img/class5/luca_chamber.png){.lightbox}
+:::
+::::
+
+::: {.notes}
+
+> The ability of the reservoir to accommodate the over pressures depends on both magma and host rock properties. Magma properties include compressibility. The response of the host rock depends on the strain rate. A **slow** rate of deformation results in a **viscous** behaviour, whereas a **fast** deformation shows **elastic** behaviour. This is called a *viscoelastic* behaviour.
+> This is not a case of **shear thickening**, which concerns fluids. Rather, this process reflects transition from liquid → solid behaviour (**rate-dependent rheology**)
+
+- **Maxwell viscoelastic relation time** ($\tau_M$): Combines viscous and elastic behaviour. This closely relate to the *relaxation time-scale* $\tau_{relax}$ we saw in Class 4.
+  - $$\tau_M = \frac{\eta}{\G}$$
+    - $t< \tau_M$: Elastic behavior dominates
+    - $t> \tau_M$: Viscous behavior dominates
+
+:::
+
+
+## Viscous vs ductile deformation
+
+:::: {.columns}
+::: {.column width="56%"}
+
+> **Maxwell viscoelastic relation time** $\tau_M = \frac{\eta}{G}$
+
+
+> **Dynamic viscosity** ($\eta$): Resistance to [flow]{.alert} (Pa s) → fluid behaviour
+> 
+> $$\eta = \frac{\tau}{\dot{\gamma}}$$
+>       where $\tau$ = shear stress, $\dot{\gamma}$ = shear rate
+
+::: {.fragment }
+> [**Critical strain rate**]{.alert} $\dot \gamma_{crit} = \frac{1}{\tau_{relax}}$
+:::
+
+
+> **Shear modulus** ($G$ or $\mu$): Resistance to [elastic deformation]{.alert} (Pa) → solid behaviour
+>
+> $$G = \frac{\tau}{\gamma}$$
+    where $\tau$ = shear stress, $\gamma$ = shear strain (Pa)
+
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="40%" .img-up-50}
+![After @Caricchi2021](img/class5/luca_chamber.png){.lightbox}
+:::
+::::
+
+::: {.notes}
+
+- Viscous: strain **rate**
+- Solid: strain
+
+What controls $\eta$? → $\dot \gamma$ !!!
+
+
+---
+
+
+- **Dynamic viscosity** ($\eta$): Resistance to flow (Pa s) → fluid behaviour
+  - $$\eta = \frac{\tau}{\dot{\gamma}}$$
+    where $\tau$ = shear stress, $\dot{\gamma}$ = shear rate
+
+- **Shear modulus** ($G$ or $\mu$): Resistance to elastic deformation (Pa) → solid behaviour
+  - $$G = \frac{\tau}{\gamma}$$
+    where $\tau$ = shear stress, $\gamma$ = shear strain (Pa)
+
+- **Maxwell viscoelastic relation time** ($\tau_M$): Combines viscous and elastic behaviour. This closely relate to the *relaxation time-scale* $\tau_{relax}$ we saw in Class 4.
+  - $$\tau_M = \frac{\eta}{\G}$$
+    - $t< \tau_M$: Elastic behavior dominates
+    - $t> \tau_M$: Viscous behavior dominates
+
+- [**Critical strain rate**]{.alert} ($\dot \gamma_{crit}$): Strain rate at which reservoir failure can be initiated through fracturation of an elastic host. It is the inverse of $\tau_{relax}$:
+  - $\dot \gamma_{crit} = \frac{1}{tau_{relax}}$
+
+:::
+
+
+
+
+
+## Dike nucleation
+
+:::: {.columns}
+::: {.column width="56%"}
+
+If [elastic deformation]{.alert}, two conditions:
+
+> **Tensile strength** ($T$): stress (MPa) required to initiate a fracture
+> 
+> - Failure starts at $\sigma_{\phi} > T$
+>    - Basalt: ~5–25 MPa
+>    - Granite: ~5–15 MPa
+
+::: {.fragment }
+
+> **Fracture toughness** ($K$): Stress intensity at the crack tip (MPa m<sup>1/2</sup>) → whether the magma can fill the dike and propagate.
+> 
+>  - The fracture propagates when $K$ exceeds the rock's fracture toughness $K_c$: $K>K_c$
+
+
+
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="40%" .img-up-50}
+![After @Caricchi2021](img/class5/luca_chamber.png){.lightbox}
+:::
+::::
+
+::: {.notes}
+
+
+- **Hazard assessment** → where + will magma reach the surface?
+
+
+> Now if elastic behaviour dominates, the tensile strength governs how a crack initiates, while fracture toughness controls whereas a crack can grow into a magma-filled dike.
+
+- **Tensile strength** ($T$): stress (MPa) required to initiate a fracture / nucleate a dike in an elastic rock
+  - Failure starts at $\sigma_{\phi} > T$
+  - Typical tensile strengths of crustal rocks:
+    - Basalt: ~5–25 MPa
+    - Granite: ~5–15 MPa
+
+- **Fracture toughness** ($K$): Stress intensity at the crack tip (MPa m<sup>1/2</sup>). Measure of how resistant a material is to crack growth and controls whether the magma can fill the dike and propagate.
+  - The fracture propagates when $K$ exceeds the rock's fracture toughness $K_c$: $K>K_c$
+
+
+:::
+
+
+# From magma chamber to surface {background-color="#2F4647"}
+
+
+## Dike nucleation problem
+
+:::: {.columns}
+::: {.column width="56%"}
+
+- Elastic models for the stress around spherical magma chambers indicate that the critical magma overpressure $\Delta P_{crit}$ is approximately [twice the lithostatic pressure]{.alert}.
+- For a spherical magma chamber at [~8km]{.alert} depth or [~200 MPa]{.alert} lithostatic pressure in a homogeneous elastic crust, $\Delta P_{crit}$ = **~400MPa**. 
+  - There is no evidence of such extreme overpressures in shallow crustal reservoirs
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="40%" .img-up-50}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![After @Caricchi2021](img/class5/luca_chamber.png){.lightbox}
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![After @Caricchi2021](img/class5/luca_dike.png){.lightbox}
+:::
+
+::: {.fragment data-fragment-index="2"}
+![Credit: A Gudmundsson](img/class5/dike_tom.png){width=100% .lightbox}
+:::
+
+:::
+
+:::
+::::
+
+::: {.notes}
+
+Irregularities along chamber margins, or deviations from a spherical shape, can act to concentrate stress and lead to tensile fracture at substantially lower overpressures
+
+- **Viscous fingers** through poorly consolidated sediments in the uppermost part of the crust
+
+:::
+
+
+## Dikes: Fracture reactivation
+
+:::: {.columns}
+::: {.column width="66%"}
+
+- Fractures decrease critical $\Delta P$
+- Once initiated → dike can create own path
+- Optimal [fracture orientation]{.alert}
+
+
+![After @delaney1986](img/class5/dike_angle-01.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="30%"}
+![](img/class5/dike_angle-02.png){width=100% .img-up-0 .lightbox}
+:::
+::::
+
+::: {.notes}
+
+**Where is buoyancy most important?**
+
+- Shallow dikes will require more Pm to
+  - Propagate against $\sigma_1$
+  - Counterbalance the lack of buoyancy
+
+- Magma will more easily propagate in longer, suitably oriented pre-existing fractures. For example, the critical overpressure to propagate a fracture that is 1 m long is only ~1–10 MPa, which is substantially less than that required to create new fractures
+- Pre-existing fractures can help to weaken the host rock and get the magma initially moving out of the reservoir, but, ultimately, the magma can still create its own path.
+:::
+
+
+## Dike orientation
+
+:::: {.columns}
+::: {.column width="48%"}
+
+**Conditions for arrest:** 
+
+::: {style="font-size: 0.8em;"}
+- [Dike properties]{.alert} → size/shape, $\eta$, $\rho$
+- [Stress]{.alert}
+:::
+
+::: {.fragment data-fragment-index="1"}
+**Direction of propagation**
+
+::: {style="font-size: 0.8em;"}
+- Local vs regional [stress]{.alert}
+- Can be modulated [during]{.alert} and eruption
+:::
+
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Dike propagation influenced by a volcanic edifice. @Caricchi2021](img/class5/luca_dike_prop.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+
+```{=html}
+<video autoplay loop muted playsinline preload="auto" style="width:100%; height:auto;">
+  <source src="videos/class3/gelatin.mp4" type="video/mp4">
+</video>
+```
+:::
+
+:::
+:::
+::::
+
+::: {.notes}
+
+**Conditions for arrest** → Dike properties: size/shape, buoyancy, viscosity
+
+From the figure: 
+
+- Some dikes make it to the surface, some dont. The evolution of the magma in a dike influences the buoyancy/viscosity, so each dike can have a separate story
+- Large edifices might attract dikes at shallow level, divert them a depth
+
+:::
+
+
+## Dike propagation
+
+:::: {.columns}
+::: {.column width="56%"}
+
+**Mafic**
+
+::: {style="font-size: 0.8em;"}
+
+- Magma pressure controls dike width through elastic deformation
+- Dike-fed eruptions → **magma pressure controls eruption rate**
+:::
+
+::: {.fragment data-fragment-index="1"}
+**Felsic**
+
+::: {style="font-size: 0.8em;"}
+- Long [precursory]{.alert} signals
+  - 8 weeks for both MSH 1980 and Pinatubo 1991 
+- Delay of hours (MSH) to days (Pinatubo) between [eruption start]{.alert} and [climax]{.alert} 
+  - Time required for conduit to develop [full connectivity]{.alert}
+:::
+:::
+:::
+
+::: {.column width="40%"}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Credit: Icelandic Coast Guard](img/class5/fissure_iceland.jpg){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![Credit: Richard P. Hoblitt, USGS](img/class5/pinatubo.jpg){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+:::
+::::
+
+
+
+## Kamoamoa {background-video="videos/class5/kamoamoa.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+::: {.notes}
+
+- Magma type?
+- Intrusion → ground deformation → fractures → pathway
+
+Kamoamoa fissure 2011 (Hawaii, US) - [Source](https://www.youtube.com/watch?v=0qZTqp6Qfjc)
+:::
+
+## Klyuchevskoy {background-video="videos/class5/klyuchevskoy.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+::: {.notes}
+
+- Magma type?
+- Concentration to one point → can increase "energy" → spatter rampart
+
+---
+
+* Basaltic eruptions often begin with a **“curtain of fire”**, when a **magma-filled dike reaches the surface along a long fissure**.
+* This fissure activity typically **rapidly focuses into one or a few vents**, forming a more localized **conduit system**.
+
+**Processes driving this focusing:**
+
+* **Flow–cooling feedbacks**
+
+  * **Fast magma flow** in the **widest parts of the dike** advects heat efficiently.
+  * This **reduces or reverses chilled margin growth**, keeping the central pathway open.
+  * **Slower flow in narrower regions** promotes **cooling and solidification**, progressively sealing those sections.
+
+* **Rheological feedbacks**
+
+  * **Degassing and crystallization** increase magma viscosity.
+  * If these changes occur preferentially at the **dike margins**, they further **restrict flow there**.
+
+**Result**
+
+* Magma flow becomes **progressively focused into the most efficient pathways**, leading to the **formation of one or a few stable eruptive conduits**.
+
+---
+
+Klyuchevskoy 2021 (Kamtchatka, Russia) - [Source](https://www.youtube.com/watch?v=c8WYDCJ3Lco)
+:::
+
+## Transition to central pathway
+
+<span style="font-size: 0.5em;"></span>
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![@Caricchi2021](img/class5/luca_conduit.png){width=100% .img-up-0 .lightbox}
+:::
+
+
+## Calbuco {background-video="videos/class5/calbuco.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+::: {.notes}
+Calbuco 2015 (Chile) - [Source](https://www.youtube.com/watch?v=V2YL5cXMNB8)
+:::
+
+## Chemical and physical evolution
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![@Unwin2023](img/class5/unwin_conduit.png){width=80% .img-up-0 .lightbox}
+:::
+
+::: {.notes}
+
+
+- **Tuffisite**: Vein or fracture filled with fragmented volcanic material (tuff) that forms when gas and ash are injected into cracks within rock during an eruption.
+- **Vitrophyre breccia**: A breccia made of broken fragments of vitrophyre, typically produced by brittle fragmentation of glassy lava or magma during eruption, flow, or dome collapse
+  - broken glassy lava containing crystals.
+
+:::
+
+# Conduit properties {background-color="#2F4647"}
+
+
+## Importance of conduit
+
+:::: {.columns}
+::: {.column width="61%"}
+- **1980's**: Eruption [style]{.alert}/[intensity]{.alert} controlled by **magma** conditions in **storage region**
+  - Volatiles, saturation, pression
+
+::: {.fragment }
+- **1990's**: Increasing evidences of control from [magma properties]{.alert} during **ascent**
+  - Volatile exsolution, gas → permeable networks → changes in rheology
+:::
+
+::: {.fragment }
+- **Conduit** → [magma]{.alert} become dominant over [host rock]{.alert} properties
+  - Plumbing geometry, ascent/decompression rates
+:::
+
+:::
+::: {.column width="9%"}
+:::
+::: {.column width="30%" .img-up-50}
+
+![@Caricchi2021](img/class3/volcano_section_luca.png){width=100% .img-up-0 .lightbox}
+
+:::
+::::
+
+::: {.notes}
+
+- Once a conduit is developed, magma properties become the main control (→ especially variations through time/space in the conduit)
+- Properties of host rock is less important
+
+:::
+
+
+
+
+
+
+
+## Importance of gas behaviour in conduit
+
+:::: {.columns}
+::: {.column width="48%"}
+> Once gas form, whether bubbles escape the melt is the most important control on whether magma reaches the surface.
+
+What if?
+
+- If all the gas escapes?
+
+::: {.fragment }
+- If bubbles [rise faster than the magma]{.alert}, or if permeable bubble networks form?
+:::
+
+::: {.fragment }
+- If bubbles [grow faster than they rise]{.alert}?
+:::
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![Two phase flow regimes. @Mangan2014](img/class5/flow-regime.png){width=100% .img-up-0 .lightbox}
+:::
+::::
+
+
+
+::: {.notes}
+- If all the gas escapes → intrusion
+- If bubbles rise faster than the magma, or if bubbles coalesce to create permeable bubble networks that allow permeable gas escape → lava
+- If bubbles grow faster than they rise → fragmentation
+:::
+
+
+## Example 1: Kīlauea
+
+→ Modulation of gas trapping along the rift
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+::: {.r-stack .stack-top}
+::: {.fragment .fade-out data-fragment-index="1"}
+![Credit: NASA](img/class5/kilauea.jpg){width=90% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@Edmonds2013a](img/class5/kilauea_gas_seggregation.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+:::
+
+
+## Halemaumau {background-video="videos/class4/lavalake.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+## LERZ {#vid7 background-video="videos/class1/LERZ_fountaining_2018.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+## Example 2: Tajogaite
+
+→ Modulation of gas trapping due to interaction between dike and cone
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+::: {.r-stack .stack-top}
+::: {.fragment .fade-out data-fragment-index="1"}
+![Credit: NASA](img/class5/tajogaite.jpg){width=90% .img-up-0 .lightbox}
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![Credit: Stavros Meletlidis](img/class5/tajogaite_cone.jpg){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment }
+![@Asensio-Ramos2025](img/class5/tajogaite_gas_seggregation.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+:::
+
+## Tajogaite {#vid4 background-video="videos/class1/LaPalma_2021.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+
+
+
+## Conduit drivers & processes
+
+Overpressure → reservoir failure → ascent
+
+**[Then what?]{.alert}**
+
+::: {.fragment }
+
+**Key processes**
+
+- **Rates** of [bubble nucleation]{.alert}
+- Mechanisms of [bubble growth]{.alert}
+- Conditions of [gas escape ]{.alert} by either bubble rise or flow through permeable networks
+- Degassing-induced [crystallization]{.alert}
+:::
+
+::: {.notes}
+
+- Decompression → growth
+- Growth → coalescence
+- Bubbles mobility → f(viscosity)
+  - Trapped? Development of permeability?
+- If trapped → acceleration?
+:::
+
+
+## Bubble nucleation
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="58%"}
+
+**Bubble nucleation**:
+
+- [Driver]{.alert}: Supersaturation
+- [Resistance]{.alert}: Activation energy
+
+::: {.fragment }
+
+[Homogeneous]{.alert}: Requires large $\Delta P$
+
+::: {style="font-size: 0.8em;"}
+- Rapid nucleation
+- Many small bubbles
+:::
+
+[Heterogeneous]{.alert}: Presence of nuclei
+
+::: {style="font-size: 0.8em;"}
+- Reduce activation energy
+- Liquid [stays at equilibrium]{.alert}
+- Gaussian size distribution
+:::
+
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="38%"}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+```{=html}
+<video autoplay loop muted playsinline preload="auto" style="width:100%; height:auto;">
+<source src="videos/class5/nucleation.mp4" type="video/mp4">
+</video> 
+```
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@Cashman2013](img/class5/nucleation.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+
+Figure caption:
+
+> Experimental vesiculation of hydrous rhyolites. (A) Changes in dissolved water content as a function of pressure for different rates of decompression and starting conditions. Experiments start at P=200 MPa and 5.5 wt% H2O (water saturation), as shown by the lower asterisk. When the starting melt has no crystals, the pressure must be reduced to w50 MPa to produce bubbles, regardless of the rate of decompression (upper asterisk). At this point, bubbles form by homogeneous nucleation, and continued decompression produces different P-H2O paths for different decompression rates. When small crystals are present, they can act as nuclei for H2O bubbles (heterogeneous nucleation) and degassing occurs under equilibrium conditions except when decompression rates are very high.
+
+:::
+
+## Reticulite vs pumice {.center .no-title}
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="50%"}
+![](img/class5/reticulite.png){width=100% .img-up-0 .lightbox .img-up-50}
+:::
+
+::: {.column width="50%"}
+![](img/class4/pumice.png){width=70% .img-up-0 .lightbox }
+:::
+:::: 
+<!-- END COL -->
+
+
+## Bubble growth
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+**Gas mobility** 
+
+::: {style="font-size: 0.8em;"}
+- [Mafic]{.alert} vs [felsic]{.alert}?
+- [Porosity]{.alert}? vs [permeability]{.alert}?
+- [Ascent rate]{.alert}?
+:::
+
+::: {.fragment data-fragment-index="1"}
+**Conduit properties**
+
+::: {style="font-size: 0.8em;"}
+- [Pressure]{.alert}?
+- [Vertical velocity]{.alert}?
+- [Gas volume fraction]{.alert}?
+:::
+:::
+
+::: {.fragment data-fragment-index="2"}
+**For mafic systems**
+
+::: {style="font-size: 0.8em;"}
+- [Ascent rate]{.alert} and [bubble size]{.alert} control **eruption dynamics**
+:::
+:::
+
+
+
+
+:::
+
+::: {.column width="60%" .img-down-50}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Bubbles (**B**) vs magma (**M**) ascent rates in **decoupled** (left) and **coupled** (right) systems.](img/class5/gas_coupling.png){width=100% .lightbox}
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![Evolution of key conduit properties for **decoupled** (blue) and **coupled** (orange) systems](img/class5/conduit_props.png){width=100% .lightbox}
+:::
+
+::: {.fragment data-fragment-index="2"}
+![@Mangan2014](img/class5/ascent_rate-bubble_size.png){width=100% .lightbox}
+:::
+
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+
+**First plot**:
+
+- Low magma ascent rates **favour decoupling** + **open degassing**
+
+
+**Third plot:**
+
+- At this stage, **closed system degassing** means little interactions between bubbles
+- **Open system** → slug flows
+
+:::
+
+
+## Flow regimes
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%" .center}
+
+<!-- **Increasing gas rate** from [bubbly]{.alert} to [annular]{.alert} flow -->
+
+![Flow regimes for ascending bubbly fluids after @Houghton2008. **The gas flow rate increases from left to right**.](img/class5/flow-regime2.png){width=100% .img-up-0 .lightbox}
+
+
+<!-- **What regimes** produce:
+
+- A lava flow?
+- Discrete, unsustained explosions?
+- Continuous, ± steady eruptions? -->
+
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%" .center}
+::: {.fragment }
+![**Continuity** of eruption rate in time defines **sustained** vs **non-sustained** behaviour, **constancy** defines **steady** vs **unsteady**.](img/class5/steadiness.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+
+:::: 
+<!-- END COL -->
+
+## Tajogaite2 { background-video="videos/class1/LaPalma_2021.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+
+# Take home messages {background-color="#2F4647"}
+
+## Summary {.scrollable}
+
+<span style="font-size: 0.5em;"></span>
+
+### Overpressure as an eruption trigger
+
+> Overpressure can trigger dike propagation if i) the resulting strain rate causes the host rock to become elastic and ii) the tensile strength becomes suffifient to nucleate a dike.
+
+<span style="font-size: 0.5em;"></span>
+
+### Overpressure thresholds
+
+> Elastic models for spherical chambers suggest unrealistically high overpressures to nucleate dikes. Several factors can reduce this theoretical threshold, for instance i) a deviation from a spherical shape, ii) irregularities on the chamber's surface and iii) the reactivation of existing fractures.
+
+<span style="font-size: 0.5em;"></span>
+
+### Dike initiation
+
+> Dike propagation is controlled by i) the ability of nucleating a fracture (*tensile strength*) and the possibility to fill the fracture with magma (*fracture toughness*). Only when both criteria are met can a dike make it to the surface.
+
+## Summary {.scrollable}
+
+<span style="font-size: 0.5em;"></span>
+
+### From line to point source
+
+> Immature shallow plumbing systems generally initiate an eruption along a dike width (e.g., *curtains of fire*). After a while, the dike generally cools and becomes viscous on its edges, and the activity focuses on one to a few main vents.
+
+<span style="font-size: 0.5em;"></span>
+
+### From dike to conduit
+
+> The maturation of the plumbing system generally occurs through *thermal erosion* (→ mafic) and *mechanical erosion* (→ felsic). Once a conduit is established, **magma properties during ascent** and, in some measure, the geometry of the plumbing system become the most important factors controlling **eruption style**. Host rocks properties become less important.
+
+
+## Summary {.scrollable}
+
+<span style="font-size: 0.5em;"></span>
+
+### Bubble-magma behaviour as a main control
+
+> Once bubbles have formed, whether they can i) escape, ii) remaining within but mobile or iii) being trapped in the liquid control whether and how magma will reach the surface. For mafic eruptions, the relationship between the ascent speed of gas vs magma control the flow regime in the conduit and, in turn, the eruptive style (e.g., effusive → fountain).
+
+
+<span style="font-size: 0.5em;"></span>
+
+### Conduit properties
+
+> Eruption style is modulated in the shallow plumbing systems as a result of **four main conduit properties** controlling the changes of behaviour of the magma in the last region of ascent. These include i) rates of bubble nucleation, ii) mechanisms of bubble growth, iii) pathway for gas escape and iv) syn-ascent crystallisation (which we will see next week).
+
+
+# References {background-color="#2F4647"}
+
+## Bibliography {.scrollable}
+
 
 ::: {#refs}
 ::: 
+
+
+
+# Backup slides {background-color="#2F4647"}
+
+
+## Test workflow
+
+```{mermaid}
+
+flowchart LR
+
+MI(Magma Injection):::bl_t
+VE(Volatile exsolution):::bl_t
+SB(Cooling):::bl_t
+
+MI --> VC(Volume change):::bl --> OP(Overpressure):::or_bg
+VE --> VC
+SB --> VC
+
+OP --> TS(Tangential stress):::bl_bg --> DEF(Deformation):::bl --> SR(Strain rate):::bl_bg
+
+
+classDef bl_t fill:#213737,fill-opacity:.1,color:#213737,stroke-width:0px,mermaid-node-padding: 0px; 
+classDef or_t fill:#ea8123,fill-opacity:.1,color:#ea8123,stroke-width:0px,mermaid-node-padding: 0px; 
+classDef or fill:#ea8123,fill-opacity:0.3,color:#ea8123,stroke:#ea8123,stroke-width:2px;
+classDef bl fill:#213737,fill-opacity:0.3,color:#213737,stroke:#213737,stroke-width:2px;
+classDef bl_bg fill:#213737, color:#fff,stroke:#213737,stroke-width:2px;
+classDef or_bg fill:#ea8123, color:#fff,stroke:#ea8123,stroke-width:2px;
+
+```
+```{mermaid}
+
+flowchart LR
+
+SR(Strain rate):::bl_bg --> SRc(Critical):::or_bg
+SRc --> sg(Strain rate < critical):::bl --> vs(Viscous):::bl
+SRc --> sc(Strain rate > critical):::bl --> el(Elastic):::or
+el --> F(Possible dike nucleation):::or_bg
+
+SR --> VI(Viscosity):::bl_bg
+VI --> MA(Maxwell relaxation time):::bl_bg
+SM(Shear modulus):::bl_bg --> MA
+SRc --> MA
+
+classDef bl_t fill:#213737,fill-opacity:.1,color:#213737,stroke-width:0px,mermaid-node-padding: 0px; 
+classDef or_t fill:#ea8123,fill-opacity:.1,color:#ea8123,stroke-width:0px,mermaid-node-padding: 0px; 
+classDef or fill:#ea8123,fill-opacity:0.3,color:#ea8123,stroke:#ea8123,stroke-width:2px;
+classDef bl fill:#213737,fill-opacity:0.3,color:#213737,stroke:#213737,stroke-width:2px;
+classDef bl_bg fill:#213737, color:#fff,stroke:#213737,stroke-width:2px;
+classDef or_bg fill:#ea8123, color:#fff,stroke:#ea8123,stroke-width:2px;
+
+```
