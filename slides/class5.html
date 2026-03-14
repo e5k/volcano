@@ -6,12 +6,15 @@
 <script src="class5_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="class5_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="class5_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="class5_files/libs/quarto-html/quarto-syntax-highlighting-2a367172f4fe7d9182ebf8e09f85cb4e.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+<link href="class5_files/libs/quarto-html/quarto-syntax-highlighting-2a367172f4fe7d9182ebf8e09f85cb4e.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="class5_files/libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="class5_files/libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="class5_files/libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.8.27">
 
   <meta name="author" content="Sébastien Biass">
   <meta name="dcterms.date" content="2026-03-16">
-  <title>To explode or to effuse?</title>
+  <title>Conduit processes</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -49,7 +52,7 @@
     div.csl-indent {
       margin-left: 2em;
     }  </style>
-  <link rel="stylesheet" href="class5_files/libs/revealjs/dist/theme/quarto-8cc2208556313ef6efc14af327cebf3d.css">
+  <link rel="stylesheet" href="class5_files/libs/revealjs/dist/theme/quarto-92833cf19acb6bcfdc6e50cce3dddd51.css">
   <link href="class5_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="class5_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="class5_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -144,6 +147,10 @@
       margin-right: 0; 
     }
   </style>
+  <meta name="mermaid-theme" content="default">
+  <script src="class5_files/libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="class5_files/libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="class5_files/libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
 <script src="mathjax-config.js"></script>
@@ -151,8 +158,8 @@
     <div class="slides">
 
 <section id="title-slide" class="quarto-title-block center">
-  <h1 class="title">To explode or to effuse?</h1>
-  <p class="subtitle">Class 5 - Degassing and fragmentation processes</p>
+  <h1 class="title">Conduit processes</h1>
+  <p class="subtitle">Class 5 - Finally reaching the surface!</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -172,14 +179,1221 @@ Sébastien Biass <a href="https://orcid.org/0000-0002-1919-9473" class="quarto-t
 </section>
 <section id="last-week-on" class="slide level2">
 <h2>Last week on…</h2>
+<p><strong>Magma chambers</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Form by repeated sill injections</li>
+<li>Result is a <span class="alert">transcrustal magma reservoir</span>, dominantly composed of a <span class="alert">crystal mush</span> (40-60% crystal fraction, 5-20% melt)</li>
+<li>Melt remobilisation create short-lived, melt-rich <span class="alert">magma chambers</span></li>
+<li>Stability depends on 3 timescales: <span class="alert">injection</span>, <span class="alert">cooling</span> and <span class="alert">relaxation</span></li>
+</ul>
+</div>
+<div class="fragment">
+<p><strong>Magma evolution</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Sill injection induces <span class="alert">cooling</span></li>
+<li><strong>Cooling</strong> → <span class="alert">crystallisation</span> → controlled by <span class="alert">undercooling</span>
+<ul>
+<li>Small undercooling = <span class="alert">crystal growth</span>, moderate = <span class="alert">nucleation</span>, large = <span class="alert">no crystal</span></li>
+</ul></li>
+<li><strong>Volatile exolution</strong> → builds <span class="alert">overpressure</span>
+<ul>
+<li>Equilibrium, nucleii-driven, CO₂ flushing, second boiling</li>
+</ul></li>
+<li><strong>Open</strong> vs <strong>close</strong> system degassing</li>
+</ul>
+</div>
+</div>
 </section>
-<section id="references" class="slide level2 smaller scrollable">
-<h2>References</h2>
-<div id="refs" role="list">
+<section id="todays-objectives" class="slide level2">
+<h2>Today’s objectives</h2>
+<ul class="task-list">
+<li><label><input type="checkbox">Review how an <span class="alert">overpressure</span> can <strong>trigger</strong> and eruption</label></li>
+<li><label><input type="checkbox">Understand how a <span class="alert">dike</span> becomes a <strong>conduit</strong></label></li>
+<li><label><input type="checkbox">Review <span class="alert">conduit processes</span> for <strong>mafic eruptions</strong></label></li>
+</ul>
+<h3 id="exercise">Exercise</h3>
+<ul>
+<li>Rheology of lava flows from analogue experiments</li>
+</ul>
+</section>
+<section>
+<section id="eruption-trigger" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Eruption trigger</h1>
 
+</section>
+<section id="source-of-overpressure" class="slide level2">
+<h2>Source of overpressure</h2>
+<div class="columns">
+<div class="column" style="width:56%;">
+<p><span class="alert">Volume increase</span> → <strong>Overpressure</strong></p>
+<blockquote>
+<p><strong>Overpressure (MPa)</strong> <span class="math inline">\(\Delta P = \frac{\Delta V}{V} \beta^{-1}\)</span></p>
+<ul>
+<li><span class="math inline">\(\beta\)</span> = compressibility of the system</li>
+<li><span class="math inline">\(\beta^{-1}\)</span> = bulk modulus (stiffness)</li>
+</ul>
+</blockquote>
+<p><em>What causes overpressure?</em></p>
+<div class="fragment">
+<blockquote>
+
+<ul>
+<li>Magma injection</li>
+<li>Volatile exsolution</li>
+<li>Cooling/crystallisation</li>
+</ul>
+
+</blockquote>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column img-up-50" style="width:40%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/luca_chamber.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="After @Caricchi2021"><img data-src="img/class5/luca_chamber.png" alt="After Caricchi et al. (2021)"></a></p>
+<figcaption>After <span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<aside class="notes">
+<blockquote>
+<p>An overpressure in the magmatic chamber can be caused by</p>
+<ul>
+<li>Magma injection → pressure + buoyancy</li>
+<li>Volatile exsolution (from magma injection or CO2 flushing)</li>
+<li>Undercooling / crystallisation</li>
+</ul>
+</blockquote>
+<blockquote>
+<p><strong>Overpressure (MPa)</strong> <span class="math inline">\(\Delta P = \frac{\Delta V}{V} \beta^{-1}\)</span></p>
+<ul>
+<li><span class="math inline">\(\beta\)</span> = compressibility of the system</li>
+<li><span class="math inline">\(\beta^{-1}\)</span> = bulk modulus (stiffness)</li>
+</ul>
+</blockquote>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="consequence-of-overpressure" class="slide level2">
+<h2>Consequence of overpressure</h2>
+<div class="columns">
+<div class="column" style="width:56%;">
+<p><strong>Overpressure</strong> → <span class="alert">tangential stress</span> to surrounding rock</p>
+<blockquote>
+
+<ul>
+<li><strong>Tangential stress</strong> (<span class="math inline">\(\sigma_{\phi}\)</span>): Stress (MPa) around the wall of a circular structure when pressurized from the inside.</li>
+</ul>
+
+</blockquote>
+<div class="fragment">
+<p><strong>Tangential stress</strong> → <span class="alert">strain rate</span> (→ try to deform)</p>
+<blockquote>
+
+<ul>
+<li><strong>Strain rate</strong> (<span class="math inline">\(\dot \gamma\)</span>): Deformation rate (s<sup>-1</sup>) of the host rock.</li>
+</ul>
+
+</blockquote>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column img-up-50" style="width:40%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/luca_chamber.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="After @Caricchi2021"><img data-src="img/class5/luca_chamber.png" alt="After Caricchi et al. (2021)"></a></p>
+<figcaption>After <span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<aside class="notes">
+<blockquote>
+<p>This overpressure creates a tangential stress, which creates a yield strength (i.e., deformation) of the surrounding rock</p>
+</blockquote>
+<ul>
+<li><strong>Tangential (Hoop) stress</strong> (<span class="math inline">\(\sigma_{\phi}\)</span>): Circumferential stress (MPa) that develops around the wall of a cylindrical or circular structure when it is pressurized from the inside.</li>
+<li><strong>Strain rate</strong> (<span class="math inline">\(\dot \gamma\)</span>): Deformation rate (s<sup>-1</sup>) of the host rock.</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="overpressure-accommodation" class="slide level2">
+<h2>Overpressure accommodation</h2>
+<div class="columns">
+<div class="column" style="width:56%;">
+<ul>
+<li><strong>Slow deformation</strong> → <span class="alert">viscous</span></li>
+<li><strong>Fast deformation</strong> → <span class="alert">elastic</span></li>
+</ul>
+<blockquote>
+<p><strong>Maxwell viscoelastic relation time</strong> (<span class="math inline">\(\tau_M\)</span>): Time-scale that characterises deformation rate → <span class="alert">relaxation time-scale <span class="math inline">\(\tau_{relax}\)</span></span></p>
+<p><span class="math display">\[\tau_M = \frac{\eta}{G}\]</span> → <span class="math inline">\(t&lt; \tau_M\)</span>: Elastic behavior dominates</p>
+<p>→ <span class="math inline">\(t&gt; \tau_M\)</span>: Viscous behavior dominates</p>
+</blockquote>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column img-up-50" style="width:40%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/luca_chamber.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="After @Caricchi2021"><img data-src="img/class5/luca_chamber.png" alt="After Caricchi et al. (2021)"></a></p>
+<figcaption>After <span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<aside class="notes">
+<blockquote>
+<p>The ability of the reservoir to accommodate the over pressures depends on both magma and host rock properties. Magma properties include compressibility. The response of the host rock depends on the strain rate. A <strong>slow</strong> rate of deformation results in a <strong>viscous</strong> behaviour, whereas a <strong>fast</strong> deformation shows <strong>elastic</strong> behaviour. This is called a <em>viscoelastic</em> behaviour. This is not a case of <strong>shear thickening</strong>, which concerns fluids. Rather, this process reflects transition from liquid → solid behaviour (<strong>rate-dependent rheology</strong>)</p>
+</blockquote>
+<ul>
+<li><strong>Maxwell viscoelastic relation time</strong> (<span class="math inline">\(\tau_M\)</span>): Combines viscous and elastic behaviour. This closely relate to the <em>relaxation time-scale</em> <span class="math inline">\(\tau_{relax}\)</span> we saw in Class 4.
+<ul>
+<li><span class="math display">\[\tau_M = \frac{\eta}{\G}\]</span>
+<ul>
+<li><span class="math inline">\(t&lt; \tau_M\)</span>: Elastic behavior dominates</li>
+<li><span class="math inline">\(t&gt; \tau_M\)</span>: Viscous behavior dominates</li>
+</ul></li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="viscous-vs-ductile-deformation" class="slide level2">
+<h2>Viscous vs ductile deformation</h2>
+<div class="columns">
+<div class="column" style="width:56%;">
+<blockquote>
+<p><strong>Maxwell viscoelastic relation time</strong> <span class="math inline">\(\tau_M = \frac{\eta}{G}\)</span></p>
+</blockquote>
+<blockquote>
+<p><strong>Dynamic viscosity</strong> (<span class="math inline">\(\eta\)</span>): Resistance to <span class="alert">flow</span> (Pa s) → fluid behaviour</p>
+<p><span class="math display">\[\eta = \frac{\tau}{\dot{\gamma}}\]</span> where <span class="math inline">\(\tau\)</span> = shear stress, <span class="math inline">\(\dot{\gamma}\)</span> = shear rate</p>
+</blockquote>
+<div class="fragment">
+<blockquote>
+<p><span class="alert"><strong>Critical strain rate</strong></span> <span class="math inline">\(\dot \gamma_{crit} = \frac{1}{\tau_{relax}}\)</span></p>
+</blockquote>
+</div>
+<blockquote>
+<p><strong>Shear modulus</strong> (<span class="math inline">\(G\)</span> or <span class="math inline">\(\mu\)</span>): Resistance to <span class="alert">elastic deformation</span> (Pa) → solid behaviour</p>
+<p><span class="math display">\[G = \frac{\tau}{\gamma}\]</span> where <span class="math inline">\(\tau\)</span> = shear stress, <span class="math inline">\(\gamma\)</span> = shear strain (Pa)</p>
+</blockquote>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column img-up-50" style="width:40%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/luca_chamber.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="After @Caricchi2021"><img data-src="img/class5/luca_chamber.png" alt="After Caricchi et al. (2021)"></a></p>
+<figcaption>After <span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<aside class="notes">
+<ul>
+<li>Viscous: strain <strong>rate</strong></li>
+<li>Solid: strain</li>
+</ul>
+<p>What controls <span class="math inline">\(\eta\)</span>? → <span class="math inline">\(\dot \gamma\)</span> !!!</p>
+<hr>
+<ul>
+<li><strong>Dynamic viscosity</strong> (<span class="math inline">\(\eta\)</span>): Resistance to flow (Pa s) → fluid behaviour
+<ul>
+<li><span class="math display">\[\eta = \frac{\tau}{\dot{\gamma}}\]</span> where <span class="math inline">\(\tau\)</span> = shear stress, <span class="math inline">\(\dot{\gamma}\)</span> = shear rate</li>
+</ul></li>
+<li><strong>Shear modulus</strong> (<span class="math inline">\(G\)</span> or <span class="math inline">\(\mu\)</span>): Resistance to elastic deformation (Pa) → solid behaviour
+<ul>
+<li><span class="math display">\[G = \frac{\tau}{\gamma}\]</span> where <span class="math inline">\(\tau\)</span> = shear stress, <span class="math inline">\(\gamma\)</span> = shear strain (Pa)</li>
+</ul></li>
+<li><strong>Maxwell viscoelastic relation time</strong> (<span class="math inline">\(\tau_M\)</span>): Combines viscous and elastic behaviour. This closely relate to the <em>relaxation time-scale</em> <span class="math inline">\(\tau_{relax}\)</span> we saw in Class 4.
+<ul>
+<li><span class="math display">\[\tau_M = \frac{\eta}{\G}\]</span>
+<ul>
+<li><span class="math inline">\(t&lt; \tau_M\)</span>: Elastic behavior dominates</li>
+<li><span class="math inline">\(t&gt; \tau_M\)</span>: Viscous behavior dominates</li>
+</ul></li>
+</ul></li>
+<li><span class="alert"><strong>Critical strain rate</strong></span> (<span class="math inline">\(\dot \gamma_{crit}\)</span>): Strain rate at which reservoir failure can be initiated through fracturation of an elastic host. It is the inverse of <span class="math inline">\(\tau_{relax}\)</span>:
+<ul>
+<li><span class="math inline">\(\dot \gamma_{crit} = \frac{1}{tau_{relax}}\)</span></li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="dike-nucleation" class="slide level2">
+<h2>Dike nucleation</h2>
+<div class="columns">
+<div class="column" style="width:56%;">
+<p>If <span class="alert">elastic deformation</span>, two conditions:</p>
+<blockquote>
+<p><strong>Tensile strength</strong> (<span class="math inline">\(T\)</span>): stress (MPa) required to initiate a fracture</p>
+<ul>
+<li>Failure starts at <span class="math inline">\(\sigma_{\phi} &gt; T\)</span>
+<ul>
+<li>Basalt: ~5–25 MPa</li>
+<li>Granite: ~5–15 MPa</li>
+</ul></li>
+</ul>
+</blockquote>
+<div class="fragment">
+<blockquote>
+<p><strong>Fracture toughness</strong> (<span class="math inline">\(K\)</span>): Stress intensity at the crack tip (MPa m<sup>1/2</sup>) → whether the magma can fill the dike and propagate.</p>
+<ul>
+<li>The fracture propagates when <span class="math inline">\(K\)</span> exceeds the rock’s fracture toughness <span class="math inline">\(K_c\)</span>: <span class="math inline">\(K&gt;K_c\)</span></li>
+</ul>
+</blockquote>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column img-up-50" style="width:40%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/luca_chamber.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="After @Caricchi2021"><img data-src="img/class5/luca_chamber.png" alt="After Caricchi et al. (2021)"></a></p>
+<figcaption>After <span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<aside class="notes">
+<ul>
+<li><strong>Hazard assessment</strong> → where + will magma reach the surface?</li>
+</ul>
+<blockquote>
+<p>Now if elastic behaviour dominates, the tensile strength governs how a crack initiates, while fracture toughness controls whereas a crack can grow into a magma-filled dike.</p>
+</blockquote>
+<ul>
+<li><strong>Tensile strength</strong> (<span class="math inline">\(T\)</span>): stress (MPa) required to initiate a fracture / nucleate a dike in an elastic rock
+<ul>
+<li>Failure starts at <span class="math inline">\(\sigma_{\phi} &gt; T\)</span></li>
+<li>Typical tensile strengths of crustal rocks:
+<ul>
+<li>Basalt: ~5–25 MPa</li>
+<li>Granite: ~5–15 MPa</li>
+</ul></li>
+</ul></li>
+<li><strong>Fracture toughness</strong> (<span class="math inline">\(K\)</span>): Stress intensity at the crack tip (MPa m<sup>1/2</sup>). Measure of how resistant a material is to crack growth and controls whether the magma can fill the dike and propagate.
+<ul>
+<li>The fracture propagates when <span class="math inline">\(K\)</span> exceeds the rock’s fracture toughness <span class="math inline">\(K_c\)</span>: <span class="math inline">\(K&gt;K_c\)</span></li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section></section>
+<section>
+<section id="from-magma-chamber-to-surface" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>From magma chamber to surface</h1>
+
+</section>
+<section id="dike-nucleation-problem" class="slide level2">
+<h2>Dike nucleation problem</h2>
+<div class="columns">
+<div class="column" style="width:56%;">
+<ul>
+<li>Elastic models for the stress around spherical magma chambers indicate that the critical magma overpressure <span class="math inline">\(\Delta P_{crit}\)</span> is approximately <span class="alert">twice the lithostatic pressure</span>.</li>
+<li>For a spherical magma chamber at <span class="alert">~8km</span> depth or <span class="alert">~200 MPa</span> lithostatic pressure in a homogeneous elastic crust, <span class="math inline">\(\Delta P_{crit}\)</span> = <strong>~400MPa</strong>.
+<ul>
+<li>There is no evidence of such extreme overpressures in shallow crustal reservoirs</li>
+</ul></li>
+</ul>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column img-up-50" style="width:40%;">
+<div class="r-stack stack-top">
+<div class="fragment fade-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/luca_chamber.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="After @Caricchi2021"><img data-src="img/class5/luca_chamber.png" alt="After Caricchi et al. (2021)"></a></p>
+<figcaption>After <span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment fade-in-then-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/luca_dike.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="After @Caricchi2021"><img data-src="img/class5/luca_dike.png" alt="After Caricchi et al. (2021)"></a></p>
+<figcaption>After <span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment" data-fragment-index="2">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/dike_tom.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Credit: A Gudmundsson"><img data-src="img/class5/dike_tom.png" style="width:100.0%" alt="Credit: A Gudmundsson"></a></p>
+<figcaption>Credit: A Gudmundsson</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<aside class="notes">
+<p>Irregularities along chamber margins, or deviations from a spherical shape, can act to concentrate stress and lead to tensile fracture at substantially lower overpressures</p>
+<ul>
+<li><strong>Viscous fingers</strong> through poorly consolidated sediments in the uppermost part of the crust</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="dikes-fracture-reactivation" class="slide level2">
+<h2>Dikes: Fracture reactivation</h2>
+<div class="columns">
+<div class="column" style="width:66%;">
+<ul>
+<li>Fractures decrease critical <span class="math inline">\(\Delta P\)</span></li>
+<li>Once initiated → dike can create own path</li>
+<li>Optimal <span class="alert">fracture orientation</span></li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/dike_angle-01.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9" title="After @delaney1986"><img data-src="img/class5/dike_angle-01.png" class="img-up-0" style="width:100.0%" alt="After Delaney et al. (1986)"></a></p>
+<figcaption>After <span class="citation" data-cites="delaney1986">Delaney et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">1986</a>)</span></figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:30%;">
+<p><a href="img/class5/dike_angle-02.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img data-src="img/class5/dike_angle-02.png" class="img-up-0" style="width:100.0%"></a></p>
+</div></div>
+<aside class="notes">
+<p><strong>Where is buoyancy most important?</strong></p>
+<ul>
+<li>Shallow dikes will require more Pm to
+<ul>
+<li>Propagate against <span class="math inline">\(\sigma_1\)</span></li>
+<li>Counterbalance the lack of buoyancy</li>
+</ul></li>
+<li>Magma will more easily propagate in longer, suitably oriented pre-existing fractures. For example, the critical overpressure to propagate a fracture that is 1 m long is only ~1–10 MPa, which is substantially less than that required to create new fractures</li>
+<li>Pre-existing fractures can help to weaken the host rock and get the magma initially moving out of the reservoir, but, ultimately, the magma can still create its own path.</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="dike-orientation" class="slide level2">
+<h2>Dike orientation</h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<p><strong>Conditions for arrest:</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li><span class="alert">Dike properties</span> → size/shape, <span class="math inline">\(\eta\)</span>, <span class="math inline">\(\rho\)</span></li>
+<li><span class="alert">Stress</span></li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="1">
+<p><strong>Direction of propagation</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Local vs regional <span class="alert">stress</span></li>
+<li>Can be modulated <span class="alert">during</span> and eruption</li>
+</ul>
+</div>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<div class="r-stack">
+<div class="fragment fade-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/luca_dike_prop.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11" title="Dike propagation influenced by a volcanic edifice. @Caricchi2021"><img data-src="img/class5/luca_dike_prop.png" class="img-up-0" style="width:100.0%" alt="Dike propagation influenced by a volcanic edifice. Caricchi et al. (2021)"></a></p>
+<figcaption>Dike propagation influenced by a volcanic edifice. <span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment" data-fragment-index="1">
+<video autoplay="" loop="" muted="" playsinline="" preload="auto" style="width:100%; height:auto;">
+  <source src="videos/class3/gelatin.mp4" type="video/mp4">
+</video>
+</div>
+</div>
+</div></div>
+<aside class="notes">
+<p><strong>Conditions for arrest</strong> → Dike properties: size/shape, buoyancy, viscosity</p>
+<p>From the figure:</p>
+<ul>
+<li>Some dikes make it to the surface, some dont. The evolution of the magma in a dike influences the buoyancy/viscosity, so each dike can have a separate story</li>
+<li>Large edifices might attract dikes at shallow level, divert them a depth</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="dike-propagation" class="slide level2">
+<h2>Dike propagation</h2>
+<div class="columns">
+<div class="column" style="width:56%;">
+<p><strong>Mafic</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Magma pressure controls dike width through elastic deformation</li>
+<li>Dike-fed eruptions → <strong>magma pressure controls eruption rate</strong></li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="1">
+<p><strong>Felsic</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Long <span class="alert">precursory</span> signals
+<ul>
+<li>8 weeks for both MSH 1980 and Pinatubo 1991</li>
+</ul></li>
+<li>Delay of hours (MSH) to days (Pinatubo) between <span class="alert">eruption start</span> and <span class="alert">climax</span>
+<ul>
+<li>Time required for conduit to develop <span class="alert">full connectivity</span></li>
+</ul></li>
+</ul>
+</div>
+</div>
+</div><div class="column" style="width:40%;">
+<div class="r-stack stack-top">
+<div class="fragment fade-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/fissure_iceland.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-12" title="Credit: Icelandic Coast Guard"><img data-src="img/class5/fissure_iceland.jpg" class="img-up-0" style="width:100.0%" alt="Credit: Icelandic Coast Guard"></a></p>
+<figcaption>Credit: Icelandic Coast Guard</figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/pinatubo.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-13" title="Credit: Richard P. Hoblitt, USGS"><img data-src="img/class5/pinatubo.jpg" class="img-up-0" style="width:100.0%" alt="Credit: Richard P. Hoblitt, USGS"></a></p>
+<figcaption>Credit: Richard P. Hoblitt, USGS</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+</section>
+<section id="kamoamoa" class="slide level2 no-title" data-background-video="videos/class5/kamoamoa.mp4" data-background-video-loop="true" data-background-video-muted="true">
+<h2>Kamoamoa</h2>
+<aside class="notes">
+<ul>
+<li>Magma type?</li>
+<li>Intrusion → ground deformation → fractures → pathway</li>
+</ul>
+<p>Kamoamoa fissure 2011 (Hawaii, US) - <a href="https://www.youtube.com/watch?v=0qZTqp6Qfjc">Source</a></p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="klyuchevskoy" class="slide level2 no-title" data-background-video="videos/class5/klyuchevskoy.mp4" data-background-video-loop="true" data-background-video-muted="true">
+<h2>Klyuchevskoy</h2>
+<aside class="notes">
+<ul>
+<li>Magma type?</li>
+<li>Concentration to one point → can increase “energy” → spatter rampart</li>
+</ul>
+<hr>
+<ul>
+<li>Basaltic eruptions often begin with a <strong>“curtain of fire”</strong>, when a <strong>magma-filled dike reaches the surface along a long fissure</strong>.</li>
+<li>This fissure activity typically <strong>rapidly focuses into one or a few vents</strong>, forming a more localized <strong>conduit system</strong>.</li>
+</ul>
+<p><strong>Processes driving this focusing:</strong></p>
+<ul>
+<li><p><strong>Flow–cooling feedbacks</strong></p>
+<ul>
+<li><strong>Fast magma flow</strong> in the <strong>widest parts of the dike</strong> advects heat efficiently.</li>
+<li>This <strong>reduces or reverses chilled margin growth</strong>, keeping the central pathway open.</li>
+<li><strong>Slower flow in narrower regions</strong> promotes <strong>cooling and solidification</strong>, progressively sealing those sections.</li>
+</ul></li>
+<li><p><strong>Rheological feedbacks</strong></p>
+<ul>
+<li><strong>Degassing and crystallization</strong> increase magma viscosity.</li>
+<li>If these changes occur preferentially at the <strong>dike margins</strong>, they further <strong>restrict flow there</strong>.</li>
+</ul></li>
+</ul>
+<p><strong>Result</strong></p>
+<ul>
+<li>Magma flow becomes <strong>progressively focused into the most efficient pathways</strong>, leading to the <strong>formation of one or a few stable eruptive conduits</strong>.</li>
+</ul>
+<hr>
+<p>Klyuchevskoy 2021 (Kamtchatka, Russia) - <a href="https://www.youtube.com/watch?v=c8WYDCJ3Lco">Source</a></p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="transition-to-central-pathway" class="slide level2">
+<h2>Transition to central pathway</h2>
+<p><span style="font-size: 0.5em;"></span></p>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/luca_conduit.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14" title="@Caricchi2021"><img data-src="img/class5/luca_conduit.png" class="img-up-0" style="width:100.0%" alt="Caricchi et al. (2021)"></a></p>
+<figcaption><span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section id="calbuco" class="slide level2 no-title" data-background-video="videos/class5/calbuco.mp4" data-background-video-loop="true" data-background-video-muted="true">
+<h2>Calbuco</h2>
+<aside class="notes">
+<p>Calbuco 2015 (Chile) - <a href="https://www.youtube.com/watch?v=V2YL5cXMNB8">Source</a></p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="chemical-and-physical-evolution" class="slide level2">
+<h2>Chemical and physical evolution</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/unwin_conduit.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15" title="@Unwin2023"><img data-src="img/class5/unwin_conduit.png" class="img-up-0" style="width:80.0%" alt="Unwin et al. (2023)"></a></p>
+<figcaption><span class="citation" data-cites="Unwin2023">Unwin et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2023</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+<aside class="notes">
+<ul>
+<li><strong>Tuffisite</strong>: Vein or fracture filled with fragmented volcanic material (tuff) that forms when gas and ash are injected into cracks within rock during an eruption.</li>
+<li><strong>Vitrophyre breccia</strong>: A breccia made of broken fragments of vitrophyre, typically produced by brittle fragmentation of glassy lava or magma during eruption, flow, or dome collapse
+<ul>
+<li>broken glassy lava containing crystals.</li>
+</ul></li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section></section>
+<section>
+<section id="conduit-properties" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Conduit properties</h1>
+
+</section>
+<section id="importance-of-conduit" class="slide level2">
+<h2>Importance of conduit</h2>
+<div class="columns">
+<div class="column" style="width:61%;">
+<ul>
+<li><strong>1980’s</strong>: Eruption <span class="alert">style</span>/<span class="alert">intensity</span> controlled by <strong>magma</strong> conditions in <strong>storage region</strong>
+<ul>
+<li>Volatiles, saturation, pression</li>
+</ul></li>
+</ul>
+<div class="fragment">
+<ul>
+<li><strong>1990’s</strong>: Increasing evidences of control from <span class="alert">magma properties</span> during <strong>ascent</strong>
+<ul>
+<li>Volatile exsolution, gas → permeable networks → changes in rheology</li>
+</ul></li>
+</ul>
+</div>
+<div class="fragment">
+<ul>
+<li><strong>Conduit</strong> → <span class="alert">magma</span> become dominant over <span class="alert">host rock</span> properties
+<ul>
+<li>Plumbing geometry, ascent/decompression rates</li>
+</ul></li>
+</ul>
+</div>
+</div><div class="column" style="width:9%;">
+
+</div><div class="column img-up-50" style="width:30%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class3/volcano_section_luca.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16" title="@Caricchi2021"><img data-src="img/class3/volcano_section_luca.png" class="img-up-0" style="width:100.0%" alt="Caricchi et al. (2021)"></a></p>
+<figcaption><span class="citation" data-cites="Caricchi2021">Caricchi et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2021</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<aside class="notes">
+<ul>
+<li>Once a conduit is developed, magma properties become the main control (→ especially variations through time/space in the conduit)</li>
+<li>Properties of host rock is less important</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="importance-of-gas-behaviour-in-conduit" class="slide level2">
+<h2>Importance of gas behaviour in conduit</h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<blockquote>
+<p>Once gas form, whether bubbles escape the melt is the most important control on whether magma reaches the surface.</p>
+</blockquote>
+<p>What if?</p>
+<ul>
+<li>If all the gas escapes?</li>
+</ul>
+<div class="fragment">
+<ul>
+<li>If bubbles <span class="alert">rise faster than the magma</span>, or if permeable bubble networks form?</li>
+</ul>
+</div>
+<div class="fragment">
+<ul>
+<li>If bubbles <span class="alert">grow faster than they rise</span>?</li>
+</ul>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/flow-regime.png" class="lightbox" data-gallery="quarto-lightbox-gallery-17" title="Two phase flow regimes. @Mangan2014"><img data-src="img/class5/flow-regime.png" class="img-up-0" style="width:100.0%" alt="Two phase flow regimes. Mangan et al. (2014)"></a></p>
+<figcaption>Two phase flow regimes. <span class="citation" data-cites="Mangan2014">Mangan et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2014</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<aside class="notes">
+<ul>
+<li>If all the gas escapes → intrusion</li>
+<li>If bubbles rise faster than the magma, or if bubbles coalesce to create permeable bubble networks that allow permeable gas escape → lava</li>
+<li>If bubbles grow faster than they rise → fragmentation</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="kilauea" class="slide level2 no-title" data-background-image="img/class5/kilauea.jpg" data-background-size="cover">
+<h2>Kilauea</h2>
+</section>
+<section id="example-1-kīlauea" class="slide level2">
+<h2>Example 1: Kīlauea</h2>
+<p>→ Modulation of gas trapping along the rift</p>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/kilauea_gas_seggregation.png" class="lightbox" data-gallery="quarto-lightbox-gallery-18" title="@Edmonds2013a"><img data-src="img/class5/kilauea_gas_seggregation.png" class="img-up-0" style="width:100.0%" alt="Edmonds et al. (2013)"></a></p>
+<figcaption><span class="citation" data-cites="Edmonds2013a">Edmonds et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2013</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section id="halemaumau" class="slide level2 no-title" data-background-video="videos/class4/lavalake.mp4" data-background-video-loop="true" data-background-video-muted="true">
+<h2>Halemaumau</h2>
+</section>
+<section id="vid7" class="slide level2 unnumbered unlisted no-title" data-background-video="videos/class1/LERZ_fountaining_2018.mp4" data-background-video-loop="true">
+<h2>LERZ</h2>
+</section>
+<section id="tajogaite" class="slide level2 no-title" data-background-image="img/class5/tajogaite.jpg" data-background-size="cover">
+<h2>Tajogaite</h2>
+</section>
+<section id="example-2-tajogaite" class="slide level2">
+<h2>Example 2: Tajogaite</h2>
+<p>→ Modulation of gas trapping due to interaction between dike and cone</p>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<div class="r-stack stack-top">
+<div class="fragment fade-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/tajogaite_cone.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-19" title="Credit: Stavros Meletlidis"><img data-src="img/class5/tajogaite_cone.jpg" class="img-up-0" style="width:100.0%" alt="Credit: Stavros Meletlidis"></a></p>
+<figcaption>Credit: Stavros Meletlidis</figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment fade-in-then-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/tajogaite_gas_seggregation.png" class="lightbox" data-gallery="quarto-lightbox-gallery-20" title="@Asensio-Ramos2025"><img data-src="img/class5/tajogaite_gas_seggregation.png" class="img-up-0" style="width:100.0%" alt="Asensio-Ramos et al. (2025)"></a></p>
+<figcaption><span class="citation" data-cites="Asensio-Ramos2025">Asensio-Ramos et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2025</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="vid4" class="slide level2 unnumbered unlisted no-title" data-background-video="videos/class1/LaPalma_2021.mp4" data-background-video-loop="true">
+<h2>Tajogaite</h2>
+</section>
+<section id="conduit-drivers-processes" class="slide level2">
+<h2>Conduit drivers &amp; processes</h2>
+<p>Overpressure → reservoir failure → ascent</p>
+<p><strong><span class="alert">Then what?</span></strong></p>
+<div class="fragment">
+<p><strong>Key processes</strong></p>
+<ul>
+<li><strong>Rates</strong> of <span class="alert">bubble nucleation</span></li>
+<li>Mechanisms of <span class="alert">bubble growth</span></li>
+<li>Conditions of <span class="alert">gas escape</span> by either bubble rise or flow through permeable networks</li>
+<li>Degassing-induced <span class="alert">crystallization</span></li>
+</ul>
+</div>
+<aside class="notes">
+<ul>
+<li>Decompression → growth</li>
+<li>Growth → coalescence</li>
+<li>Bubbles mobility → f(viscosity)
+<ul>
+<li>Trapped? Development of permeability?</li>
+</ul></li>
+<li>If trapped → acceleration?</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="bubble-nucleation" class="slide level2">
+<h2>Bubble nucleation</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:58%;">
+<p><strong>Bubble nucleation</strong>:</p>
+<ul>
+<li><span class="alert">Driver</span>: Supersaturation</li>
+<li><span class="alert">Resistance</span>: Activation energy</li>
+</ul>
+<div class="fragment">
+<p><span class="alert">Homogeneous</span>: Requires large <span class="math inline">\(\Delta P\)</span></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Rapid nucleation</li>
+<li>Many small bubbles</li>
+</ul>
+</div>
+<p><span class="alert">Heterogeneous</span>: Presence of nuclei</p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Reduce activation energy</li>
+<li>Liquid <span class="alert">stays at equilibrium</span></li>
+<li>Gaussian size distribution</li>
+</ul>
+</div>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:38%;">
+<div class="r-stack stack-top">
+<div class="fragment fade-out" data-fragment-index="1">
+<video autoplay="" loop="" muted="" playsinline="" preload="auto" style="width:100%; height:auto;">
+<source src="videos/class5/nucleation.mp4" type="video/mp4">
+</video> 
+</div>
+<div class="fragment" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/nucleation.png" class="lightbox" data-gallery="quarto-lightbox-gallery-21" title="@Cashman2013"><img data-src="img/class5/nucleation.png" class="img-up-0" style="width:100.0%" alt="Cashman and Sparks (2013)"></a></p>
+<figcaption><span class="citation" data-cites="Cashman2013">Cashman and Sparks (<a href="#/bibliography" role="doc-biblioref" onclick="">2013</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+<aside class="notes">
+<p>Figure caption:</p>
+<blockquote>
+<p>Experimental vesiculation of hydrous rhyolites. (A) Changes in dissolved water content as a function of pressure for different rates of decompression and starting conditions. Experiments start at P=200 MPa and 5.5 wt% H2O (water saturation), as shown by the lower asterisk. When the starting melt has no crystals, the pressure must be reduced to w50 MPa to produce bubbles, regardless of the rate of decompression (upper asterisk). At this point, bubbles form by homogeneous nucleation, and continued decompression produces different P-H2O paths for different decompression rates. When small crystals are present, they can act as nuclei for H2O bubbles (heterogeneous nucleation) and degassing occurs under equilibrium conditions except when decompression rates are very high.</p>
+</blockquote>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="reticulite-vs-pumice" class="slide level2 center no-title">
+<h2>Reticulite vs pumice</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><a href="img/class5/reticulite.png" class="lightbox" data-gallery="quarto-lightbox-gallery-22"><img data-src="img/class5/reticulite.png" class="img-up-0 img-up-50" style="width:100.0%"></a></p>
+</div><div class="column" style="width:50%;">
+<p><a href="img/class4/pumice.png" class="lightbox" data-gallery="quarto-lightbox-gallery-23"><img data-src="img/class4/pumice.png" class="img-up-0" style="width:70.0%"></a></p>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="bubble-growth" class="slide level2">
+<h2>Bubble growth</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:40%;">
+<p><strong>Gas mobility</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li><span class="alert">Mafic</span> vs <span class="alert">felsic</span>?</li>
+<li><span class="alert">Porosity</span>? vs <span class="alert">permeability</span>?</li>
+<li><span class="alert">Ascent rate</span>?</li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="1">
+<p><strong>Conduit properties</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li><span class="alert">Pressure</span>?</li>
+<li><span class="alert">Vertical velocity</span>?</li>
+<li><span class="alert">Gas volume fraction</span>?</li>
+</ul>
+</div>
+</div>
+<div class="fragment" data-fragment-index="2">
+<p><strong>For mafic systems</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li><span class="alert">Ascent rate</span> and <span class="alert">bubble size</span> control <strong>eruption dynamics</strong></li>
+</ul>
+</div>
+</div>
+</div><div class="column img-down-50" style="width:60%;">
+<div class="r-stack stack-top">
+<div class="fragment fade-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/gas_coupling.png" class="lightbox" data-gallery="quarto-lightbox-gallery-24" title="Bubbles (B) vs magma (M) ascent rates in decoupled (left) and coupled (right) systems."><img data-src="img/class5/gas_coupling.png" style="width:100.0%" alt="Bubbles (B) vs magma (M) ascent rates in decoupled (left) and coupled (right) systems."></a></p>
+<figcaption>Bubbles (<strong>B</strong>) vs magma (<strong>M</strong>) ascent rates in <strong>decoupled</strong> (left) and <strong>coupled</strong> (right) systems.</figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment fade-in-then-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/conduit_props.png" class="lightbox" data-gallery="quarto-lightbox-gallery-25" title="Evolution of key conduit properties for decoupled (blue) and coupled (orange) systems"><img data-src="img/class5/conduit_props.png" style="width:100.0%" alt="Evolution of key conduit properties for decoupled (blue) and coupled (orange) systems"></a></p>
+<figcaption>Evolution of key conduit properties for <strong>decoupled</strong> (blue) and <strong>coupled</strong> (orange) systems</figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment" data-fragment-index="2">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/ascent_rate-bubble_size.png" class="lightbox" data-gallery="quarto-lightbox-gallery-26" title="@Mangan2014"><img data-src="img/class5/ascent_rate-bubble_size.png" style="width:100.0%" alt="Mangan et al. (2014)"></a></p>
+<figcaption><span class="citation" data-cites="Mangan2014">Mangan et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2014</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+<aside class="notes">
+<p><strong>First plot</strong>:</p>
+<ul>
+<li>Low magma ascent rates <strong>favour decoupling</strong> + <strong>open degassing</strong></li>
+</ul>
+<p><strong>Third plot:</strong></p>
+<ul>
+<li>At this stage, <strong>closed system degassing</strong> means little interactions between bubbles</li>
+<li><strong>Open system</strong> → slug flows</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="flow-regimes" class="slide level2">
+<h2>Flow regimes</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column center" style="width:48%;">
+<!-- **Increasing gas rate** from [bubbly]{.alert} to [annular]{.alert} flow -->
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/flow-regime2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-27" title="Flow regimes for ascending bubbly fluids after @Houghton2008. The gas flow rate increases from left to right."><img data-src="img/class5/flow-regime2.png" class="img-up-0" style="width:100.0%" alt="Flow regimes for ascending bubbly fluids after Houghton and Gonnermann (2008). The gas flow rate increases from left to right."></a></p>
+<figcaption>Flow regimes for ascending bubbly fluids after <span class="citation" data-cites="Houghton2008">Houghton and Gonnermann (<a href="#/bibliography" role="doc-biblioref" onclick="">2008</a>)</span>. <strong>The gas flow rate increases from left to right</strong>.</figcaption>
+</figure>
+</div>
+<!-- **What regimes** produce:
+
+- A lava flow?
+- Discrete, unsustained explosions?
+- Continuous, ± steady eruptions? -->
+</div><div class="column" style="width:4%;">
+
+</div><div class="column center" style="width:48%;">
+<div class="fragment">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/steadiness.png" class="lightbox" data-gallery="quarto-lightbox-gallery-28" title="Continuity of eruption rate in time defines sustained vs non-sustained behaviour, constancy defines steady vs unsteady."><img data-src="img/class5/steadiness.png" class="img-up-0" style="width:100.0%" alt="Continuity of eruption rate in time defines sustained vs non-sustained behaviour, constancy defines steady vs unsteady."></a></p>
+<figcaption><strong>Continuity</strong> of eruption rate in time defines <strong>sustained</strong> vs <strong>non-sustained</strong> behaviour, <strong>constancy</strong> defines <strong>steady</strong> vs <strong>unsteady</strong>.</figcaption>
+</figure>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="tajogaite2" class="slide level2 unnumbered unlisted no-title" data-background-video="videos/class1/LaPalma_2021.mp4" data-background-video-loop="true">
+<h2>Tajogaite2</h2>
+</section></section>
+<section>
+<section id="take-home-messages" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Take home messages</h1>
+
+</section>
+<section id="summary" class="slide level2 scrollable">
+<h2>Summary</h2>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="overpressure-as-an-eruption-trigger">Overpressure as an eruption trigger</h3>
+<blockquote>
+<p>Overpressure can trigger dike propagation if i) the resulting strain rate causes the host rock to become elastic and ii) the tensile strength becomes suffifient to nucleate a dike.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="overpressure-thresholds">Overpressure thresholds</h3>
+<blockquote>
+<p>Elastic models for spherical chambers suggest unrealistically high overpressures to nucleate dikes. Several factors can reduce this theoretical threshold, for instance i) a deviation from a spherical shape, ii) irregularities on the chamber’s surface and iii) the reactivation of existing fractures.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="dike-initiation">Dike initiation</h3>
+<blockquote>
+<p>Dike propagation is controlled by i) the ability of nucleating a fracture (<em>tensile strength</em>) and the possibility to fill the fracture with magma (<em>fracture toughness</em>). Only when both criteria are met can a dike make it to the surface.</p>
+</blockquote>
+</section>
+<section id="summary-1" class="slide level2 scrollable">
+<h2>Summary</h2>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="from-line-to-point-source">From line to point source</h3>
+<blockquote>
+<p>Immature shallow plumbing systems generally initiate an eruption along a dike width (e.g., <em>curtains of fire</em>). After a while, the dike generally cools and becomes viscous on its edges, and the activity focuses on one to a few main vents.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="from-dike-to-conduit">From dike to conduit</h3>
+<blockquote>
+<p>The maturation of the plumbing system generally occurs through <em>thermal erosion</em> (→ mafic) and <em>mechanical erosion</em> (→ felsic). Once a conduit is established, <strong>magma properties during ascent</strong> and, in some measure, the geometry of the plumbing system become the most important factors controlling <strong>eruption style</strong>. Host rocks properties become less important.</p>
+</blockquote>
+</section>
+<section id="summary-2" class="slide level2 scrollable">
+<h2>Summary</h2>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="bubble-magma-behaviour-as-a-main-control">Bubble-magma behaviour as a main control</h3>
+<blockquote>
+<p>Once bubbles have formed, whether they can i) escape, ii) remaining within but mobile or iii) being trapped in the liquid control whether and how magma will reach the surface. For mafic eruptions, the relationship between the ascent speed of gas vs magma control the flow regime in the conduit and, in turn, the eruptive style (e.g., effusive → fountain).</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+<h3 id="conduit-properties-1">Conduit properties</h3>
+<blockquote>
+<p>Eruption style is modulated in the shallow plumbing systems as a result of <strong>four main conduit properties</strong> controlling the changes of behaviour of the magma in the last region of ascent. These include i) rates of bubble nucleation, ii) mechanisms of bubble growth, iii) pathway for gas escape and iv) syn-ascent crystallisation (which we will see next week).</p>
+</blockquote>
+</section></section>
+<section>
+<section id="references" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>References</h1>
+
+</section>
+<section id="bibliography" class="slide level2 scrollable smaller">
+<h2>Bibliography</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Asensio-Ramos2025" class="csl-entry" role="listitem">
+Asensio-Ramos M, Cofrades AP, Burton M, et al (2025) Insights into magma dynamics from daily <span>OP-FTIR</span> gas compositions throughout the 2021 <span>Tajogaite</span> eruption, <span>La Palma</span>, <span>Canary Islands</span>. Chemical Geology 676:122605. <a href="https://doi.org/10.1016/j.chemgeo.2024.122605">https://doi.org/10.1016/j.chemgeo.2024.122605</a>
+</div>
+<div id="ref-Caricchi2021" class="csl-entry" role="listitem">
+Caricchi L, Townsend M, Rivalta E, Namiki A (2021) The build-up and triggers of volcanic eruptions. Nature Reviews Earth &amp; Environment 2:458–476. <a href="https://doi.org/10.1038/s43017-021-00174-8">https://doi.org/10.1038/s43017-021-00174-8</a>
+</div>
+<div id="ref-Cashman2013" class="csl-entry" role="listitem">
+Cashman K, Sparks R (2013) How volcanoes work: <span>A</span> 25 year perspective. Geological Society of America Bulletin
+</div>
+<div id="ref-delaney1986" class="csl-entry" role="listitem">
+Delaney PT, Pollard DD, Ziony JI, McKee EH (1986) Field relations between dikes and joints: <span>Emplacement</span> processes and paleostress analysis. Journal of Geophysical Research: Solid Earth 91:4920–4938. <a href="https://doi.org/10.1029/JB091iB05p04920">https://doi.org/10.1029/JB091iB05p04920</a>
+</div>
+<div id="ref-Edmonds2013a" class="csl-entry" role="listitem">
+Edmonds M, Sides IR, Swanson DA, et al (2013) Magma storage, transport and degassing during the 2008–10 summit eruption at <span>Kīlauea Volcano</span>, <span>Hawai</span>‘i. Geochimica et Cosmochimica Acta 123:284–301. <a href="https://doi.org/10.1016/j.gca.2013.05.038">https://doi.org/10.1016/j.gca.2013.05.038</a>
+</div>
+<div id="ref-Houghton2008" class="csl-entry" role="listitem">
+Houghton BF, Gonnermann HM (2008) Basaltic explosive volcanism: <span>Constraints</span> from deposits and models. Chemie der Erde - Geochemistry 68:117–140. <a href="https://doi.org/10.1016/j.chemer.2008.04.002">https://doi.org/10.1016/j.chemer.2008.04.002</a>
+</div>
+<div id="ref-Mangan2014" class="csl-entry" role="listitem">
+Mangan MT, Cashman KV, Swanson DA (2014) <a href="https://doi.org/10.3133/pp18018">The dynamics of <span class="nocase">Hawaiian-style</span> eruptions: A century of study</a>. In: Poland MP, Takahashi TJ, Landowski CM (eds) Characteristics of <span>Hawaiian</span> volcanoes. U.S. Geol. Surv. Prof. Pap. 1801, Reston, VA, pp 323–354
+</div>
+<div id="ref-Unwin2023" class="csl-entry" role="listitem">
+Unwin HE, Tuffen H, Wadsworth FB, et al (2023) The exposed <span>Mule Creek</span> vent deposits record the structure of a volcanic conduit during a hybrid explosive–effusive eruption. Bulletin of Volcanology 85:28. <a href="https://doi.org/10.1007/s00445-023-01638-z">https://doi.org/10.1007/s00445-023-01638-z</a>
+</div>
+</div>
+</section></section>
+<section>
+<section id="backup-slides" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Backup slides</h1>
+
+</section>
+<section id="test-workflow" class="slide level2">
+<h2>Test workflow</h2>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+
+MI(Magma Injection):::bl_t
+VE(Volatile exsolution):::bl_t
+SB(Cooling):::bl_t
+
+MI --&gt; VC(Volume change):::bl --&gt; OP(Overpressure):::or_bg
+VE --&gt; VC
+SB --&gt; VC
+
+OP --&gt; TS(Tangential stress):::bl_bg --&gt; DEF(Deformation):::bl --&gt; SR(Strain rate):::bl_bg
+
+
+classDef bl_t fill:#213737,fill-opacity:.1,color:#213737,stroke-width:0px,mermaid-node-padding: 0px; 
+classDef or_t fill:#ea8123,fill-opacity:.1,color:#ea8123,stroke-width:0px,mermaid-node-padding: 0px; 
+classDef or fill:#ea8123,fill-opacity:0.3,color:#ea8123,stroke:#ea8123,stroke-width:2px;
+classDef bl fill:#213737,fill-opacity:0.3,color:#213737,stroke:#213737,stroke-width:2px;
+classDef bl_bg fill:#213737, color:#fff,stroke:#213737,stroke-width:2px;
+classDef or_bg fill:#ea8123, color:#fff,stroke:#ea8123,stroke-width:2px;
+
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+
+SR(Strain rate):::bl_bg --&gt; SRc(Critical):::or_bg
+SRc --&gt; sg(Strain rate &lt; critical):::bl --&gt; vs(Viscous):::bl
+SRc --&gt; sc(Strain rate &gt; critical):::bl --&gt; el(Elastic):::or
+el --&gt; F(Possible dike nucleation):::or_bg
+
+SR --&gt; VI(Viscosity):::bl_bg
+VI --&gt; MA(Maxwell relaxation time):::bl_bg
+SM(Shear modulus):::bl_bg --&gt; MA
+SRc --&gt; MA
+
+classDef bl_t fill:#213737,fill-opacity:.1,color:#213737,stroke-width:0px,mermaid-node-padding: 0px; 
+classDef or_t fill:#ea8123,fill-opacity:.1,color:#ea8123,stroke-width:0px,mermaid-node-padding: 0px; 
+classDef or fill:#ea8123,fill-opacity:0.3,color:#ea8123,stroke:#ea8123,stroke-width:2px;
+classDef bl fill:#213737,fill-opacity:0.3,color:#213737,stroke:#213737,stroke-width:2px;
+classDef bl_bg fill:#213737, color:#fff,stroke:#213737,stroke-width:2px;
+classDef or_bg fill:#ea8123, color:#fff,stroke:#ea8123,stroke-width:2px;
+
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
 </div>
 
-</section>
+</section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
@@ -607,6 +1821,38 @@ Sébastien Biass <a href="https://orcid.org/0000-0002-1919-9473" class="quarto-t
         }
       });
       </script>
+    <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
     
 
 </body></html>

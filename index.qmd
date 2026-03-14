@@ -55,26 +55,30 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
 
 ### 9 mars: Transport & storage at shallow level                                            
 
-- **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
+- **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria) & [Simon Thivet](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/simon-thivet)
 - **Teaching material:**  [HTML](slides/class4.html) - [PDF](slides/class4.pdf)
-- **TP:** Monitoring & surface deformation - [Exercise](exercises/class4/DeformationAndMonitoring.pdf) - [Answer sheet](exercises/class4/DeformationAndMonitoring.xlsx)
+- **TP:** Monitoring & surface deformation - [Exercise](exercises/class4/DeformationAndMonitoring.pdf) - [Answer sheet](exercises/class4/DeformationAndMonitoring.xlsx) - [Corrections](exercises/class4/DeformationAndMonitoring_ANSWERS.xlsx)
 - **Encyclopedia chapters:** 
   - Chapter 7 - Volatiles in Magmas
   - Chapter 8 - Magma Chambers
   - Chapter 9 - Rates of Magma Ascent and Storage
   - Chapter 11 - Magma Ascent and Degassing at Shallow Levels
 
-### 16 mars: Eruption triggering & effusive vs explosive                                                            
+### 16 mars: Conduit processes                                                    
 
-- **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Teaching material:**
-- **TP:** Bubble regime in the conduit
+- **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria) & [Simon Thivet](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/simon-thivet)
+- **Teaching material:** [HTML](slides/class5.html) - [PDF](slides/class5.pdf)
+- **TP:** Rheology of lava flows - [Exercise](exercises/class5/LavaFlowExperiment_pres.pdf) - [Group 1](exercises/class5/LavaFlowExperiment_1.pdf) - [Group 2](exercises/class5/LavaFlowExperiment_2.pdf) - [Group 3](exercises/class5/LavaFlowExperiment_3.pdf) - [Group 4](exercises/class5/LavaFlowExperiment_4.pdf)
+- **Encyclopedia chapters:** 
+  - Chapter 11 - Magma Ascent and Degassing at Shallow Levels
+  - Chapter 25 - Magmatic Fragmentation
+  - Chapter 27 - Hawaiian and Strombolian Eruptions
 
 ### 23 mars: Phenomena and deposits I: Dormant/unrest & effusive   
 
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
 - **Teaching material:**
-- **TP:** Rheology of lava flows
+- **TP:** Bubble regime in the conduit
 
 ### 30 mars: Phenomena and deposits II: Explosive                                                                    
 
