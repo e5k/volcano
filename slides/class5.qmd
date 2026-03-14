@@ -612,27 +612,26 @@ What if?
 - If bubbles grow faster than they rise → fragmentation
 :::
 
+---
+
+## Kilauea {background-image="img/class5/kilauea.jpg" background-size="cover" .no-title}
 
 ## Example 1: Kīlauea
 
 → Modulation of gas trapping along the rift
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
-::: {.r-stack .stack-top}
-::: {.fragment .fade-out data-fragment-index="1"}
-![Credit: NASA](img/class5/kilauea.jpg){width=90% .img-up-0 .lightbox}
-:::
 
-::: {.fragment data-fragment-index="1"}
 ![@Edmonds2013a](img/class5/kilauea_gas_seggregation.png){width=100% .img-up-0 .lightbox}
-:::
-:::
+
 :::
 
 
 ## Halemaumau {background-video="videos/class4/lavalake.mp4" background-video-loop="true" background-video-muted="true" .no-title}
 
 ## LERZ {#vid7 background-video="videos/class1/LERZ_fountaining_2018.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+## Tajogaite {background-image="img/class5/tajogaite.jpg" background-size="cover" .no-title}
 
 ## Example 2: Tajogaite
 
@@ -641,17 +640,12 @@ What if?
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 ::: {.r-stack .stack-top}
 ::: {.fragment .fade-out data-fragment-index="1"}
-![Credit: NASA](img/class5/tajogaite.jpg){width=90% .img-up-0 .lightbox}
-:::
-
-::: {.fragment .fade-in-then-out data-fragment-index="1"}
 ![Credit: Stavros Meletlidis](img/class5/tajogaite_cone.jpg){width=100% .img-up-0 .lightbox}
 :::
 
-::: {.fragment }
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
 ![@Asensio-Ramos2025](img/class5/tajogaite_gas_seggregation.png){width=100% .img-up-0 .lightbox}
 :::
-
 :::
 :::
 
