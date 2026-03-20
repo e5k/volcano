@@ -1,0 +1,765 @@
+---
+title: "Products from effusive eruptive phases"
+subtitle: "Class 6 - Flowin' like its hot"
+date: "March 23, 2026"
+
+
+# suppress-bibliography: true
+--- 
+
+## Last week on...
+
+**Eruption triggering**
+
+::: {style="font-size: 0.8em;"}
+- [Overpressure]{.alert} is the main eruption trigger
+- Can be caused by magma injection / exsolution
+- Brittle fracturation of the reservoir wall occurs when the tangential stress causes a [critical strain rate]{.alert}
+:::
+
+::: {.fragment }
+
+**Conduit properties**
+
+::: {style="font-size: 0.8em;"}
+- Dike involves into [conduits]{.alert} → preferential pathway (e.g., permeability)
+- Shallow plumbing systems [modulate eruptive style]{.alert}
+:::
+
+:::
+
+
+## Gray vs red
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class6/grey_vs_red.png){width=60% .img-up-0 .lightbox}
+:::
+
+
+::: {.notes}
+There is a common misleading distinction between **gray** and **red**
+- Gray → explosive **but** can have an effusive component → domes
+- Red → effusive **but** can have an explosive component → fountains
+
+:::
+
+
+<!-- ## Movie 1 {background-video="https://youtu.be/fvq5P_E9PUs" background-video-muted="true" .no-title} -->
+
+
+## Lava flow: composition
+
+::: {.r-stack}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![Source: USGS](img/class6/lava_composition_usgs.png){width=80% .img-up-0 .lightbox}
+:::
+:::
+
+::: {.fragment data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![@Walker1973a](img/class6/thickness_area_walker.png){width=80% .img-up-0 .lightbox}
+:::
+:::
+
+:::
+
+
+
+
+
+::: {.notes}
+
+1. Lava composition is the main factor controlling the possible lava flow morphology/behaviour. Namely (and intuitively), viscosity is the main control of thickness/mobility. **Mafic** lavas are the ones that show the widest variability
+2. This plot shows the aspect ratio of lava flows of different compositions. 
+   - Viscosity means lower length, higher thickness (of single units), higher aspect ratio
+   - Mafic lavas can pile up, in which case the thickness of compound flows can exceed those on this plot
+
+:::
+
+## Shield volcanoes {background-image="img/class6/big_island.jpg" background-size="cover" .no-title}
+
+::: {.notes}
+The Big Island of Hawaii from ISS (credit NASA). From left to right: Kīlauea (with Halemaʻumaʻu at the top and Puʻu ʻŌʻō at the bottom), Mauna Loa, Mauna Kea. The two last have low aspect ratios, with gentle slopes and heights up to 4000 m.
+
+- Notice the length of the lava flows
+
+:::
+
+## Stratovolcano {background-image="img/class6/mayon.jpg" background-size="cover" .no-title}
+
+::: {.notes}
+Mayon volcano in the Philippines (credit Wikipedia).
+
+- Notice the morphology of the lava flow
+
+:::
+
+## Texture comparison {background-image="img/class6/aa_paho_comparison.png" background-size="cover" .no-title}
+
+::: {.notes}
+- Lava flows are often taught as a comparison between 2 end members that are pahoehoe and aa
+- This is true, but there is a continuum of morphologies between both, that can evolve as a function of **lava** properties (temperature, crystal, gas, all affecting rheology/viscosity), **terrain** (slope, ruggedness), **upstream** (e.g., mass flux at source, its modulation through a tube) and **downstream** (e.g. ponding, drainage) processes.
+- Learning to read **surfaces** infers a dynamic nature
+:::
+
+# [Case-study I]{.alert}: The July 1974 flow of Kīlauea {background-color="#2F4647"}
+
+## July 1974 flow: [context]{.alert}
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="45%"}
+![@Biass2025](img/class6/Fig2_edited.png){width=80% .img-up-0 .lightbox}
+:::
+::: {.column width="10%"}
+:::
+::: {.column width="45%"}
+::: {.fragment }
+![](img/class6/j74morpho.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+
+- Initial mapping of the flow: pahoehoe at the top, aa at the bottom
+  - **Static vision**: fissure, flow, cooling, transition to aa
+- Our mapping: 5 types of pahoehoe, 2 aa → **dynamic**
+- **Ruggedness of surface?** → forest
+:::
+
+
+## Trees 1 {background-image="img/class6/1974_1.JPG" background-size="cover" .no-title}
+
+## Trees 2 {background-image="img/class6/1974_2.JPG" background-size="cover" .no-title}
+
+## Formation of [lava trees]{.alert}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class6/Fig1.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.notes}
+Indication of:
+
+1. Inundation
+2. Inflation
+3. Drainage
+
+
+:::
+
+
+## Dynamic emplacement model
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+![](img/class6/Fig4.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+::: {.fragment }
+![](img/class6/Fig6.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+- Lava flows are **highly dynamic** but often seen as **static** from the geological record
+- 
+:::
+
+
+
+## Today's objectives
+
+- [ ] Review the range of [effusive]{.alert} processes
+- [ ] Understand how [dynamic]{.alert} lava flows really are
+
+### Exercise
+
+- Bubble regimes in conduits ([sorry!]{.alert})
+
+
+
+# Mafic lava flows {background-color="#2F4647"}
+
+
+## Morphologie of compound lava flows fields
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+**Evolution** from...
+
+- ... [dispersed lobes]{.alert} to [preferential pathways]{.alert}
+
+::: {.fragment data-fragment-index="1"}
+- ... [single flow]{.alert} to [compound flow fields]{.alert}
+:::
+
+::: {.fragment data-fragment-index="2"}
+
+Flow field **morphology**
+
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+::: {.r-stack }
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![@Lockwood2010](img/class6/lockwood_channel.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![Data source: Copernicus](img/class6/lapalma.gif){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="2"}
+![@Lockwood2010](img/class6/lockwood_morphology.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+:::
+:::: 
+<!-- END COL -->
+
+
+
+
+
+
+
+## Channel {#vid6 background-video="videos/class6/fissure8.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+
+- How does crust behave?
+- What if crust forms a roof?
+
+https://www.youtube.com/watch?v=-IMbD1wBdDE - Lower East Rift Zone, Fissure 8, June 3 2018 (Hawaii, USA)
+:::
+
+
+
+## Conduit properties
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+
+- At **constant magma supply**, [ascent rate]{.alert} can be modulated by [conduit radius]{.alert}
+  - **Rate of gas escape?**
+
+::: {.fragment data-fragment-index="1"}
+- **Proximal morphology** depends on [temperature]{.alert}/[accumulation rate]{.alert}
+:::
+
+::: {.fragment data-fragment-index="2"}
+- Construction of [spatter cones]{.alert} (→ source point) or [spatter ramparts]{.alert} (→ fissure)
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Effect of vent conduit diameter on eruption style. @Lockwood2010](img/class6/spatter_cone_flow.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![Control of proximal deposition. @parfitt2008fundamentals](img/class6/parfitt_spatter.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="2"}
+![Credit: Stavros Meletlidis](img/class5/tajogaite_cone.jpg){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+
+
+
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+
+> Effect of vent conduit diameter on eruption style for  Hawaiian-style fluid lavas. For constant magma supply rates  narrow conduits will result in higher ascent velocities, which allow  less time for bubble migration and degassing. Narrow conduits  (a), typical of early eruption phases, favor high fountaining,  formation of spatter cones, and production of “shelly” pvhoehoe  and 0a0v flows (Table 6.1). Wide conduits (b), that develop by vent  erosion with time, favor formation of lava shields, lava lakes, and  production of “tube-fed” pvhoehoe flows.
+
+:::
+
+
+
+
+## Channel evolution
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![@Hon2003](img/class6/hon_channel.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/class6/mauna_loa_channel.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+
+::: {.fragment data-fragment-index="2"}
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![@Detay2017](img/class6/tube_roof.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+
+:::
+
+
+## Pāhoehoe emplacement 1 {background-video="videos/class6/pahoehoe_1.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+
+- How does the molten core behave?
+  - Shear thinning
+- How does the solid crust behave?
+  - Brittle vs visco-elastic
+
+
+Puʻu ʻŌʻō, 1990's (Hawaii, USA), Credit Ken Hon 
+:::
+
+
+## Pāhoehoe emplacement
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="60%" .img-down-50}
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+![@Hon1994](img/class6/pahoehoe_crust_hon.png){width=80% .img-up-0 .lightbox}
+:::
+
+
+::: {.fragment data-fragment-index="1"}
+<!-- ![@Cas2024](img/class6/pahoehoe_crust_cas.png){width=100% .img-up-0 .lightbox} -->
+![@Detay2017](img/class6/tubes_merging.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+:::
+
+::: {.column width="40%"}
+![@Lockwood2010](img/class6/lobes.png){width=70% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+## Pāhoehoe 2 {background-video="videos/class6/pahoehoe_2.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+Puʻu ʻŌʻō, 1990's (Hawaii, USA), Credit Ken Hon 
+:::
+
+## Pāhoehoe 3 {background-video="videos/class6/pahoehoe_3.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+Puʻu ʻŌʻō, 1990's (Hawaii, USA), Credit Ken Hon 
+:::
+
+## Pāhoehoe 4 {background-video="videos/class6/pahoehoe_4.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+
+- Is the crust coupled to the molten core?
+  - Episodically. At other stages, it is totally decoupled
+- What surface texture would we go towards if coupling remained?
+  - Aa
+- What does that tell us about the local effusion rate?
+  - **Sustained** but **unsteady**
+
+
+Puʻu ʻŌʻō, 1990's (Hawaii, USA), Credit Ken Hon 
+:::
+
+
+## Pāhoehoe 5 {background-video="videos/class6/pahoehoe_5.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+Puʻu ʻŌʻō, 1990's (Hawaii, USA), Credit Ken Hon 
+:::
+
+## Pāhoehoe 6 {background-video="videos/class6/pahoehoe_6.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+Puʻu ʻŌʻō, 1990's (Hawaii, USA), Credit Ken Hon 
+:::
+
+## Pāhoehoe 7 {background-video="videos/class6/pahoehoe_7.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+Puʻu ʻŌʻō, 1990's (Hawaii, USA), Credit Ken Hon 
+:::
+
+
+
+## ‘A‘ā emplacement
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+![](img/class6/lockwood_aa.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![@Lockwood2010](img/class6/lockwood_columns.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+
+
+
+## ‘A‘ā {background-video="videos/class1/LERZ_aa_2018.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+https://www.youtube.com/watch?v=Kc6CIwBVo5s -  Lower East Rift Zone, Fissure 10, May 23 2018, (Hawaii, USA)
+:::
+
+## ‘A‘ā {background-video="videos/class6/aa_etna.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+::: {.notes}
+https://www.youtube.com/watch?v=gZ4e6XV_lck -  Etna November 27 2022, Valle del Bove.
+:::
+
+
+
+
+
+## Pāhoehoe vs ‘A‘ā: [properties]{.alert}
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+::: {style="font-size: 0.8em;"}
+
+| Feature                  | **Pāhoehoe**                                                                               | **‘A‘ā**                                                                                                                        |
+| ------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Surface texture**      | Smooth, ropy, billowy                                                                      | Rough, jagged, clinkery                                                                                                         |
+| **Viscosity**            | Lower apparent viscosity                                                                   | Higher apparent viscosity                                                                                                       |
+| **Temperature**          | Usually hotter                                                                             | Usually slightly cooler                                                                                                         |
+| **Flow rate / motion**   | Smooth, lobes, can inflate                        | Thick, rubbly fronts; autobrecciation |
+| **Gas content**          | Gas rich, not disruptive | Less gas, more degassing                                         |                                                                    |
+| **Formation conditions** | Low viscosity, high temperature, low shear strain                               | Cooling, crystallization, degassing, and higher shear strain                                                         |
+| **Internal structure**   | More continuous crust, often lava tubes                                                    | Rubble-rich top and base, dense core possible                                                                                   |
+| **Crust coupling**   | Core mostly decoupled from crust                                                    | Core mostly coupled to crust                                                                                   |
+
+:::
+
+
+## Pāhoehoe vs ‘A‘ā: [transition]{.alert}
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+**Model 1:** 
+
+::: {style="font-size: 0.8em;"} 
+- Conceptual
+- No ‘A‘ā → pāhoehoe
+:::
+
+::: {.fragment data-fragment-index="1"}
+
+**Model 2:** 
+
+::: {style="font-size: 0.8em;"} 
+- Transitional zone
+- Possible ‘A‘ā → pāhoehoe
+:::
+
+:::
+
+::: {.fragment data-fragment-index="2"}
+
+**Model 3:** 
+
+::: {style="font-size: 0.8em;"} 
+- Regimes of crust stability
+  - [x-axis]{.alert}: Response to deformation → **roughness**
+  - [y-axis]{.alert}: **Crust stability**
+  
+:::
+
+:::
+
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![@Lockwood2010](img/class6/lockwood_transition.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![@Cashman2014](img/class6/paho_aa_cashman.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="2"}
+![@Cashman1999](img/class6/paho_aa_cashman_2.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+:::
+:::: 
+<!-- END COL -->
+
+
+
+
+# [Case study II]{.alert}: The 61G lava flow {background-color="#2F4647"}
+
+## Puuoo {background-image="img/class5/kilauea.jpg" background-size="cover" .no-title}
+
+## 61G_1 {background-image="img/class6/61G_1.jpg" background-size="contain" .no-title}
+
+## 61G_2 {background-image="img/class6/61G_2.jpeg" background-size="cover" .no-title}
+## 61G_3 {background-image="img/class6/61G_3.jpeg" background-size="cover" .no-title}
+## 61G_4 {background-image="img/class6/61G_4.jpeg" background-size="cover" .no-title}
+## 61G_5 {background-image="img/class6/61G_5.jpeg" background-size="cover" .no-title}
+## 61G_6 {background-image="img/class6/61G_6.jpeg" background-size="cover" .no-title}
+## 61G_7 {background-image="img/class6/61G_7.JPG" background-size="cover" .no-title}
+## 61G_8 {background-image="img/class6/61G_8.jpeg" background-size="cover" .no-title}
+
+## Spatiotemporal evolution 
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![@Biass2019a](img/class6/61G_map.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![](img/class6/61G_thermal.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+
+
+# Silicic lava flows {background-color="#2F4647"}
+
+## Silicic effusive morphology
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center" .img-down-50}
+![@Lockwood2010](img/class6/lockwood_silicic.png){width=100% .img-up-0 .lightbox}
+:::
+
+## Lava flows → domes
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+![@Chazot2017](img/class6/chazot_dome_1.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+::: {.fragment }
+![@Chazot2017](img/class6/chazot_dome_2.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+:::: 
+<!-- END COL -->
+
+## Blocky lava flows
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+- [≥55% SiO2 ]{.alert} → andesite, dacite, rhyolite
+- [Smooth blocks]{.alert} instead of clinkers
+- Frontal lobe → up to 20-30 m thick
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![*Fantastic Lava Beds* block lava flow from Lassen Volcano. Credit: National Park Services](img/class6/block_lassen_NPS.jpg){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+## Blocky lava flows: [morphology]{.alert}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![From @Karátson2025](img/class6/roche_rosse.png){width=50% .img-up-0 .lightbox}
+:::
+
+::: {.notes}
+Fig. 5 Felsic lava flow, coulee: A Typical features and surface landforms of a high-silica (rhyolite or dacite) lava flow (Lockwood and Hazlett 2010, Fig. 6.13, p. 138). B a Cross section along the length of the Rocche Rosse coulee, Lipari Island, illustrating the general foliation  patterns of a rhyolite obsidian coulee (modified after Cas and Wright 1988, in turn modified from Hall 1978). b Schematic plan and c cross-section and details of the key structures in the San Pietro Island silicic flow units, Sardinia (Harris and Rowland 2015, Fig. 17.7, p. 330)
+:::
+
+## Roche Rosse {background-image="img/class6/roche_rosseEE.png" background-size="cover" .no-title}
+
+::: {.notes}
+Roche Rosse rhyolitic lava flow at Lipari (Google Earth imagery)
+:::
+
+## Colima lava flow {background-image="img/class6/colima_flow.jpeg" background-size="cover" .no-title}
+
+::: {.notes}
+Silicic lava flow at Colima volcano, Mexico (Credit: S. Biass)
+:::
+
+## Dome morphology
+
+<!-- BEGIN COL -->
+:::: {.columns .img-down-50} 
+
+::: {.column width="48%"}
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![@Chazot2017](img/class6/chazot_dome_1.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![](img/class6/dome_endo_exo.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+
+
+
+:::
+
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![@Chazot2017](img/class6/chazot_dome_2.png){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+## Colima dome {background-image="img/class6/colima_dome.jpeg" background-size="cover" .no-title}
+
+## Colima dome collapse {background-image="img/class6/colima.jpg" background-size="cover" .no-title}
+
+## Cryptodomes → viscous plugs
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+![](img/class6/colima_plume.jpeg){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![@Wadsworth2022](img/class6/wadsworth_vulcanian.png){width=80% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+This is the mechanism for **Vulcanian eruptions**
+
+- Viscous dome/plug seals the system
+- Pressure accumulates (exsolution)
+- When internal pressure exceeds:
+    - Tensile strength of the plug, or
+    - Confining stress + fracture toughness → **analogy with dikes**
+  - Plug failure
+
+:::
+
+
+## Vulcanian {background-video="videos/class1/Tavurur_2014.mp4" background-video-loop="true" .unnumbered .unlisted  .no-title}
+
+## Dome collapse
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+Generation of [pyroclastic density currents]{.alert} → **block and ash flows**
+
+![@Lockwood2010](img/class6/lockwood_collapse.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![@Cashman2013](img/class5/nucleation.png){width=70% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+## Unzen {background-video="videos/class6/unzen.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+<!-- ## Unzen {background-color="#111" .full-video .no-title}
+
+<video class="r-stretch" controls autoplay loop muted playsinline>
+    <source src="videos/class6/unzen.mp4" type="video/mp4">
+</video> -->
+
+## Pelee {background-image="img/class6/pelee.jpg" background-size="cover" .no-title}
+
+
+
+# Take home messages {background-color="#2F4647"}
+
+## Summary {.scrollable}
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+### Red vs gray? It's a bit more complicated
+
+> We start seeing how complicated classifying volcanoes and eruptions is. [Effusive eruptions]{.alert} can have an explosive component (→ fountains), whereas [explosive eruptions]{.alert} can have lava flows or develop domes towards the end. Classification will be the topic of [class 8]{.alert}.
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+### Lava flow are dynamic systems!
+
+> The classification of pāhoehoe vs ‘a‘ā represents the end members of a spectrum of processes that control driving and resisting forces behind lava flow emplacement. Learning how to read surface textures while, at the same time, understanding basic physical concepts (e.g., visco-elastic behaviour) enable a new ability to read deposits.
+
+<span style="font-size: 0.5em;"></span>
+
+
+
+# References {background-color="#2F4647"}
+
+## Bibliography {.scrollable}
+
+
+::: {#refs}
+::: 

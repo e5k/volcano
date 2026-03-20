@@ -74,13 +74,17 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
   - Chapter 25 - Magmatic Fragmentation
   - Chapter 27 - Hawaiian and Strombolian Eruptions
 
-### 23 mars: Phenomena and deposits I: Dormant/unrest & effusive   
+### 23 mars: Products from effusive eruptive phases  
 
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Teaching material:**
-- **TP:** Bubble regime in the conduit
+- **Teaching material:** [HTML](slides/class6.html) - [PDF](slides/class6.pdf)
+- **TP:** Bubble regime in the conduit - [Exercise](exercises/class6/BubblesExperiment.pdf) - [Answer sheet](exercises/class6/BubblesExperiment.docx)
+- **Encyclopedia chapters:** 
+  - Chapter 17 - Lava flows and rheology
+  - Chapter 18 - Lava dome eruptions
+  - Chapter 27 - Hawaiian and Strombolian Eruptions
 
-### 30 mars: Phenomena and deposits II: Explosive                                                                    
+### 30 mars: Fragmentation & associated deposits                                                                 
 
 - **Assistant** [Allan Fries](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/allan-fries) & [Carolina Diaz Veccino](https://www.linkedin.com/in/carolinadiazvecino/)
 - **Teaching material:**
@@ -92,14 +96,14 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
 - **Teaching material:**
 - **TP:** Calculation of tephra volumes 
 
-### 20 avril: Case study                                                                                    
+### 20 avril: Case study                                                           
 
 - **Lecturer:** [Simon Thivet](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/simon-thivet)
 - **Assistant**
 - **Teaching material:**
 - **TP:** 
 
-### 27 avril: Hazard assessment                                                                                      
+### 27 avril: TBD                                                                               
 
 - **Assistant**
 - **Teaching material:**
@@ -137,6 +141,6 @@ Voici la liste de références principales utilisées pour développer ce cours.
 
 ## Re-use this class
 
-This course is openly available in the hope it can benefit others. The **course material** is published under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en). 
+This course is openly available in the hope it can benefit others. The **course material** is published under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en). This license does not include credited content. Figures taken from articles and books are associated with their references. Video credits can be found in the html version of the slides. All references and credits should be preserved.
 
 Unless specified, any **code snippet and software** is published under a [GNU GPLv3 license](https://www.gnu.org/licenses/gpl.html).
