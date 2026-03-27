@@ -1,0 +1,1769 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="class7_files/libs/clipboard/clipboard.min.js"></script>
+<script src="class7_files/libs/quarto-html/tabby.min.js"></script>
+<script src="class7_files/libs/quarto-html/popper.min.js"></script>
+<script src="class7_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="class7_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="class7_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="class7_files/libs/quarto-html/quarto-syntax-highlighting-2a367172f4fe7d9182ebf8e09f85cb4e.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="class7_files/libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="class7_files/libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="class7_files/libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.8.27">
+
+  <meta name="author" content="Sébastien Biass">
+  <meta name="dcterms.date" content="2026-03-30">
+  <title>Fragmentation &amp; explosive eruptions</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="class7_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="class7_files/libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="class7_files/libs/revealjs/dist/theme/quarto-d363192b8d4494881238da56104aa4fa.css">
+  <link href="class7_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="class7_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="class7_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="class7_files/libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="class7_files/libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="class7_files/libs/revealjs/plugin/verticator/verticator.css" rel="stylesheet">
+  <link href="class7_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+<script src="mathjax-config.js"></script>
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Fragmentation &amp; explosive eruptions</h1>
+  <p class="subtitle">Class 7 - Blowin’ in the wind</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Sébastien Biass <a href="https://orcid.org/0000-0002-1919-9473" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a>
+</div>
+<div class="quarto-title-author-email">
+<a href="mailto:sebastien.biasse@unige.ch">sebastien.biasse@unige.ch</a>
+</div>
+        <p class="quarto-title-affiliation">
+            Group of physical volcanology and geological risk - 1st floor, office 103
+          </p>
+    </div>
+</div>
+
+  <p class="date">March 30, 2026</p>
+</section>
+<section>
+<section id="from-class-5" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>From <span class="alert">Class 5</span></h1>
+
+</section>
+<section id="conduit-drivers-processes" class="slide level2">
+<h2>Conduit drivers &amp; processes</h2>
+<p>Overpressure → reservoir failure → ascent → dike propagation → conduit formation</p>
+<p><strong>Key processes</strong></p>
+<ul>
+<li><strong>Rates</strong> of <span class="alert">bubble nucleation</span></li>
+<li>Mechanisms of <span class="alert">bubble growth</span></li>
+<li>Conditions of <span class="alert">gas escape</span> by either bubble rise or flow through permeable networks</li>
+<li>Degassing-induced <span class="alert">crystallization</span></li>
+</ul>
+<aside class="notes">
+<ul>
+<li>Decompression → growth</li>
+<li>Growth → coalescence</li>
+<li>Bubbles mobility → f(viscosity)
+<ul>
+<li>Trapped? Development of permeability?</li>
+</ul></li>
+<li>If trapped → acceleration?</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ascent-rates" class="slide level2">
+<h2>Ascent rates</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:48%;">
+<p><strong>Gaz mobility</strong></p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class5/gas_coupling.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Bubbles (B) vs magma (M) ascent rates in decoupled (left) and coupled (right) systems."><img data-src="img/class5/gas_coupling.png" style="width:100.0%" alt="Bubbles (B) vs magma (M) ascent rates in decoupled (left) and coupled (right) systems."></a></p>
+<figcaption>Bubbles (<strong>B</strong>) vs magma (<strong>M</strong>) ascent rates in <strong>decoupled</strong> (left) and <strong>coupled</strong> (right) systems.</figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<p><strong>Conduit properties</strong></p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/conduit_props.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Evolution of key conduit properties for decoupled (blue) and coupled (orange) systems"><img data-src="img/class7/conduit_props.png" style="width:100.0%" alt="Evolution of key conduit properties for decoupled (blue) and coupled (orange) systems"></a></p>
+<figcaption>Evolution of key conduit properties for <strong>decoupled</strong> (blue) and <strong>coupled</strong> (orange) systems</figcaption>
+</figure>
+</div>
+</div></div>
+<!-- END COL -->
+<aside class="notes">
+<p><strong>Importance of</strong>:</p>
+<ul>
+<li>Ascent rate</li>
+<li>Decompression rate</li>
+<li>Gas mobility</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="halemaumau" class="slide level2 unnumbered unlisted no-title" data-background-video="videos/class1/Halemaumau_ep38_2025.mp4" data-background-video-loop="true">
+<h2>Halemaumau</h2>
+<aside class="notes">
+<p>Intuitively, what is the difference?</p>
+<ul>
+<li>Gas coupling?</li>
+<li>Size/colour of ejected fragments?</li>
+<li>Appearance → fluidal/solid?</li>
+</ul>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="eyja" class="slide level2 unnumbered unlisted no-title" data-background-video="videos/class1/Eyja2010.mp4" data-background-video-loop="true" data-background-video-muted="true">
+<h2>Eyja</h2>
+</section></section>
+<section>
+<section id="magmatic-fragmentation" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Magmatic fragmentation</h1>
+
+</section>
+<section id="decompression-rate" class="slide level2">
+<h2>Decompression rate</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column img-down-50" style="width:60%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/decompression_cashman.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="End members of explosive mechanisms from bottom-up (→ rapid acceleration) to top-down (→ rapid decompression). @Cashman2015"><img data-src="img/class7/decompression_cashman.png" class="img-up-0" style="width:100.0%" alt="End members of explosive mechanisms from bottom-up (→ rapid acceleration) to top-down (→ rapid decompression). Cashman and Scheu (2015)"></a></p>
+<figcaption>End members of explosive mechanisms from bottom-up (→ rapid acceleration) to top-down (→ rapid decompression). <span class="citation" data-cites="Cashman2015">Cashman and Scheu (<a href="#/bibliography" role="doc-biblioref" onclick="">2015</a>)</span></figcaption>
+</figure>
+</div>
+</div><div class="column img-down-75" style="width:40%;">
+<div class="fragment">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/decompression_cashman2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Fields of eruptive processes mapped on a SiO2 vs decompression rate. @Cashman2015"><img data-src="img/class7/decompression_cashman2.png" class="img-up-0" style="width:100.0%" alt="Fields of eruptive processes mapped on a SiO2 vs decompression rate. Cashman and Scheu (2015)"></a></p>
+<figcaption>Fields of eruptive processes mapped on a SiO<sub>2</sub> vs decompression rate. <span class="citation" data-cites="Cashman2015">Cashman and Scheu (<a href="#/bibliography" role="doc-biblioref" onclick="">2015</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="fragmentation" class="slide level2">
+<h2>Fragmentation</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:48%;">
+<p><strong>Conduit</strong>:</p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Decompression
+<ul>
+<li>Bubble expansion</li>
+<li>No permeable network (high <span class="math inline">\(\eta\)</span>)</li>
+<li>Acceleration</li>
+</ul></li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="1">
+<p><strong><span class="alert">Fragmentation</span> when</strong>:</p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Deformation (<span class="alert">strain rate</span>) becomes <strong>faster</strong> than <span class="alert">structural relaxation time of the melt</span>
+<ul>
+<li><span class="alert">Elastic</span> response</li>
+<li><span class="alert">Brittle</span> failure</li>
+</ul></li>
+</ul>
+</div>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<div class="r-stack stack-top">
+<div class="fragment fade-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/conduit_props.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Evolution of key conduit properties for decoupled (blue) and coupled (orange) systems"><img data-src="img/class7/conduit_props.png" style="width:100.0%" alt="Evolution of key conduit properties for decoupled (blue) and coupled (orange) systems"></a></p>
+<figcaption>Evolution of key conduit properties for <strong>decoupled</strong> (blue) and <strong>coupled</strong> (orange) systems</figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment fade-in-then-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/fragmentation_cashman.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Illustration of the glass transition. @Cashman2015"><img data-src="img/class7/fragmentation_cashman.png" class="img-up-0" style="width:80.0%" alt="Illustration of the glass transition. Cashman and Scheu (2015)"></a></p>
+<figcaption>Illustration of the glass transition. <span class="citation" data-cites="Cashman2015">Cashman and Scheu (<a href="#/bibliography" role="doc-biblioref" onclick="">2015</a>)</span></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+<aside class="notes">
+<p>Top: - important role of crystallization and degassing during magma ascent and eruption - 1. Hot mafic, 2 Cold silicic</p>
+<p>TGSD: - High fragmentation intensity produces more fine particles → problem for the aviation</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="fragmentation-end-members" class="slide level2">
+<h2>Fragmentation end members</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Ductile</strong> fragmentation</p>
+<p><a href="img/class7/tephra_ductile.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img data-src="img/class7/tephra_ductile.png" class="img-up-0" style="width:100.0%"></a></p>
+<div style="font-size: 0.8em;">
+<p>→ Magma stretches, thins and tears apart</p>
+</div>
+</div><div class="column" style="width:50%;">
+<p><strong>Brittle</strong> fragmentation</p>
+<p><a href="img/class7/tephra_brittle.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img data-src="img/class7/tephra_brittle.png" class="img-up-0" style="width:100.0%"></a></p>
+<div style="font-size: 0.8em;">
+<p>→ Brittle fracture when strain rate becomes too large</p>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="total-grain-size-distribution" class="slide level2">
+<h2>Total grain-size distribution</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:56%;">
+<ul>
+<li>Proportion of <span class="alert">mass of the deposit</span> contained within a <span class="alert">size fraction</span></li>
+<li>More intense fragmentation (→ Plinian) produce <span class="alert">fine particles</span></li>
+</ul>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:40%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/tgsd.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9" title="Total grain size distributions for different eruption styles. @Cashman2015"><img data-src="img/class7/tgsd.png" class="img-up-0" style="width:100.0%" alt="Total grain size distributions for different eruption styles. Cashman and Scheu (2015)"></a></p>
+<figcaption>Total grain size distributions for different eruption styles. <span class="citation" data-cites="Cashman2015">Cashman and Scheu (<a href="#/bibliography" role="doc-biblioref" onclick="">2015</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<!-- END COL -->
+<div style="font-size: 0.8em;">
+<table class="caption-top">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 25%">
+<col style="width: 19%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>bombs / blocks</th>
+<th>lapilli</th>
+<th>coarse ash</th>
+<th>fine ash</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Diameter</strong></td>
+<td>&gt; 64 mm</td>
+<td>64 mm – 2 mm</td>
+<td>2 mm – 63 µm</td>
+<td>&lt; 63 µm</td>
+</tr>
+<tr class="even">
+<td><strong>Residence time</strong></td>
+<td>≈ sec</td>
+<td>≈ min</td>
+<td>≈ hours to few days</td>
+<td>several days</td>
+</tr>
+<tr class="odd">
+<td><strong>Travel distance</strong></td>
+<td>proximal &lt;10 km</td>
+<td>medial &lt;50 km</td>
+<td>distal &lt;100 km</td>
+<td>very distal &lt;1000 km</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="component" class="slide level2">
+<h2>Component</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:40%;">
+<p><strong><span class="alert">Juvenile</span> fragments</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Fragmented magma</li>
+<li>Generally hot</li>
+</ul>
+</div>
+<p><strong><span class="alert">Lithic</span> fragments</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Wall rock fragments</li>
+<li>Usually cold</li>
+</ul>
+</div>
+<p><strong>Gas</strong></p>
+<div style="font-size: 0.8em;">
+<ul>
+<li>Hot</li>
+</ul>
+</div>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:56%;">
+<div class="r-stack stack-top">
+<div class="fragment fade-out" data-fragment-index="1">
+<p><a href="img/class7/component_2.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img data-src="img/class7/component_2.jpg" class="img-up-0" style="width:100.0%"></a></p>
+</div>
+<div class="fragment" data-fragment-index="1">
+<p><a href="img/class7/_Taupo%20-%2065%20of%20126.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-11"><img data-src="img/class7/_Taupo%20-%2065%20of%20126.jpeg" class="img-up-0" style="width:100.0%"></a></p>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+</section></section>
+<section>
+<section id="volcanic-plumes" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Volcanic plumes</h1>
+
+</section>
+<section id="plume-regions" class="slide level2">
+<h2>Plume regions</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:40%;">
+<div class="fragment" data-fragment-index="4">
+<p><strong>Umbrella region</strong></p>
+<ul>
+<li><span class="alert">Neutral buoyancy</span>
+<ul>
+<li>Wind advection</li>
+</ul></li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="3">
+<p><strong>Convective region</strong></p>
+<ul>
+<li><span class="alert">Buoyancy-driven</span></li>
+</ul>
+</div>
+<div class="fragment" data-fragment-index="2">
+<p><strong>Gas-thrust region</strong></p>
+<ul>
+<li><span class="alert">Momentum-driven</span></li>
+</ul>
+</div>
+</div><div class="column img-up-50" style="width:60%;">
+<div class="r-stack">
+<div class="fragment fade-out" data-fragment-index="1">
+<p><a href="img/class7/regions_1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-12"><img data-src="img/class7/regions_1.png" class="img-up-0" style="width:100.0%"></a></p>
+</div>
+<div class="fragment" data-fragment-index="1">
+<p><a href="img/class7/regions_2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-13"><img data-src="img/class7/regions_2.png" class="img-up-0" style="width:100.0%"></a></p>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="conduit-fragmentation" class="slide level2">
+<h2>Conduit fragmentation</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:45%;">
+<p>Fragmentation → <span class="alert">upward acceleration</span></p>
+<p><a href="img/class7/profile1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-14"><img data-src="img/class7/profile1.png" class="img-up-0" style="width:100.0%"></a></p>
+</div><div class="column img-up-100" style="width:55%;">
+<p><a href="img/class7/plume1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-15"><img data-src="img/class7/plume1.png" class="img-up-0" style="width:100.0%"></a></p>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="gas-thrust-region" class="slide level2">
+<h2>Gas-thrust region</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:45%;">
+<ul>
+<li>Momentum-driven</li>
+<li><span class="math inline">\(\rho_{plume} &gt; \rho_{atm}\)</span></li>
+</ul>
+<p><span style="font-size: 0.5em;"></span></p>
+<div class="fragment" data-fragment-index="1">
+<div style="font-size: 0.8em;">
+<ul>
+<li><strong>Deceleration</strong>
+<ul>
+<li>Drag, gravity</li>
+</ul></li>
+<li><strong>Expansion</strong>
+<ul>
+<li>Rapid expansion to reach pressure equilibrium</li>
+</ul></li>
+<li><strong>Mixing</strong> → turbulences
+<ul>
+<li>Density equilibrium</li>
+<li>Thermal equilibrium</li>
+</ul></li>
+</ul>
+</div>
+</div>
+</div><div class="column img-up-100" style="width:55%;">
+<p><a href="img/class7/plume2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-16"><img data-src="img/class7/plume2.png" class="img-up-0" style="width:100.0%"></a></p>
+</div><div class="fragment" data-fragment-index="1">
+<div style="position: absolute; bottom: 240px; left: 460px; width: 250px;">
+<p><img src="img/class7/profile2.png" style="width:100%;"></p>
+</div>
+</div>
+</div>
+<!-- END COL -->
+</section>
+<section id="sakurajima" class="slide level2 no-title" data-background-video="videos/class7/sakurajima.mp4" data-background-video-loop="true" data-background-video-muted="true">
+<h2>Sakurajima</h2>
+</section>
+<section id="question-1" class="slide level2 no-title center">
+<h2>Question 1</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center; font-size: 2em;">
+<p><strong>What if the plume remains <span class="alert">denser</span> than the atmosphere?</strong></p>
+</div>
+</section>
+<section id="column-collapse" class="slide level2">
+<h2>Column collapse</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:45%;">
+<ul>
+<li>Generates <strong>pyroclastic density currents</strong> (PDC)</li>
+<li><span class="alert">Lateral</span> deposition system</li>
+</ul>
+</div><div class="column img-up-100" style="width:55%;">
+<p><a href="img/class7/plume3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-17"><img data-src="img/class7/plume3.png" class="img-up-0" style="width:100.0%"></a></p>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="question-2" class="slide level2 no-title center">
+<h2>Question 2</h2>
+<div style="width:100%; display:flex; justify-content:center; text-align: center; font-size: 2em;">
+<p><strong>What could allow the plume to <span class="alert">continue rising</span>?</strong></p>
+</div>
+</section>
+<section id="convective-region" class="slide level2">
+<h2>Convective region</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:45%;">
+<ul>
+<li>Buoyancy-driven</li>
+<li><span class="math inline">\(\rho_{plume} &lt; \rho_{atm}\)</span></li>
+</ul>
+<p><span style="font-size: 0.5em;"></span></p>
+<div class="fragment" data-fragment-index="1">
+<div style="font-size: 0.8em;">
+<ul>
+<li><strong>Decrease of the plume’s bulk density</strong>
+<ul>
+<li>Entrainment and heating of air</li>
+</ul></li>
+<li>If mixture becomes <strong>lighter</strong> than ambient air
+<ul>
+<li><span class="alert">Superbuoyancy</span></li>
+<li>Secondary acceleration</li>
+</ul></li>
+<li>Otherwise: Gravitational collapse</li>
+</ul>
+</div>
+</div>
+</div><div class="column img-up-100" style="width:55%;">
+<p><a href="img/class7/plume3b.png" class="lightbox" data-gallery="quarto-lightbox-gallery-18"><img data-src="img/class7/plume3b.png" class="img-up-0" style="width:100.0%"></a></p>
+</div><div class="fragment" data-fragment-index="1">
+<div style="position: absolute; bottom: 240px; left: 460px; width: 250px;">
+<p><img src="img/class7/profile3b.png" style="width:100%;"></p>
+</div>
+</div>
+</div>
+<!-- END COL -->
+</section>
+<section id="morpho" class="slide level2 center no-title">
+<h2>Morpho</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:33%;">
+<p><strong>Eyjafjallajökull 2011</strong></p>
+<p><a href="img/class7/plume_eyja.png" class="lightbox" data-gallery="quarto-lightbox-gallery-19"><img data-src="img/class7/plume_eyja.png" class="img-up-0" style="width:100.0%"></a></p>
+</div><div class="column" style="width:33%;">
+<p><strong>Ruapehu 1996</strong></p>
+<p><a href="img/class7/plume_ruapehu.png" class="lightbox" data-gallery="quarto-lightbox-gallery-20"><img data-src="img/class7/plume_ruapehu.png" class="img-up-0" style="width:100.0%"></a></p>
+</div><div class="column" style="width:33%;">
+<p><strong>Cordon Caulle 2011</strong></p>
+<p><a href="img/class7/plume_cc.png" class="lightbox" data-gallery="quarto-lightbox-gallery-21"><img data-src="img/class7/plume_cc.png" class="img-up-0" style="width:100.0%"></a></p>
+</div></div>
+<div style="width:100%; display:flex; justify-content:center; text-align: center">
+<p>→ What controls <span class="alert">plume morphology</span>?</p>
+<p>→ <span class="alert">Eruptive</span> vs <span class="alert">atmospheric</span> parameters?</p>
+</div>
+<!-- END COL -->
+</section>
+<section id="plume-morphology" class="slide level2">
+<h2>Plume morphology</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:45%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/plume_morpho.png" class="lightbox" data-gallery="quarto-lightbox-gallery-22" title="@Degruyter2013"><img data-src="img/class7/plume_morpho.png" class="img-up-0" style="width:100.0%" alt="Degruyter and Bonadonna (2013)"></a></p>
+<figcaption><span class="citation" data-cites="Degruyter2013">Degruyter and Bonadonna (<a href="#/bibliography" role="doc-biblioref" onclick="">2013</a>)</span></figcaption>
+</figure>
+</div>
+<div style="font-size: 0.8em;">
+<ul>
+<li><span class="alert">Radial</span> (<span class="math inline">\(\alpha\)</span>) vs <span class="alert">wind</span> (<span class="math inline">\(\beta\)</span>) entrainment</li>
+<li><span class="alert">Mass eruption rate</span> [kg s<sup>-1</sup>]
+<ul>
+<li>Function of <span class="alert">plume height</span> [km] H<sup>4</sup></li>
+</ul></li>
+<li><span class="alert">Wind velocity</span></li>
+</ul>
+<p><span class="math display">\[\Pi = \frac{\overline{N}H}{1.8\overline{v}} \left(\frac{\alpha}{\beta}\right)^2\]</span></p>
+<ul>
+<li>N: Buoyancy frequency</li>
+</ul>
+</div>
+</div><div class="column img-up-100" style="width:55%;">
+<p><a href="img/class7/plume3b.png" class="lightbox" data-gallery="quarto-lightbox-gallery-23"><img data-src="img/class7/plume3b.png" class="img-up-0" style="width:100.0%"></a></p>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="umbrella-region" class="slide level2">
+<h2>Umbrella region</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:45%;">
+<ul>
+<li>Lateral wind advection</li>
+<li><span class="math inline">\(\rho_{plume} = \rho_{atm}\)</span></li>
+</ul>
+<p><span style="font-size: 0.5em;"></span></p>
+<div class="fragment" data-fragment-index="1">
+<div style="font-size: 0.8em;">
+<ul>
+<li>Momentum overshoot</li>
+<li>Gravity current</li>
+<li>Spreading at level of neutral buyancy</li>
+</ul>
+</div>
+</div>
+</div><div class="column img-up-100" style="width:55%;">
+<p><a href="img/class7/plume4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-24"><img data-src="img/class7/plume4.png" class="img-up-0" style="width:100.0%"></a></p>
+</div><div class="fragment" data-fragment-index="1">
+<div style="position: absolute; bottom: 240px; left: 460px; width: 250px;">
+<p><img src="img/class7/profile4.png" style="width:100%;"></p>
+</div>
+</div>
+</div>
+<!-- END COL -->
+</section>
+<section id="umbrella-cloud" class="slide level2 no-title" data-background-image="img/class7/tonga-eruption-jan-15-2022.gif" data-background-size="cover">
+<h2>Umbrella cloud</h2>
+<aside class="notes">
+<p>Hunga Tonga–Hunga Haʻapai , January 15 2022</p>
+<p>Source: https://appliedsciences.nasa.gov/media/4618</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section></section>
+<section>
+<section id="pyroclastic-density-currents" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Pyroclastic density currents</h1>
+
+</section>
+<section id="pdc-generation" class="slide level2">
+<h2>PDC Generation</h2>
+<p>Lack of buoyancy → <strong>pyroclastic density currents</strong> (PDC)</p>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:70%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/pdc_init.png" class="lightbox" data-gallery="quarto-lightbox-gallery-25" title="@Chazot2017"><img data-src="img/class7/pdc_init.png" class="img-up-0" style="width:100.0%" alt="Chazot et al. (2017)"></a></p>
+<figcaption><span class="citation" data-cites="Chazot2017">Chazot et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2017</a>)</span></figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:30%;">
+<div class="fragment">
+<p><a href="img/class7/Convective%20vs%20collapsing.png" class="lightbox" data-gallery="quarto-lightbox-gallery-26"><img data-src="img/class7/Convective%20vs%20collapsing.png" class="img-up-0" style="width:100.0%"></a></p>
+</div>
+</div></div>
+<!-- END COL -->
+<!-- ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![@Chazot2017](img/class7/pdc_init.png){width=70% .img-up-0 .lightbox}
+::: -->
+<aside class="notes">
+<p><strong>Problem</strong></p>
+<ul>
+<li>Multiple <span class="alert">triggering</span> mechanisms</li>
+<li>Multiple <span class="alert">emplacement</span> mechanisms</li>
+<li><strong>Which can happen simultaneously</strong>!!!</li>
+</ul>
+<p>= Very complex phenomenon</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="sarychev" class="slide level2 no-title" data-background-video="videos/class7/sarychev.mp4" data-background-video-loop="true" data-background-video-muted="true">
+<h2>Sarychev</h2>
+<aside class="notes">
+<p>On June 12, 2009, a fortuitous orbit of the International Space Station (ISS) made it possible for an astronaut on board to capture Sarychev Volcano in the early stages of eruption. The volcano is located on the northwestern end of Matua Island, which is part of the Kuril Islands, a chain of 56 islands northeast of Japan.</p>
+<p>Source: https://svs.gsfc.nasa.gov/11446</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="msh" class="slide level2 no-title" data-background-video="videos/class7/msh.mp4" data-background-video-loop="true" data-background-video-muted="true">
+<h2>MSH</h2>
+<aside class="notes">
+<p>Source: https://www.youtube.com/watch?v=rD-RldBQx7U</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="unzen" class="slide level2 no-title" data-background-video="videos/class6/unzen.mp4" data-background-video-loop="true" data-background-video-muted="true">
+<h2>Unzen</h2>
+</section>
+<section id="emplacement-mechanisms" class="slide level2">
+<h2>Emplacement mechanisms</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:40%;">
+<div style="font-size: 0.8em;">
+<ul>
+<li>Complex mixtures of gases and solids
+<ul>
+<li>200°C to 700°C</li>
+<li>50 to 700 km/h</li>
+<li>Runout: 10’s to 100’s km</li>
+<li>Affected by <span class="alert">topography</span></li>
+</ul></li>
+<li>2 end-members:
+<ul>
+<li><span class="alert">pyroclastic surges</span><br>
+</li>
+<li><span class="alert">pyroclastic flows</span></li>
+</ul></li>
+</ul>
+</div>
+</div><div class="column" style="width:60%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/pdc_kelfoun.png" class="lightbox" data-gallery="quarto-lightbox-gallery-27" title="@Kelfoun2022"><img data-src="img/class7/pdc_kelfoun.png" class="img-up-0" style="width:100.0%" alt="Kelfoun and Gueugneau (2022)"></a></p>
+<figcaption><span class="citation" data-cites="Kelfoun2022">Kelfoun and Gueugneau (<a href="#/bibliography" role="doc-biblioref" onclick="">2022</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<!-- END COL -->
+<blockquote>
+<p>“It is . . . unrealistic to hope that all flowage deposits can be conveniently classed into either category and that a single set of transport and depositional processes would apply to each case.”</p>
+</blockquote>
+</section></section>
+<section>
+<section id="pyroclastic-deposits" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Pyroclastic deposits</h1>
+
+</section>
+<section id="pyroclastic-deposits-size" class="slide level2">
+<h2>Pyroclastic deposits: <span class="alert">Size</span></h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:30%;">
+<div style="font-size: 0.8em;">
+<p><strong>Size</strong></p>
+<ul>
+<li>Size class(es)</li>
+</ul>
+</div>
+</div><div class="column" style="width:70%;">
+<div class="quarto-layout-panel" data-layout-nrow="1">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/particle_size-01.png" class="lightbox" data-gallery="quarto-lightbox-gallery-28" title="Source"><img data-src="img/class7/particle_size-01.png" alt="Source"></a></p>
+<figcaption><a href="https://az.wikipedia.org/wiki/Fayl:VolcanicBombMojaveDesert.JPG">Source</a></figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/particle_size-02.png" class="lightbox" data-gallery="quarto-lightbox-gallery-29" title="Source: J. Alean"><img data-src="img/class7/particle_size-02.png" alt="Source: J. Alean"></a></p>
+<figcaption>Source: J. Alean</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/particle_size-03.png" class="lightbox" data-gallery="quarto-lightbox-gallery-30" title="Source: USGS"><img data-src="img/class7/particle_size-03.png" alt="Source: USGS"></a></p>
+<figcaption>Source: USGS</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<div style="font-size: 0.8em;">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Diameter</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fine ash</td>
+<td>&lt; 0.063 mm</td>
+</tr>
+<tr class="even">
+<td>Coarse ash</td>
+<td>0.063 – 2 mm</td>
+</tr>
+<tr class="odd">
+<td>Fine lapilli</td>
+<td>2 – 16 mm</td>
+</tr>
+<tr class="even">
+<td>Coarse lapilli</td>
+<td>16 – 64 mm</td>
+</tr>
+<tr class="odd">
+<td>Blocks/Bombs</td>
+<td>&gt; 64 mm</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="pyroclastic-deposits-sortingcomponentry" class="slide level2">
+<h2>Pyroclastic deposits: <span class="alert">Sorting/componentry</span></h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:30%;">
+<div style="font-size: 0.8em;">
+<p><strong>Sorting</strong>/<strong>Componentry</strong></p>
+<ul>
+<li>Variability of size
+<ul>
+<li>Well sorted</li>
+<li>Poorly sorted</li>
+</ul></li>
+<li>Componentry
+<ul>
+<li>Juvenile, lithic, crystals</li>
+<li>Pristine vs altered</li>
+<li>Fluidal vs angular</li>
+<li>Shiny vs mat</li>
+</ul></li>
+</ul>
+</div>
+</div><div class="column" style="width:70%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/lockwood_pyro-01.png" class="lightbox" data-gallery="quarto-lightbox-gallery-31" title="@Lockwood2010"><img data-src="img/class7/lockwood_pyro-01.png" class="img-up-0" style="width:100.0%" alt="Lockwood and Hazlett (2010)"></a></p>
+<figcaption><span class="citation" data-cites="Lockwood2010">Lockwood and Hazlett (<a href="#/bibliography" role="doc-biblioref" onclick="">2010</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="pyroclastic-deposits-texture" class="slide level2">
+<h2>Pyroclastic deposits: <span class="alert">Texture</span></h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:30%;">
+<div style="font-size: 0.8em;">
+<p><strong>Texture</strong></p>
+<ul>
+<li>Massive vs layered</li>
+<li>Class supported vs matrix supported</li>
+</ul>
+<p><strong>Vertical structures</strong></p>
+<ul>
+<li>Grading</li>
+</ul>
+<p><strong>Sedimentary structures</strong></p>
+<ul>
+<li>Plane parallel</li>
+<li>Cross bedding</li>
+<li>Erosional contacts</li>
+</ul>
+</div>
+</div><div class="column" style="width:70%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/lockwood_pyro-02.png" class="lightbox" data-gallery="quarto-lightbox-gallery-32" title="@Lockwood2010"><img data-src="img/class7/lockwood_pyro-02.png" class="img-up-0" style="width:100.0%" alt="Lockwood and Hazlett (2010)"></a></p>
+<figcaption><span class="citation" data-cites="Lockwood2010">Lockwood and Hazlett (<a href="#/bibliography" role="doc-biblioref" onclick="">2010</a>)</span></figcaption>
+</figure>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="flow-vs-fall-1" class="slide level2 no-title" data-background-image="img/class7/fall_vs_flow1.png" data-background-size="cover">
+<h2>Flow vs fall 1</h2>
+</section>
+<section id="flow-vs-fall-2" class="slide level2 no-title" data-background-image="img/class7/fall_vs_flow2.png" data-background-size="cover">
+<h2>Flow vs fall 2</h2>
+</section>
+<section id="tephra-fallout" class="slide level2">
+<h2>Tephra fallout</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:55%;">
+<div style="font-size: 0.8em;">
+<p><strong>Wind advection</strong> → ± <span class="alert">aerodynamic filter</span></p>
+<ul>
+<li><strong><span class="alert">Coarse</span> particles</strong>
+<ul>
+<li>Fall close to the vent</li>
+<li>Have short atmospheric residence time</li>
+</ul></li>
+<li><strong><span class="alert">Fine</span> particles</strong>
+<ul>
+<li>Are carried away by the wind</li>
+<li>Have long atmospheric residence time</li>
+</ul></li>
+</ul>
+<div class="fragment" data-fragment-index="1">
+<p><strong>Deposits are</strong></p>
+<ul>
+<li><span class="alert">Well-sorted</span></li>
+<li><span class="alert">Massive</span>, clast-supported</li>
+<li><span class="alert">Plane parallel</span>, draping the topography</li>
+</ul>
+</div>
+</div>
+</div><div class="column img-up-50" style="width:45%;">
+<div class="r-stack stack-top">
+<div class="fragment fade-out" data-fragment-index="1">
+<div data-layout-col="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/sakurajima.png" class="lightbox" data-gallery="quarto-lightbox-gallery-33" title="Sakurajima - @Takishita2024"><img data-src="img/class7/sakurajima.png" class="img-up-0" style="width:100.0%" alt="Sakurajima - Takishita et al. (2024)"></a></p>
+<figcaption>Sakurajima - <span class="citation" data-cites="Takishita2024">Takishita et al. (<a href="#/bibliography" role="doc-biblioref" onclick="">2024</a>)</span></figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/shinmoedake.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-34" title="Shinmoedake - USGS"><img data-src="img/class7/shinmoedake.jpeg" class="img-up-0" style="width:100.0%" alt="Shinmoedake - USGS"></a></p>
+<figcaption>Shinmoedake - USGS</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="fragment" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/cotopaxi_strati.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-35" title="Layer 3, Cotopaxi volcano"><img data-src="img/class7/cotopaxi_strati.jpeg" class="img-up-0" style="width:100.0%" alt="Layer 3, Cotopaxi volcano"></a></p>
+<figcaption>Layer 3, Cotopaxi volcano</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="tephra-fallout-isopach" class="slide level2">
+<h2>Tephra fallout: <span class="alert">Isopach</span></h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:35%;">
+<div style="font-size: 0.8em;">
+<ul>
+<li><strong>Isopach</strong> = contours of <span class="alert">equal thickness</span></li>
+<li><strong>Sedimentation regime</strong> linked to <span class="alert">particle size</span></li>
+<li><strong>Consequence</strong> → <span class="alert">exponential decrease</span> of deposit thickness
+<ul>
+<li><strong><span class="alert">Deposit volume</span></strong></li>
+</ul></li>
+</ul>
+</div>
+<div class="fragment">
+<p><a href="img/class7/volume.png" class="lightbox" data-gallery="quarto-lightbox-gallery-36"><img data-src="img/class7/volume.png" class="img-up-0" style="width:100.0%"></a></p>
+</div>
+</div><div class="column" style="width:65%;">
+<p><a href="img/class7/isopach_isopleth-01.png" class="lightbox" data-gallery="quarto-lightbox-gallery-37"><img data-src="img/class7/isopach_isopleth-01.png" class="img-up-0" style="width:100.0%"></a></p>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="tephra-fallout-isopleth" class="slide level2">
+<h2>Tephra fallout: <span class="alert">Isopleth</span></h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:35%;">
+<div style="font-size: 0.8em;">
+<ul>
+<li><strong>Isopleth</strong> = contours the <span class="alert">maximum distance</span> reached by a particle of a <span class="alert">given size</span></li>
+<li>Isopleth <strong>size/geometry</strong> reflect <span class="alert">plume height</span> and <span class="alert">wind</span>
+<ul>
+<li><strong>Width</strong>: <span class="alert">Plume height</span></li>
+<li><strong>Length</strong> <span class="alert">Wind speed</span></li>
+</ul></li>
+</ul>
+<div class="fragment">
+<ul>
+<li><strong>Consequence:</strong>
+<ul>
+<li><strong>Isopleth geometry</strong> → <strong><span class="alert">Plume height</span></strong></li>
+</ul></li>
+</ul>
+</div>
+</div>
+</div><div class="column" style="width:65%;">
+<p><a href="img/class7/isopach_isopleth-02.png" class="lightbox" data-gallery="quarto-lightbox-gallery-38"><img data-src="img/class7/isopach_isopleth-02.png" class="img-up-0" style="width:100.0%"></a></p>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="reading-tephra-fallout-deposits" class="slide level2">
+<h2>Reading tephra fallout deposits</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:33%;">
+<p><a href="img/class7/section_1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-39"><img data-src="img/class7/section_1.png" class="img-up-0" style="width:100.0%"></a></p>
+</div><div class="column" style="width:33%;">
+<div class="fragment">
+<p><a href="img/class7/section_2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-40"><img data-src="img/class7/section_2.png" class="img-up-0" style="width:100.0%"></a></p>
+</div>
+</div><div class="column" style="width:33%;">
+<div class="fragment">
+<p><a href="img/class7/section_3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-41"><img data-src="img/class7/section_3.png" class="img-up-0" style="width:100.0%"></a></p>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="pyroclastic-flow-deposits" class="slide level2">
+<h2>Pyroclastic <span class="alert">flow</span> deposits</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:52%;">
+<div style="font-size: 0.8em;">
+<ul>
+<li><strong>Deposits</strong>
+<ul>
+<li><span class="alert">Massive</span>, <span class="alert">poorly-sorted</span></li>
+<li>Follow <span class="alert">topography lows</span></li>
+</ul></li>
+<li><strong>Block and ash flows</strong> → <span class="alert">dome collapse</span>
+<ul>
+<li>Dome fragments, angular</li>
+<li>Short runout</li>
+</ul></li>
+</ul>
+<div class="fragment" data-fragment-index="1">
+<ul>
+<li><strong>Pumice flows</strong> → <span class="alert">instable/collapsing Plinian column</span>
+<ul>
+<li>Pumice rich, usually rounded</li>
+<li><span class="alert">Ignimbrite</span> → welding</li>
+</ul></li>
+</ul>
+</div>
+</div>
+</div><div class="column" style="width:48%;">
+<div class="r-stack stack-top">
+<div class="fragment fade-out" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/BAF-tarawera.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-42" title="Tarawera. Source"><img data-src="img/class7/BAF-tarawera.jpg" class="img-up-0" style="width:100.0%" alt="Tarawera. Source"></a></p>
+<figcaption>Tarawera. <a href="https://www.geological-digressions.com/block-and-ash-flows/">Source</a></figcaption>
+</figure>
+</div>
+</div>
+<div class="fragment" data-fragment-index="1">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/_Changbaishan%20-%20144%20of%20226.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-43" title="Changbaishan (China/DPRK)"><img data-src="img/class7/_Changbaishan%20-%20144%20of%20226.jpeg" class="img-up-0" style="width:80.0%" alt="Changbaishan (China/DPRK)"></a></p>
+<figcaption>Changbaishan (China/DPRK)</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="pyroclastic-surge-deposits" class="slide level2">
+<h2>Pyroclastic <span class="alert">surge</span> deposits</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:52%;">
+<div style="font-size: 0.8em;">
+<ul>
+<li><strong>Deposits</strong>
+<ul>
+<li><span class="alert">Wave form</span>/<span class="alert">crossbed</span> facies</li>
+<li>Erosional surfaces</li>
+<li>Evolve with distance from the vent</li>
+<li><span class="alert">Poorly-sorted</span></li>
+<li>Can <span class="alert">overcome topography</span></li>
+</ul></li>
+</ul>
+</div>
+<p><a href="img/class7/surge_lockwood_cartoon.png" class="lightbox" data-gallery="quarto-lightbox-gallery-44"><img data-src="img/class7/surge_lockwood_cartoon.png" class="img-up-0" style="width:100.0%"></a></p>
+</div><div class="column" style="width:48%;">
+<div class="r-stack stack-top">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="img/class7/surge_lockwood.png" class="lightbox" data-gallery="quarto-lightbox-gallery-45" title="Surge deposit around Vesuvius. @Lockwood2010)"><img data-src="img/class7/surge_lockwood.png" class="img-up-0" style="width:100.0%" alt="Surge deposit around Vesuvius. Lockwood and Hazlett (2010))"></a></p>
+<figcaption>Surge deposit around Vesuvius. <span class="citation" data-cites="Lockwood2010">Lockwood and Hazlett (<a href="#/bibliography" role="doc-biblioref" onclick="">2010</a>)</span>)</figcaption>
+</figure>
+</div>
+</div>
+</div></div>
+<!-- END COL -->
+</section>
+<section id="comparison-of-pyroclastic-deposits" class="slide level2">
+<h2>Comparison of pyroclastic deposits</h2>
+<!-- BEGIN COL -->
+<div class="columns">
+<div class="column" style="width:48%;">
+<p><strong>Relationship to topography</strong></p>
+<p><a href="img/class7/fall_flow_comparison-01.png" class="lightbox" data-gallery="quarto-lightbox-gallery-46"><img data-src="img/class7/fall_flow_comparison-01.png" class="img-up-0" style="width:60.0%"></a></p>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<p><strong>Emplacement dynamics</strong></p>
+<p><a href="img/class7/fall_flow_comparison-02.png" class="lightbox" data-gallery="quarto-lightbox-gallery-47"><img data-src="img/class7/fall_flow_comparison-02.png" class="img-up-0" style="width:100.0%"></a></p>
+</div></div>
+<!-- END COL -->
+</section></section>
+<section>
+<section id="take-home-messages" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>Take home messages</h1>
+
+</section>
+<section id="summary" class="slide level2 scrollable">
+<h2>Summary</h2>
+<h3 id="fragmentation-1">Fragmentation</h3>
+<blockquote>
+<p>Fragmentation is the process of tearing apart magma into <strong>pyroclasts</strong>. When the deformation rate in the conduit is sufficiently low and/or the magma sufficiently fluid, <strong>ductile</strong> fragmentation stretches, thins and tears appart magma. This is what happens in Hawaiian fountains. In contrast, if the decompression rate and/or magma viscosity are sufficiently high, the rate of deformation in the conduit caused by bubble growth might exceed the structural relaxation time of the magma, in which case a <strong>brittle</strong> fragmentation occurs.</p>
+</blockquote>
+<h3 id="driver-of-fragmentation">Driver of fragmentation</h3>
+<blockquote>
+<p>Two end-members mechanism can explain explosive eruptions. On the one hand, <strong>rapid acceleration</strong> represents a bottom-up mechanism usually caused by a rapid volatile exsolution in the magma reservoir and is associated with <strong>heterogeneous</strong> bubble nucleation. On the other hand, <strong>rapid decompression</strong> is a top down process caused by a sudden pressure drop (e.g., dome or flank collapse), which triggers <strong>homogeneous</strong> bubble nucleation. As always, reality is never one or the other, and an eruption might fluctuate between these two extremes.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;"></span></p>
+</section>
+<section id="summary-1" class="slide level2 scrollable">
+<h2>Summary</h2>
+<h3 id="above-the-vent">Above the vent</h3>
+<blockquote>
+<p>Above the fragmentation layer, the eruptive mixture continues to accelerate in the conduit, and is usually composed of <strong>juvenile</strong> and <strong>lithic</strong> fragments within hot gas. At the vent outlet, the mixture possesses a vertical momentum (<strong>gas thrust region</strong>) will decelerate abruptly due to the atmosphere. In order to equilibrate density and temperature, turbulent mixing will develop.</p>
+</blockquote>
+<p><span style="font-size: 0.5em;">&nbsp;</span></p>
+<h3 id="plume-stability">Plume stability</h3>
+<blockquote>
+<p>If the plume remains at a higher density than the atmosphere, it will collapse into a <strong>pyroclastic density current</strong>. But at the right conditions, the plume might become lighter than the atmosphere (→<strong>superbuoyancy</strong>) and accelerate upwards. Depending on <strong>eruptive</strong> (→ mass eruption rate, exit velocity, …) and <strong>atmospheric</strong> properties (e.g., wind speed), the plume can develop into a strong plume - in which case an umbrella cloud will form - or intermediate to weak, bent-over plumes.</p>
+</blockquote>
+</section>
+<section id="summary-2" class="slide level2 scrollable">
+<h2>Summary</h2>
+<h3 id="tephra-fall-deposits">Tephra fall deposits</h3>
+<blockquote>
+<p>Fallout deposits are wind-advected and, therefore, “aerodynamically-filtered” by the atmosphere. The consequence is that i) the thinning rates of the deposits can be constrained and used to compute the <strong>deposit volume</strong> and ii) the geometry of isopleth can help calculating the <strong>plume height</strong>. Fallout deposits are well sorted, massive, and drape the topography.</p>
+</blockquote>
+<h3 id="pyroclastic-density-currents-pdc">Pyroclastic density currents (PDC)</h3>
+<blockquote>
+<p>PDC are lateral, gravity-driven mechanisms resulting in the complex emplacement of mixture of hot gas and particles. Several phenomena can cause PDCs, and their deposition mechanisms can be classified in two end members. <strong>Pyroclastic flows</strong> represent the dense, basal, laminar portion of the flow usually constrained in topographic lows and producing massive, poorly sorted deposits (e.g., block and ash flows, pumice flows). <strong>Pyroclastic surges</strong> represent the upper, turbulent and dilute part of the PDCs, which can overcome topographic obstacles and usually results in poorly sorted deposits that show sedimentary aggradating structures (e.g., dunes, cross bedding).</p>
+</blockquote>
+</section></section>
+<section>
+<section id="references" class="title-slide slide level1 center" data-background-color="#2F4647">
+<h1>References</h1>
+
+</section>
+<section id="bibliography" class="slide level2 scrollable smaller">
+<h2>Bibliography</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Cashman2015" class="csl-entry" role="listitem">
+Cashman KV, Scheu B (2015) <a href="https://doi.org/10.1016/B978-0-12-385938-9.00025-0">Magmatic <span>Fragmentation</span></a>. In: Sigurdsson H, Houghton B, McNutt S, et al. (eds) The <span>Encyclopedia</span> of volcanoes, 2nd edition. Academic Press, San Diego, pp 459–471
+</div>
+<div id="ref-Chazot2017" class="csl-entry" role="listitem">
+Chazot G, Lénat J-F, Maury RC, et al (2017) <span>Volcanologie</span>. De Boeck Supérieur, Louvain-la-Neuve Paris
+</div>
+<div id="ref-Degruyter2013" class="csl-entry" role="listitem">
+Degruyter W, Bonadonna C (2013) Impact of wind on the condition for column collapse of volcanic plumes. Earth and Planetary Science Letters 377–378:218–226
+</div>
+<div id="ref-Kelfoun2022" class="csl-entry" role="listitem">
+Kelfoun K, Gueugneau V (2022) A <span>Unifying Model</span> for <span>Pyroclastic Surge Genesis</span> and <span>Pyroclastic Flow Fluidization</span>. Geophysical Research Letters 49:e2021GL096517. <a href="https://doi.org/10.1029/2021GL096517">https://doi.org/10.1029/2021GL096517</a>
+</div>
+<div id="ref-Lockwood2010" class="csl-entry" role="listitem">
+Lockwood J, Hazlett RW (2010) Volcanoes: <span>Global Perspectives</span>. Wiley
+</div>
+<div id="ref-Takishita2024" class="csl-entry" role="listitem">
+Takishita K, Poulidis A-P, Iguchi M (2024) Tephra segregation profiles based on disdrometer observations and tephra dispersal modeling: <span>Vulcanian</span> eruptions of <span>Sakurajima</span> volcano, <span>Japan</span>. Earth, Planets and Space 76:29. <a href="https://doi.org/10.1186/s40623-023-01952-y">https://doi.org/10.1186/s40623-023-01952-y</a>
+</div>
+</div>
+
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="class7_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="class7_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/reveal-animate/plugin.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/reveal-animate/svg.min.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/reveal-animate/js-yaml.min.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/verticator/verticator.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="class7_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="class7_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'chalkboard': {"buttons":true},
+'animate': {"autoplay":true},
+'verticator': {"themetag":"h1","color":"","inversecolor":"","skipuncounted":false,"clickable":true,"position":"auto","offset":"3vmin","autogenerate":true,"tooltip":"title","scale":0.75,"debug":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'fast',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1050,
+
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, RevealAnimate, Verticator, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script>
+    (function () {
+      function boot() {
+        if (!window.Reveal) return setTimeout(boot, 50);
+
+        function update() {
+          const slides = Array.from(document.querySelectorAll(".reveal .slides section"))
+            .filter(s => !s.classList.contains("stack"))
+            // ignore hidden slides
+            .filter(s => s.getAttribute("data-visibility") !== "hidden");
+
+          const groups = new Map();
+
+          for (const slide of slides) {
+            const h = slide.querySelector("h1, h2, h3");
+            if (!h) continue;
+            const t = h.textContent.trim();
+            if (!groups.has(t)) groups.set(t, []);
+            groups.get(t).push(h);
+          }
+
+          for (const [title, hs] of groups.entries()) {
+            if (hs.length < 2) continue;
+            hs.forEach((h, i) => {
+              h.textContent = `${title} (${i + 1}/${hs.length})`;
+            });
+          }
+        }
+
+        Reveal.on("ready", update);
+        update();
+      }
+
+      boot();
+    })();
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
+    
+
+</body></html>

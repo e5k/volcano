@@ -1,0 +1,1040 @@
+---
+title: "Fragmentation & explosive eruptions"
+subtitle: "Class 7 - Blowin' in the wind"
+date: "March 30, 2026"
+
+
+# suppress-bibliography: true
+--- 
+
+# From [Class 5]{.alert} {background-color="#2F4647"}
+
+## Conduit drivers & processes
+
+Overpressure → reservoir failure → ascent → dike propagation → conduit formation
+
+
+**Key processes**
+
+- **Rates** of [bubble nucleation]{.alert}
+- Mechanisms of [bubble growth]{.alert}
+- Conditions of [gas escape ]{.alert} by either bubble rise or flow through permeable networks
+- Degassing-induced [crystallization]{.alert}
+
+
+::: {.notes}
+
+- Decompression → growth
+- Growth → coalescence
+- Bubbles mobility → f(viscosity)
+  - Trapped? Development of permeability?
+- If trapped → acceleration?
+:::
+
+
+
+## Ascent rates
+
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+**Gaz mobility**
+
+![Bubbles (**B**) vs magma (**M**) ascent rates in **decoupled** (left) and **coupled** (right) systems.](img/class5/gas_coupling.png){width=100% .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+**Conduit properties**
+
+![Evolution of key conduit properties for **decoupled** (blue) and **coupled** (orange) systems](img/class7/conduit_props.png){width=100% .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+
+**Importance of**:
+
+- Ascent rate
+- Decompression rate
+- Gas mobility
+
+:::
+
+
+## Halemaumau {.unnumbered .unlisted .no-title data-background-video="videos/class1/Halemaumau_ep38_2025.mp4" data-background-video-loop="true"}
+
+::: {.notes}
+Intuitively, what is the difference?
+
+- Gas coupling?
+- Size/colour of ejected fragments?
+- Appearance → fluidal/solid?
+:::
+
+## Eyja{background-video="videos/class1/Eyja2010.mp4" background-video-loop="true" background-video-muted="true" .unnumbered .unlisted .no-title}
+
+# Magmatic fragmentation {background-color="#2F4647"}
+
+
+## Decompression rate
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="60%" .img-down-50}
+![End members of explosive mechanisms from bottom-up (→ rapid acceleration) to top-down (→ rapid decompression). @Cashman2015](img/class7/decompression_cashman.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.column width="40%" .img-down-75}
+::: {.fragment }
+![Fields of eruptive processes mapped on a SiO~2~ vs decompression rate. @Cashman2015](img/class7/decompression_cashman2.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+:::: 
+<!-- END COL -->
+
+
+## Fragmentation
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+**Conduit**:
+
+::: {style="font-size: 0.8em;"}
+- Decompression 
+  - Bubble expansion 
+  - No permeable network (high $\eta$) 
+  - Acceleration
+:::
+
+::: {.fragment data-fragment-index="1"}
+
+**[Fragmentation]{.alert} when**:
+
+::: {style="font-size: 0.8em;"}
+- Deformation ([strain rate]{.alert}) becomes **faster** than [structural relaxation time of the melt]{.alert}
+  - [Elastic]{.alert} response
+  - [Brittle]{.alert} failure
+:::
+
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack .stack-top}
+::: {.fragment .fade-out data-fragment-index="1"}
+![Evolution of key conduit properties for **decoupled** (blue) and **coupled** (orange) systems](img/class7/conduit_props.png){width=100% .lightbox}
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+![Illustration of the glass transition. @Cashman2015](img/class7/fragmentation_cashman.png){width=80% .img-up-0 .lightbox}
+:::
+
+
+:::
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+Top: 
+- important role of crystallization and degassing during magma ascent and eruption
+- 1. Hot mafic, 2 Cold silicic
+
+TGSD:
+- High fragmentation intensity produces more fine particles → problem for the aviation
+:::
+
+## Fragmentation end members
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="50%"}
+**Ductile** fragmentation
+
+![](img/class7/tephra_ductile.png){width=100% .img-up-0 .lightbox}
+
+::: {style="font-size: 0.8em;"}
+→ Magma stretches, thins and tears apart
+:::
+
+:::
+
+::: {.column width="50%"}
+**Brittle** fragmentation
+
+![](img/class7/tephra_brittle.png){width=100% .img-up-0 .lightbox}
+
+::: {style="font-size: 0.8em;"}
+→ Brittle fracture when strain rate becomes too large
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+## Total grain-size distribution
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="56%"}
+- Proportion of [mass of the deposit]{.alert} contained within a [size fraction]{.alert}
+- More intense fragmentation (→ Plinian) produce [fine particles]{.alert}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="40%"}
+![Total grain size distributions for different eruption styles. @Cashman2015](img/class7/tgsd.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+
+<!-- END COL -->
+::: {style="font-size: 0.8em;"}
+|                | bombs / blocks | lapilli        | coarse ash           | fine ash        |
+|----------------|----------------|----------------|----------------------|-----------------|
+| **Diameter**       | > 64 mm        | 64 mm – 2 mm   | 2 mm – 63 µm         | < 63 µm         |
+| **Residence time** | ≈ sec          | ≈ min          | ≈ hours to few days  | several days    |
+| **Travel distance**| proximal <10 km| medial <50 km  | distal <100 km       | very distal <1000 km |
+:::
+
+## Component
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+**[Juvenile]{.alert} fragments**
+
+::: {style="font-size: 0.8em;"}
+- Fragmented magma
+- Generally hot
+:::
+
+**[Lithic]{.alert} fragments**
+
+::: {style="font-size: 0.8em;"}
+- Wall rock fragments
+- Usually cold
+:::
+
+**Gas**
+
+::: {style="font-size: 0.8em;"}
+- Hot
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="56%"}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![](img/class7/component_2.jpg){width=100% .img-up-0 .lightbox}
+:::
+::: {.fragment data-fragment-index="1"}
+![](img/class7/_Taupo%20-%2065%20of%20126.jpeg){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+# Volcanic plumes {background-color="#2F4647"}
+
+
+## Plume regions
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+::: {.fragment data-fragment-index="4"}
+**Umbrella region**
+
+- [Neutral buoyancy]{.alert}
+  - Wind advection
+:::
+
+
+::: {.fragment data-fragment-index="3"}
+**Convective region**
+
+- [Buoyancy-driven]{.alert}
+:::
+
+
+::: {.fragment data-fragment-index="2"}
+**Gas-thrust region**
+
+- [Momentum-driven]{.alert}
+:::
+
+:::
+
+::: {.column width="60%" .img-up-50}
+
+::: {.r-stack }
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![](img/class7/regions_1.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![](img/class7/regions_2.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+## Conduit fragmentation
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="45%"}
+
+Fragmentation → [upward acceleration]{.alert}
+
+![](img/class7/profile1.png){width=100% .img-up-0 .lightbox}
+
+:::
+
+::: {.column width="55%" .img-up-100}
+![](img/class7/plume1.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+## Gas-thrust region
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="45%"}
+
+- Momentum-driven
+- $\rho_{plume} > \rho_{atm}$
+
+<span style="font-size: 0.5em;"></span>
+
+::: {.fragment data-fragment-index="1"}
+
+::: {style="font-size: 0.8em;"}
+
+- **Deceleration**
+  - Drag, gravity
+
+- **Expansion**
+  - Rapid expansion to reach pressure equilibrium
+
+- **Mixing** → turbulences
+  - Density equilibrium
+  - Thermal equilibrium
+:::
+:::
+
+
+:::
+
+::: {.column width="55%" .img-up-100}
+![](img/class7/plume2.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+<div style="position: absolute; bottom: 240px; left: 460px; width: 250px;">
+  <img src="img/class7/profile2.png" style="width:100%;">
+</div>
+:::
+
+:::: 
+<!-- END COL -->
+
+
+## Sakurajima {background-video="videos/class7/sakurajima.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+## Question 1 {.no-title .center}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center; font-size: 2em;"}
+
+**What if the plume remains [denser]{.alert} than the atmosphere?**
+
+:::
+
+
+## Column collapse
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="45%"}
+
+- Generates **pyroclastic density currents** (PDC)
+- [Lateral]{.alert} deposition system
+
+
+:::
+
+::: {.column width="55%" .img-up-100}
+![](img/class7/plume3.png){width=100% .img-up-0 .lightbox}
+:::
+
+
+
+:::: 
+<!-- END COL -->
+
+
+
+## Question 2 {.no-title .center}
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center; font-size: 2em;"}
+
+**What could allow the plume to [continue rising]{.alert}?**
+
+:::
+
+
+
+## Convective region
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="45%"}
+
+- Buoyancy-driven
+- $\rho_{plume} < \rho_{atm}$
+
+<span style="font-size: 0.5em;"></span>
+
+::: {.fragment data-fragment-index="1"}
+
+::: {style="font-size: 0.8em;"}
+
+- **Decrease of the plume's bulk density**
+  - Entrainment and heating of air
+
+- If mixture becomes **lighter** than ambient air
+  - [Superbuoyancy]{.alert}
+  - Secondary acceleration
+
+- Otherwise: Gravitational collapse
+
+
+:::
+:::
+
+
+:::
+
+::: {.column width="55%" .img-up-100}
+![](img/class7/plume3b.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+<div style="position: absolute; bottom: 240px; left: 460px; width: 250px;">
+  <img src="img/class7/profile3b.png" style="width:100%;">
+</div>
+:::
+
+:::: 
+<!-- END COL -->
+
+
+## Morpho {.center .no-title}
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="33%"}
+
+**Eyjafjallajökull 2011**
+
+![](img/class7/plume_eyja.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="33%"}
+
+**Ruapehu 1996**
+
+![](img/class7/plume_ruapehu.png){width=100% .img-up-0 .lightbox}
+
+:::
+::: {.column width="33%"}
+
+**Cordon Caulle 2011**
+
+![](img/class7/plume_cc.png){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+→ What controls [plume morphology]{.alert}? 
+
+→ [Eruptive]{.alert} vs [atmospheric]{.alert} parameters?
+
+:::
+
+<!-- END COL -->
+
+
+
+## Plume morphology
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="45%"}
+
+![@Degruyter2013](img/class7/plume_morpho.png){width=100% .img-up-0 .lightbox}
+
+::: {style="font-size: 0.8em;"}
+- [Radial]{.alert} ($\alpha$) vs [wind]{.alert} ($\beta$) entrainment
+- [Mass eruption rate]{.alert} [kg s^-1^]
+  - Function of [plume height]{.alert} [km] H^4^
+- [Wind velocity]{.alert}
+
+$$\Pi = \frac{\overline{N}H}{1.8\overline{v}} \left(\frac{\alpha}{\beta}\right)^2$$
+
+- N: Buoyancy frequency
+:::
+
+:::
+
+::: {.column width="55%" .img-up-100}
+![](img/class7/plume3b.png){width=100% .img-up-0 .lightbox}
+:::
+
+
+:::: 
+<!-- END COL -->
+
+
+
+## Umbrella region
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="45%"}
+
+- Lateral wind advection
+- $\rho_{plume} = \rho_{atm}$
+
+<span style="font-size: 0.5em;"></span>
+
+::: {.fragment data-fragment-index="1"}
+
+::: {style="font-size: 0.8em;"}
+
+- Momentum overshoot
+- Gravity current
+- Spreading at level of neutral buyancy
+
+
+:::
+:::
+
+
+:::
+
+::: {.column width="55%" .img-up-100}
+![](img/class7/plume4.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+<div style="position: absolute; bottom: 240px; left: 460px; width: 250px;">
+  <img src="img/class7/profile4.png" style="width:100%;">
+</div>
+:::
+
+:::: 
+<!-- END COL -->
+
+## Umbrella cloud {background-image="img/class7/tonga-eruption-jan-15-2022.gif" background-size="cover" .no-title}
+
+::: {.notes}
+Hunga Tonga–Hunga Haʻapai , January 15 2022
+
+Source: https://appliedsciences.nasa.gov/media/4618
+:::
+
+# Pyroclastic density currents {background-color="#2F4647"}
+
+
+## PDC Generation
+
+Lack of buoyancy → **pyroclastic density currents** (PDC)
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="70%"}
+![@Chazot2017](img/class7/pdc_init.png){width=100% .img-up-0 .lightbox}
+
+:::
+::: {.column width="30%"}
+::: {.fragment }
+![](img/class7/Convective%20vs%20collapsing.png){width=100% .img-up-0 .lightbox}
+
+:::
+:::
+:::: 
+<!-- END COL -->
+
+<!-- ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![@Chazot2017](img/class7/pdc_init.png){width=70% .img-up-0 .lightbox}
+::: -->
+
+::: {.notes}
+**Problem**
+
+- Multiple [triggering]{.alert} mechanisms
+- Multiple [emplacement]{.alert} mechanisms
+- **Which can happen simultaneously**!!!
+
+= Very complex phenomenon
+:::
+
+
+## Sarychev {background-video="videos/class7/sarychev.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+::: {.notes}
+On June 12, 2009, a fortuitous orbit of the International Space Station (ISS) made it possible for an astronaut on board to capture Sarychev Volcano in the early stages of eruption. The volcano is located on the northwestern end of Matua Island, which is part of the Kuril Islands, a chain of 56 islands northeast of Japan. 
+
+Source: https://svs.gsfc.nasa.gov/11446
+:::
+
+## MSH {background-video="videos/class7/msh.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+::: {.notes}
+Source: https://www.youtube.com/watch?v=rD-RldBQx7U
+:::
+
+## Unzen {background-video="videos/class6/unzen.mp4" background-video-loop="true" background-video-muted="true" .no-title}
+
+## Emplacement mechanisms
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+::: {style="font-size: 0.8em;"}
+- Complex mixtures of gases and solids
+  - 200°C to 700°C
+  - 50 to 700 km/h
+  - Runout: 10's to 100's km
+  - Affected by [topography]{.alert}
+- 2 end-members: 
+  - [pyroclastic surges]{.alert}  
+  - [pyroclastic flows]{.alert}
+:::
+:::
+
+::: {.column width="60%"}
+![@Kelfoun2022](img/class7/pdc_kelfoun.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+> “It is . . . unrealistic to hope that all flowage deposits can be conveniently classed into either category and that a single set of transport and depositional processes would apply to each case.”
+
+# Pyroclastic deposits {background-color="#2F4647"}
+
+## Pyroclastic deposits: [Size]{.alert}
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="30%"}
+::: {style="font-size: 0.8em;"} 
+**Size**
+
+- Size class(es)
+
+:::
+:::
+
+::: {.column width="70%"}
+
+
+::: {layout-nrow=1}
+
+![[Source](https://az.wikipedia.org/wiki/Fayl:VolcanicBombMojaveDesert.JPG)](img/class7/particle_size-01.png){.lightbox}
+
+![Source: J. Alean](img/class7/particle_size-02.png){.lightbox}
+
+![Source: USGS](img/class7/particle_size-03.png){.lightbox}
+
+:::
+::: {style="font-size: 0.8em;"}
+
+| Category         | Diameter |
+|------------------|-----------------------|
+| Fine ash         | < 0.063 mm            |
+| Coarse ash       | 0.063 – 2 mm          |
+| Fine lapilli     | 2 – 16 mm             |
+| Coarse lapilli   | 16 – 64 mm            |
+| Blocks/Bombs     | > 64 mm               |
+:::
+
+
+:::
+:::: 
+<!-- END COL -->
+
+
+## Pyroclastic deposits: [Sorting/componentry]{.alert}
+
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="30%"}
+::: {style="font-size: 0.8em;"} 
+
+**Sorting**/**Componentry**
+
+- Variability of size
+  - Well sorted
+  - Poorly sorted
+- Componentry 
+  - Juvenile, lithic, crystals
+  - Pristine vs altered
+  - Fluidal vs angular
+  - Shiny vs mat
+
+:::
+:::
+
+::: {.column width="70%"}
+
+
+![@Lockwood2010](img/class7/lockwood_pyro-01.png){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+## Pyroclastic deposits: [Texture]{.alert}
+
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="30%"}
+::: {style="font-size: 0.8em;"} 
+
+
+**Texture**
+
+- Massive vs layered
+- Class supported vs matrix supported
+
+**Vertical structures**
+
+- Grading
+
+**Sedimentary structures**
+
+- Plane parallel
+- Cross bedding
+- Erosional contacts
+
+:::
+:::
+
+::: {.column width="70%"}
+
+
+![@Lockwood2010](img/class7/lockwood_pyro-02.png){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+## Flow vs fall 1 {background-image="img/class7/fall_vs_flow1.png" background-size="cover" .no-title}
+## Flow vs fall 2 {background-image="img/class7/fall_vs_flow2.png" background-size="cover" .no-title}
+
+## Tephra fallout
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="55%"}
+::: {style="font-size: 0.8em;"}
+
+**Wind advection** → ± [aerodynamic filter]{.alert}
+
+- **[Coarse]{.alert} particles**
+  - Fall close to the vent
+  - Have short atmospheric residence time
+
+- **[Fine]{.alert} particles**
+  - Are carried away by the wind
+  - Have long atmospheric residence time
+
+::: {.fragment data-fragment-index="1"}
+
+**Deposits are**
+
+- [Well-sorted]{.alert}
+- [Massive]{.alert}, clast-supported
+- [Plane parallel]{.alert}, draping the topography
+
+:::
+
+:::
+
+:::
+
+::: {.column width="45%" .img-up-50}
+
+::: {.r-stack .stack-top}
+::: {.fragment .fade-out data-fragment-index="1"}
+::: {layout-col=1}
+![Sakurajima - @Takishita2024](img/class7/sakurajima.png){width=100% .img-up-0 .lightbox}
+
+![Shinmoedake - USGS](img/class7/shinmoedake.jpeg){width=100% .img-up-0 .lightbox}
+:::
+:::
+
+::: {.fragment data-fragment-index="1"}
+![Layer 3, Cotopaxi volcano](img/class7/cotopaxi_strati.jpeg){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+
+## Tephra fallout: [Isopach]{.alert}
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="35%"}
+
+::: {style="font-size: 0.8em;"}
+- **Isopach** = contours of [equal thickness]{.alert}
+- **Sedimentation regime** linked to [particle size]{.alert}
+- **Consequence** → [exponential decrease]{.alert} of deposit thickness
+  - **[Deposit volume]{.alert}**
+
+:::
+
+::: {.fragment }
+![](img/class7/volume.png){width=100% .img-up-0 .lightbox}
+:::
+
+
+:::
+
+::: {.column width="65%"}
+![](img/class7/isopach_isopleth-01.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+
+
+## Tephra fallout: [Isopleth]{.alert}
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="35%"}
+
+::: {style="font-size: 0.8em;"}
+- **Isopleth** = contours the [maximum distance]{.alert} reached by a particle of a [given size]{.alert}
+- Isopleth **size/geometry** reflect [plume height]{.alert} and [wind]{.alert}
+  - **Width**: [Plume height]{.alert}
+  - **Length** [Wind speed]{.alert}
+
+::: {.fragment }
+- **Consequence:**
+  - **Isopleth geometry** → **[Plume height]{.alert}**
+:::
+
+:::
+
+
+:::
+
+::: {.column width="65%"}
+![](img/class7/isopach_isopleth-02.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+## Reading tephra fallout deposits
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="33%"}
+![](img/class7/section_1.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="33%"}
+::: {.fragment }
+![](img/class7/section_2.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+::: {.column width="33%"}
+::: {.fragment }
+![](img/class7/section_3.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+:::: 
+<!-- END COL -->
+
+## Pyroclastic [flow]{.alert} deposits
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="52%"}
+
+::: {style="font-size: 0.8em;"}
+- **Deposits**
+  - [Massive]{.alert}, [poorly-sorted]{.alert}
+  - Follow [topography lows]{.alert}
+
+- **Block and ash flows** → [dome collapse]{.alert}
+  - Dome fragments, angular
+  - Short runout
+
+::: {.fragment data-fragment-index="1"}
+- **Pumice flows** → [instable/collapsing Plinian column]{.alert}
+  - Pumice rich, usually rounded
+  - [Ignimbrite]{.alert} → welding
+:::
+
+:::
+
+
+:::
+
+::: {.column width="48%"}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![Tarawera. [Source](https://www.geological-digressions.com/block-and-ash-flows/)](img/class7/BAF-tarawera.jpg){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![Changbaishan (China/DPRK)](img/class7/_Changbaishan%20-%20144%20of%20226.jpeg){width=80% .img-up-0 .lightbox}
+:::
+
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+
+## Pyroclastic [surge]{.alert} deposits
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="52%"}
+
+::: {style="font-size: 0.8em;"}
+- **Deposits**
+  - [Wave form]{.alert}/[crossbed]{.alert} facies
+  - Erosional surfaces
+  - Evolve with distance from the vent
+  - [Poorly-sorted]{.alert}
+  - Can [overcome topography]{.alert}
+:::
+
+![](img/class7/surge_lockwood_cartoon.png){width=100% .img-up-0 .lightbox}
+
+:::
+
+::: {.column width="48%"}
+
+::: {.r-stack .stack-top}
+
+![Surge deposit around Vesuvius. @Lockwood2010)](img/class7/surge_lockwood.png){width=100% .img-up-0 .lightbox}
+
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+
+
+
+## Comparison of pyroclastic deposits
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+**Relationship to topography**
+
+![](img/class7/fall_flow_comparison-01.png){width=60% .img-up-0 .lightbox}
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**Emplacement dynamics**
+
+![](img/class7/fall_flow_comparison-02.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+
+
+
+# Take home messages {background-color="#2F4647"}
+
+## Summary {.scrollable}
+
+
+### Fragmentation
+
+> Fragmentation is the process of tearing apart magma into **pyroclasts**. When the deformation rate in the conduit is sufficiently low and/or the magma sufficiently fluid, **ductile** fragmentation stretches, thins and tears appart magma. This is what happens in Hawaiian fountains. In contrast, if the decompression rate and/or magma viscosity are sufficiently high, the rate of deformation in the conduit caused by bubble growth might exceed the structural relaxation time of the magma, in which case a **brittle** fragmentation occurs.
+
+
+### Driver of fragmentation
+
+> Two end-members mechanism can explain explosive eruptions. On the one hand, **rapid acceleration** represents a bottom-up mechanism usually caused by a rapid volatile exsolution in the magma reservoir and is associated with **heterogeneous** bubble nucleation. On the other hand, **rapid decompression** is a top down process caused by a sudden pressure drop (e.g., dome or flank collapse), which triggers **homogeneous** bubble nucleation. As always, reality is never one or the other, and an eruption might fluctuate between these two extremes.
+
+<span style="font-size: 0.5em;"></span>
+
+## Summary {.scrollable}
+
+### Above the vent
+
+> Above the fragmentation layer, the eruptive mixture continues to accelerate in the conduit, and is usually composed of **juvenile** and **lithic** fragments within hot gas. At the vent outlet, the mixture possesses a vertical momentum (**gas thrust region**) will decelerate abruptly due to the atmosphere. In order to equilibrate density and temperature, turbulent mixing will develop.
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+### Plume stability
+
+> If the plume remains at a higher density than the atmosphere, it will collapse into a **pyroclastic density current**. But at the right conditions, the plume might become lighter than the atmosphere (→**superbuoyancy**) and accelerate upwards. Depending on **eruptive** (→ mass eruption rate, exit velocity, ...) and **atmospheric** properties (e.g., wind speed), the plume can develop into a strong plume - in which case an umbrella cloud will form - or intermediate to weak, bent-over plumes.
+
+## Summary {.scrollable}
+
+### Tephra fall deposits
+
+> Fallout deposits are wind-advected and, therefore, "aerodynamically-filtered" by the atmosphere. The consequence is that i) the thinning rates of the deposits can be constrained and used to compute the **deposit volume** and ii) the geometry of isopleth can help calculating the **plume height**. Fallout deposits are well sorted, massive, and drape the topography.
+
+### Pyroclastic density currents (PDC)
+
+> PDC are lateral, gravity-driven mechanisms resulting in the complex emplacement of mixture of hot gas and particles. Several phenomena can cause PDCs, and their deposition mechanisms can be classified in two end members. **Pyroclastic flows** represent the dense, basal, laminar portion of the flow usually constrained in topographic lows and producing massive, poorly sorted deposits (e.g., block and ash flows, pumice flows). **Pyroclastic surges** represent the upper, turbulent and dilute part of the PDCs, which can overcome topographic obstacles and usually results in poorly sorted deposits that show sedimentary aggradating structures (e.g., dunes, cross bedding).
+
+# References {background-color="#2F4647"}
+
+## Bibliography {.scrollable}
+
+
+::: {#refs}
+::: 
