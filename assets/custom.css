@@ -113,3 +113,16 @@ a {
   color: #d86405 !important;
 } 
 
+.bg {
+  margin: 0 -0.2em;
+  padding: 0em 0.2em;
+  border-radius: 0.3em 0.15em;
+  background: transparent;
+  background-image: linear-gradient(
+    to right,
+    rgba(#d86405, 0.5) 4%,
+    rgba(#d86405, 0.4) 96%
+  );
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}

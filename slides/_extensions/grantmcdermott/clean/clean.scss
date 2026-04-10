@@ -180,6 +180,14 @@ $selection-bg: $bg_light !default;
   color: #67b06a;
 }
 
+.alert-red {
+  color: #d7191c;
+}
+
+.alert-purple {
+  color: #9a26b0;
+}
+
 .fg {
   color: var(--col, $jet);
 }

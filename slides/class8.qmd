@@ -1,0 +1,1088 @@
+---
+title: "Volcano morphology & eruption classification"
+subtitle: "Class 8 - Making sense of this mess"
+date: "April 13, 2026"
+
+
+# suppress-bibliography: true
+--- 
+
+## From depth → surface
+
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="30%"}
+
+::: {style="font-size: 0.8em;"}
+
+- [Surface expression]{.alert} is the result of a **long journey**
+- [Diversity]{.alert} of eruptive [styles]{.alert}, [products]{.alert}, [morphologies]{.alert} etc...
+:::
+
+:::
+
+::: {.column width="70%" .img-up-75}
+![](img/class8/section.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+## Today's objectives
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+> To be useful, a classification must be as simple as possible; above all, it must be useable in the field. - C. F. Park, Jr 1964
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+> The purpose of classification is not to set forth final and indisputable truths, but rather to afford stepping stones towards better understanding – LC Graton (1880-1970)
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+::: {.fragment data-fragment-index="1"}
+::: {style="font-size: 0.8em;"}
+
+**How can we classify**
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+- **[Volcanoes]{.alert}?**
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+- **[Eruptions]{.alert}?**
+
+:::
+:::: 
+
+
+<!-- END COL -->
+:::
+:::
+
+
+
+
+## Svartsengi  {background-image="img/class8/rekja.jpg" background-size="cover" .no-title}
+
+::: {.notes}
+
+**What is a volcano?**
+
+Svartsengi volcanic system
+
+:::
+
+## Pu‘u ‘Ō‘ō {background-image="img/class8/kila.jpg" background-size="cover" .no-title}
+
+::: {.notes}
+
+**What is an eruption?**
+
+61 episodes
+
+- Eruptions vs episode vs phase
+
+:::
+
+
+# Morphology of volcanic landforms {background-color="#2F4647"}
+
+## Common volcanic landforms {background-image="img/class8/morpho-01.png" background-size="contain" .no-title}
+
+::: {.notes}
+- Mauna Loa
+- Fujisan
+- Paricutin (Mexico, 1943-1952, credit unknown)
+- Puy de Dôme (https://www.clermontauvergnevolcans.com/)
+- Diamond Head (200k y)
+- Ukinrek (Alaska, 1977, credit Chris Nye / USGS)
+- Lake Coatepeque (El Salvador, 72k-50k ago)
+:::
+
+## Why do volcanic landforms look so different?
+
+→ **Try connecting [shape]{.alert} to [physical processes]{.alert}**
+
+
+::: {.fragment }
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+**Some we have seen:**
+
+- Lava type
+- Temperature
+- Gas
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**Others from intuition:**
+
+- **Context**
+- Influence of [water]{.alert}?
+  - Which source?
+- [Monogenetic]{.alert} vs [polygenetic]{.alert}?
+:::
+:::: 
+<!-- END COL -->
+
+:::
+
+
+## Volcanic landforms
+
+
+::: {layout-nrow=2}
+![](img/class8/morpho-02.png){width=20% .img-up-0 .lightbox}
+![](img/class8/morpho-03.png){width=20% .img-up-0 .lightbox}
+![](img/class8/morpho-04.png){width=20% .img-up-0 .lightbox}
+![](img/class8/morpho-08.png){width=20% .img-up-0 .lightbox}
+![](img/class8/morpho-05.png){width=20% .img-up-0 .lightbox}
+![](img/class8/morpho-07.png){width=20% .img-up-0 .lightbox}
+![](img/class8/morpho-09.png){width=20% .img-up-0 .lightbox}
+![](img/class8/morpho-10.png){width=20% .img-up-0 .lightbox}
+![](img/class8/morpho-06.png){width=20% .img-up-0 .lightbox}
+:::
+
+## What does morphology tell us?
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+::: {style="font-size: 0.8em;"}
+
+
+- Morphology = [time-integrated]{.alert} signal of all eruption styles during the volcano's history
+
+::: {.fragment data-fragment-index="1"}
+- Directly linked to [physical processes]{.alert}
+:::
+
+::: {.fragment data-fragment-index="2"}
+- [Several morphologies]{.alert} can constitute a single volcano
+:::
+
+::: {.fragment data-fragment-index="3"}
+- Difference between 
+  - [monogenetic]{.alert} → one vent per eruption and 
+  - [polygenetic]{.alert} → eruptions from ± central crater
+:::
+
+
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment data-fragment-index="1" .fade-out}
+![Types of volcanoes. Schematic profiles are vertically exaggerated by 2:1 (colored fill) and 4:1 (black fill). @Simkin2010](img/class8/morpho_simkin.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1" .fade-in-then-out layout-nrow=2}
+
+![](img/class8/morpho-03.png){width=80% .img-up-0 .lightbox}
+![](img/class8/morpho-02.png){width=80% .img-up-0 .lightbox}
+
+:::
+
+::: {.fragment data-fragment-index="2" .fade-in-then-out}
+![](img/class8/etna_summit.jpg){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="3" .fade-in-then-out layout-nrow=2}
+
+![](img/class8/morpho-03.png){width=80% .img-up-0 .lightbox}
+![](img/class8/morpho-05.png){width=80% .img-up-0 .lightbox}
+
+:::
+:::
+:::
+:::: 
+<!-- END COL -->
+
+## Shield volcanoes
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+::: {style="font-size: 0.8em;"}
+**Properties**
+
+- Polygenetic
+- Broad, low slopes
+- Large footprint
+- Mostly built by lava flows
+
+::: {.fragment data-fragment-index="1"}
+
+**Processes**
+
+- Lava flow properties?
+- Lava flow length?
+- Degassing efficiency?
+:::
+:::
+
+:::
+
+::: {.column width="60%"}
+
+::: {.r-stack .stack-top}
+::: {.fragment data-fragment-index="1" .fade-out}
+![Schematic cross section of a typical Hawaiian shield volcano. @lockwood2022_volcanoes](img/class8/lockwood_shield.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![The Big Island of Hawaii from ISS (credit NASA)](img/class6/big_island.jpg){width=100% .img-up-0 .lightbox}
+:::
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+## Strato/composite volcanoes
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+::: {style="font-size: 0.8em;"}
+**Properties**
+
+- Polygenetic
+- Conical shape
+- Large footprint
+- Mostly built by lava flows
+- Often [composite]{.alert} → multiple morphologies
+
+::: {.fragment data-fragment-index="1"}
+
+**Processes**
+
+- Lava flow properties?
+- Lava flow length?
+- Degassing efficiency?
+:::
+:::
+
+:::
+
+::: {.column width="60%"}
+
+::: {.r-stack .stack-top}
+::: {.fragment data-fragment-index="1" .fade-out}
+![Anatomy of a strato/composite volcano. @lockwood2022_volcanoes](img/class8/lockwood_strato.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1" }
+![Mayon volcano in the Philippines (credit Wikipedia).](img/class6/mayon.jpg){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+
+2 names for same volcano morphology
+
+Stratovolcano → emphasizes the layered structure (strata)
+Composite volcano → emphasizes the composite nature (different materials)
+:::
+
+
+## Calderas
+
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+::: {style="font-size: 0.8em;"}
+**Properties** 
+
+- Polygenetic
+- [Gravitational collapse]{.alert} when reservoir is emptied
+- **Small** → summit reservoir
+- **Large** 
+  - Long-term maturation of a [large reservoir]{.alert} 
+  - Feeds one or multiple volcanoes
+  - [Ignimbrites]{.alert} = large pumice PDCs [<i class="fa-solid fa-lightbulb"></i>](class7.html#/pdc-generation)
+
+:::
+
+:::
+
+::: {.column width="60%"}
+
+::: {.r-stack .stack-top}
+::: {.fragment data-fragment-index="1" .fade-out}
+![Formation of a large-scale explosive caldera. @lockwood2022_volcanoes](img/class8/lockwood_caldera_collapse.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1" }
+![Caldera formation cycle. @BouvetDeMaisonneuve2021](img/class8/bdm_caldera.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+::: {style="font-size: 0.8em;"}
+::: {.fragment data-fragment-index="1"}
+
+**Processes**
+
+- Conditions of magma reservoir emplacement? [<i class="fa-solid fa-lightbulb"></i>](class4.html#/conceptual-framework-for-stability-1)
+:::
+:::
+
+## Domes
+
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+::: {style="font-size: 0.8em;"}
+**Properties**
+
+- Polygenetic (→ composite) or monogenetic 
+- Smooth shapes
+- Younger domes not necessarily at the summit
+
+::: {.fragment data-fragment-index="1"}
+
+**Processes**
+
+- Rheology?
+  - Rhyolitic domes?
+  - Dacitic domes?
+  - Andesitic domes?
+:::
+:::
+
+:::
+
+::: {.column width="60%"}
+
+
+![Anatomy of a composite volcano made up of high-silica domes, pyroclastics, and related debris. @lockwood2022_volcanoes](img/class8/lockwood_domes.png ){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+
+
+## Cones
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+::: {style="font-size: 0.8em;"}
+**Properties**
+
+- Monogenetic
+- Scorias/pumice cones
+- Alternation of
+  - Fallout + PDC (proximal)
+  - Lava flows
+- Can be [breached]{.alert} → lava flow
+- Can be [welded]{.alert} → fountains
+:::
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%" .img-up-50}
+
+![Types of "dry" volcanic cones. @lockwood2022_volcanoes](img/class8/lockwood_cones2.png){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+## Hydrovolcanism
+
+::: {style="font-size: 0.8em;"}
+
+Contrast between ["dry"]{.alert} and ["wet"]{.alert} eruptions → **sweet spot** in ratio of water/magma
+
+:::
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+
+![Scaled kinetic energy relative to the initial melt thermal energy is shown as a function of water/magma mass ratio. @Karátson2025, after @Sheridan1983](img/class8/karatson_hydro.png){width=100% .img-up-0 .lightbox}
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack .stack-top}
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![@Chazot2017, after @Sheridan1983](img/class8/chazot_hydro.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@lockwood2022_volcanoes](img/class8/lockwood_cones.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+## Erosional features
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="33%"}
+![Erosion of a composite volcano. @lockwood2022_volcanoes](img/class8/lockwood_erosion_strato.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="38%"}
+![Erosion of cinder cone and a lava flow in a desert environment. @lockwood2022_volcanoes](img/class8/lockwood_erosion_lava.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="28%" .img-up-50}
+![Erosion and tectonic subsidence of an oceanic shield volcano. @lockwood2022_volcanoes](img/class8/lockwood_erosion_shield.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+# Eruptive styles {background-color="#2F4647"}
+
+## Lacroix
+
+::: {style="font-size: 0.7em;"}
+
+| Class   | Description   |
+|:---|:--------------------------|
+| **[Hawaiian]{.alert}**  | Effusive eruptions of lava with little or no explosive activity apart from lava fountaining. Primarily basaltic. Originate at fissure vents. Associated with building of shield volcanoes and flood-basalt plains. |
+| **[Strombolian]{.alert}**   | Moderately explosive eruptions producing cinder, bombs, and ash which are initially incandescent as they leave the vent. Blasts often periodic, associated with bursting of very large gas bubbles in the vent. Typically basaltic and andesitic, with steam-rich light-colored ash clouds.   |
+| **Violent Strombolian**   |  Eruptions resembling those of “normal” Strombolian activity, but producing notably larger quantities of fine ash, perhaps due to greater involvement of groundwater.  |
+| **[Vulcanian]{.alert}**   | Moderate to violent ejection of solid fragments of cold rock, or of solid, recently hardened lava . Associated with the clearing of conduits, often plugged with domes. Blast clouds tend to be notably darker (more ash and less steam rich) than in the case of Strombolian eruptions. In addition to numerous blocks, large amounts of ash are produced.  |
+| **Surtseyan**   | Basaltic phreatomagmatic eruptions taking place in shallow water. Often rhythmic, like Strombolian eruptions, with largely white eruption clouds of dense steam.   |
+| **Subplinian**   | Weaker Plinian eruptions   |
+| **[Plinian]{.alert}**   |  Highly violent eruption of large amounts of pumice and ash, generally associated with PDCs. Airfall pumice beds and ash-flows, sometimes including ignimbrites, are characteristic. Caldera collapse is often associated with Plinian eruptions. Eruption columns 20–55 km high penetrate the stratosphere, injecting large quantities of water and sulfur aerosols into the upper atmosphere.  |
+| **Phreatoplinian**   | Plinian eruptions taking place through shallow bodies of water. Abundance of ash, accretionary lapilli, pyroclastic surge beds, etc., is much greater in Phreatoplinian deposits than in Plinian deposits. PDCs in such eruptions are extremely powerful and highly mobile.   |
+
+**[Orange]{.alert}** → part of the original early 20th century Lacroix classification. **Blue** → added later in the 70s
+
+:::
+
+## Eruption style 1 {background-image="img/class8/eruption_style-01.png" background-size="cover" .no-title}
+## Eruption style 2 {background-image="img/class8/eruption_style-02.png" background-size="cover" .no-title}
+
+## Rittman (1962)
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+![Height of lava fountains  (light red) and lava  effusion rates (dark red) plotted against time.](img/class8/classification_rittman-01.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![Triangles = vent clearing, circles = PDC, dots = ash, clear = no ash](img/class8/classification_rittman-02.png){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+**Problem**: How to infer this for [past eruptions]{.alert} from the stratigraphy?
+
+## Geze (1964)
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+- Graphical representation of Lacroix
+- Based on  the proportion of gases, solids, and liquids erupted.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![](img/class8/classification_geze.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+## Walker (1973)
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+![The F axis is  percentage of ejecta in an air fall deposit with a grain size of less than 1 mm, as measured at the 0.01 T<sub>max</sub>](img/class8/classification_walker-01.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![](img/class8/classification_walker-02.png){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+- Framework to study **past eruptions**
+- **Problem**: Only [explosive]{.alert}
+
+::: {.notes}
+Field geologists over a period of decades began to realize that kinds of volcanic activity not recognized by Lacroix must have left the deposits that they were finding and describing.
+:::
+
+## Process-based classification schemes
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+::: {style="font-size: 0.8em;"}
+
+**Attempt to:**
+
+- Be more quantitative
+- Capture the **dynamics of eruptions**
+  - Switches in [eruption styles]{.alert} during one eruption
+- **Problem**: An increasing number of parameters complicates the characterization of the eruption!
+
+:::
+
+:::
+
+::: {.column width="60%"}
+![@Cassidy2018](img/class8/cassidy.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+::: {style="font-size: 0.7em;"}
+> Points a–d represent different eruptive scenarios: a = Ascent controlled (bottom-up), b = Viscosity controlled, c = Exsolved gas accumulation and plug controlled, and d = Decompression-wave controlled. The red lines are pre-eruptive ascent paths and do not represent transitions between effusive and explosive behaviour, where the eruption photo represents a magma reaching the surface. The starting position on the outgassing efficiency axis depends on the magma rheology (composition and crystallinity) and permeability.
+:::
+
+
+# Eruption quantification {background-color="#2F4647"}
+
+
+## Risk equation
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+**Risk = f([Hazard]{.alert}, [Exposure]{.alert-blue}, [Vulnerability]{.alert-green}, [Value]{.alert-red}, [Resilience]{.alert-purple})<sub>x,y,t</sub>**
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+- **[Hazard]{.alert}**: Where? When? What? How big?
+  - Need to estimate the probability of occurrence in space and time
+- **[Exposure]{.alert-blue}**: What? → Population, Buildings, Infrastructures
+- **[Vulnerability]{.alert-green}**: How negatively impacted will exposed elements be?
+- **[Value]{.alert-red}**: How many? → Quantity, Economic value
+- **[Resilience]{.alert-purple}**: How to face, how to reduce the impact ?
+
+## MSH {background-image="img/class8/msh_newspaper.png" background-size="cover" .no-title}
+
+## Volcanic explosivity index
+
+![@Newhall1982](img/class8/VEI_table.png){width=100% .img-up-0 .lightbox}
+
+## VEI: pros and cons
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+- Designed for [communication]{.alert}
+- Based on [tephra volume]{.alert} ± qualitative indicators
+  - Allows quantification of [past eruptions]{.alert}
+
+**Problems**
+
+- Only for explosive eruptions
+- Stepwise
+- Anything missing?
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%" .img-up-75}
+![@Newhall1982](img/class8/vei.png){width=90% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+## Same same but different
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+- **Calbuco 2015: [VEI4]{.alert}**
+  - Hours-days, Height = 15-20 km asl
+
+![[Source](https://www.theguardian.com/world/2015/apr/22/chiles-calbuco-volcano-erupts)](img/class8/colbuco_eyja-01.png){width=100% .img-up-0 .lightbox}
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+- **Eyjafjallajökull: [VEI4]{.alert}**
+  - Weeks-months, Max height = 6-9 km asl
+
+![[Source](https://guidetoiceland.is/travel-iceland/drive/eyjafjallajokull)](img/class8/colbuco_eyja-02.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+
+## Magnitude & intensity
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+**[Intensity]{.alert}**: 
+
+→ $log_{10}(MER\ [kg m^{-2}]) + 3$
+
+**[Magnitude]{.alert}**: 
+
+→ $log_{10}(Mass\ [kg]) - 7$
+
+
+
+:::
+
+::: {.column width="60%"}
+![@Pyle2015a](img/class8/intensity.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+# Global eruptions trends & associated challenges {background-color="#2F4647"}
+
+
+
+## The Holocene eruption record
+
+- [Global Volcanism Program](https://volcano.si.edu) (GVP): Database of Holocene eruptions
+- Provide [global]{.alert}, first order eruption catalogue
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+
+::: {.r-stack }
+
+::: {.fragment .fade-out data-fragment-index="1"}
+![@Simkin2010](img/class8/vei_number.png){width=50% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@Simkin2010](img/class8/vei_duration.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+:::
+
+::: {.notes}
+Median duration is 7 weeks
+:::
+
+
+## Geological vs historical biases
+
+<span style="font-size: 0.5em;">&nbsp;</span>
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="40%"}
+
+::: {style="font-size: 0.8em;"}
+**Historical bias**:
+
+- [Many small eruptions]{.alert} in historical times
+- [Limited record]{.alert} of [large eruptions]{.alert}
+
+**Geological bias**:
+
+- [Larger record]{.alert} of [large eruptions]{.alert}
+- Small eruptions [lost in the stratigraphic record]{.alert} (→ erosion)
+
+:::
+
+:::
+
+::: {.column width="60%"}
+::: {.r-stack .stack-top}
+::: {.fragment data-fragment-index="1" .fade-out}
+![@Simkin2010](img/class8/trends_1.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.fragment data-fragment-index="1"}
+![@Simkin2010](img/class8/trends_2.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+Problem: **bias**
+:::
+
+
+## Eruption frequencies
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+
+
+- Several small eruptions per year
+- Moderate eruptions: every few decades (regional impact)
+- Large eruptions: every century or more
+- ~2 VEI 8 eruptions every 100,000 years
+- In general, large eruptions are preceded by long periods of quiescence
+
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%" .img-up-50}
+
+![@Simkin2010](img/class8/frequency.png){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+::: {.notes}
+
+Impact of low recurrence rates on risk perception?
+
+:::
+
+## [Challenge 1]{.alert}: Uncertainties
+
+::: {.r-stack }
+
+::: {.fragment data-fragment-index="1" .fade-out}
+![@NationalAcademyofSciences2017](img/class8/precursors.png){width=80% .img-up-0 .lightbox}
+:::
+
+::: {.fragment .fade-in-then-out data-fragment-index="1"}
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+**Grindavík**: 3'000 people
+
+![](img/class8/grindavik.jpg){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+**Naples**: 700'000 people
+
+![](img/class8/naples.jpg){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+:::
+
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+::: {.fragment data-fragment-index="2"}
+![](img/class8/decision.png){width=80% .img-up-0 .lightbox}
+:::
+:::
+
+:::
+
+
+## [Challenge 2]{.alert}: Low probability - high impact
+
+- Large eruptions = **Global Catastrophic Risk**
+  - We have never witnessed such an eruption → [how to prepare]{.alert}?
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+::: {.r-stack }
+
+::: {.fragment data-fragment-index="1" .fade-out}
+![@Papale2019](img/class8/papale.png){width=80% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@NationalAcademyofSciences2017](img/class8/GCR.png){width=60% .img-up-0 .lightbox}
+:::
+
+:::
+:::
+
+
+::: {.notes}
+- A global catastrophic risk or is a hypothetical event that could damage human well-being on a global scale
+- Natural hazards: only supervolcanoes and asteroids
+:::
+
+
+# Exercise
+
+## Deposit characterisation
+
+::: {.r-stack }
+
+::: {.fragment data-fragment-index="1" .fade-out}
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+![](img/class8/ex_plume.png){width=100% .img-up-0 .lightbox}
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+![](img/class8/ex_deposit.jpg){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+:::
+
+::: {.fragment data-fragment-index="1"}
+- [Reconstruction of tephra deposits]{.alert} from stratigraphy to [estimate eruption source parameters]{.alert}
+  - Here: Plume height and erupted volume
+- First step towards [eruptive history]{.alert}
+
+![](img/class8/ex_sketch.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+
+
+
+## Isopach & isopleth
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="50%"}
+
+- **Isopach** → contours of equal thickness
+- Compute **deposit volume**
+
+![](img/class7/isopach_isopleth-01.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.column width="50%"}
+
+- **Isopach** → contours of maximum distance of largest clasts (lithics)
+- Compute **plume height**
+
+![](img/class7/isopach_isopleth-02.png){width=100% .img-up-0 .lightbox}
+:::
+:::: 
+<!-- END COL -->
+
+
+## Cotopaxi
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+::: {.r-stack }
+
+::: {.fragment data-fragment-index="1" .fade-out}
+![](img/class4/cotopaxi.jpeg){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+
+- Layer 5 → black scoriaceous lapilli fallout
+- Age of 1,180±80 years B.P.
+- Whole-rock silica content of 58 wt.%
+
+**Objective**
+
+- Estimate [erupted volume]{.alert} & [plume height]{.alert}
+
+:::
+
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+![](img/class8/ex_deposit.jpg){width=100% .img-up-0 .lightbox}
+
+:::
+:::: 
+<!-- END COL -->
+
+## Volume calculation
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+::: {.r-stack }
+
+::: {.fragment data-fragment-index="1" .fade-out}
+![](img/class7/isopach_isopleth-01.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![](img/class8/ex_isopach.png){width=100% .img-up-0 .lightbox}
+:::
+
+
+:::
+
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack }
+
+::: {.fragment data-fragment-index="1" .fade-out}
+![](img/class7/volume.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![](img/class8/ex_volume.png){width=100% .img-up-0 .lightbox}
+:::
+
+:::
+
+
+
+:::
+:::: 
+<!-- END COL -->
+
+::: {.fragment data-fragment-index="2"}
+
+Volume using one exponential segment: $V = \frac{2T_0}{k}$ 
+
+:::
+
+## Plume height
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+::: {.r-stack }
+
+::: {.fragment data-fragment-index="1" .fade-out}
+![@Carey1986a](img/class8/ex_envelopes.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![@Rossi2019](img/class8/ex_rossi1.png){width=100% .img-up-0 .lightbox}
+:::
+
+
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+::: {.r-stack }
+
+::: {.fragment data-fragment-index="1" .fade-out}
+![](img/class7/isopach_isopleth-02.png){width=100% .img-up-0 .lightbox}
+:::
+
+::: {.fragment data-fragment-index="1"}
+![](img/class8/isopach_isopleth.png){width=100% .img-up-0 .lightbox}
+:::
+:::
+
+:::
+:::: 
+<!-- END COL -->
+
+::: {.fragment data-fragment-index="2"}
+
+::: {style="font-size: 0.8em;"}
+
+1. Contour [isopleth]{.alert} for **maximum lithics** ($\rho=2500 kg/m^2$) for **1.6** and **3.2** cm
+2. Estimate [downwind]{.alert} and [crosswind]{.alert} ranges
+3. Report on nomograms of @Rossi2019 and estimate [plume height]{.alert} and [wind speed]{.alert}
+:::
+:::
+
+
+# Take home messages {background-color="#2F4647"}
+
+## Summary {.scrollable}
+
+<span style="font-size: 0.5em;"></span>
+
+### Challenges of "volcano classification"
+
+> The surface expression of magma - be it edifice morphology & landform or eruption style - is the result of a cummulation of physical and chemical processes starting as far as the partial melting of the mantle. All [possible trajectories]{.alert} of magma generation, transportation and storage induce a [diversity of eruptive processes]{.alert} at the surface that is difficult to unify in one single classification scheme.
+
+<span style="font-size: 0.5em;"></span>
+
+
+### Morphology of volcanic landforms
+
+> Volcanic landforms are the time-integrated expression of all possible eruptive styles that have occured during the eruptive history of the volcano. [Polygenetic]{.alert} volcanoes usually concentrate eruptions in a single edifice, building (and destroying) it throughout history (e.g., shield volcanoes, strato/composite volcanoes, calderas). Conversely, [monogenetic]{.alert} volcanism creates a new edifice at each eruption, giving rise to minor landforms (e.g., cones). 
+
+
+## Summary {.scrollable}
+
+<span style="font-size: 0.5em;"></span>
+
+
+### Eruption styles
+
+> The classification of eruptive styles has evolved from qualitative to field-based and process-based schemes, each with advantages and disadvantages. [Qualitative schemes]{.alert} are easy to apply, but are mostly applicable to observed eruptions. [Field-based schemes]{.alert} allow comparing deposits recorded in the stratigraphy but typically focus on explosive eruptions. [Process-based schemes]{.alert} capture eruptions styles in a dynamic way but rely on analitical data that might impeed their generalisation. There is not a *one-to-rule-them-all* approach!
+
+<span style="font-size: 0.5em;"></span>
+
+
+### Eruption quantification
+
+> The role of the volcanologist is mainly to improve our capabilities to [forecast]{.alert} the [size]{.alert} and [frequency]{.alert} of future eruptions, but also to be able to [communicate]{.alert} with a broader audience. These aspects require a [quantification]{.alert} scheme for eruptions. Historically, the [Volcanic Explosivity Index]{.alert} (**VEI**) is the most used, but [magnitude]{.alert} and [intensity]{.alert} scale together represent a more complete picture.
+
+# References {background-color="#2F4647"}
+
+## Bibliography {.scrollable}
+
+
+::: {#refs}
+::: 
