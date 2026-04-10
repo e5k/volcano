@@ -84,17 +84,29 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
   - Chapter 18 - Lava dome eruptions
   - Chapter 27 - Hawaiian and Strombolian Eruptions
 
-### 30 mars: Fragmentation & associated deposits                                                                 
+### 30 mars: Fragmentation & explosive eruptions                                                             
 
 - **Assistant** [Allan Fries](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/allan-fries) & [Carolina Diaz Veccino](https://www.linkedin.com/in/carolinadiazvecino/)
-- **Teaching material:**
-- **TP:** Analogue modelling of density currents
+- **Teaching material:** [HTML](slides/class7.html) - [PDF](slides/class7.pdf)
+- **TP:** Analogue modelling of density currents - [Exercise](exercises/class7/PlumeEntrainment.pdf)
+- **Encyclopedia chapters:** 
+  - Chapter 25 - Magmatic Fragmentation
+  - Chapter 29 - Plinian and Subplinian eruptions
+  - Chapter 33 - Tephra dispersal and sedimentation
+  - Chapter 34 - Pyroclastic fall deposits
+  - Chapter 35 - Pyroclastic density currents: Processes and models
+  - Chapter 36 - Deposits of pyroclastic density currents
 
 ### 13 avril: Volcano morphology & eruption classification                                
 
 - **Assistant** [Riccardo Simionato](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/phd-students/riccardo-simionato) & [Juan Porras Loría](https://www.unige.ch/sciences/terre/en/groups/crustal-deformation-and-fluid-flow/team/phd-students/juan-porras_loria)
-- **Teaching material:**
-- **TP:** Calculation of tephra volumes 
+- **Teaching material:** [HTML](slides/class8.html) - [PDF](slides/class8.pdf)
+- **TP:** Calculation of tephra volumes - [Exercise](tp/tp_class8.qmd)
+- **Encyclopedia chapters:** 
+  - Chapter 13 - Sizes of volcanic eruptions
+  - Chapter 14 - Global Rates of Volcanism and Volcanic Episodes
+  - Chapter 15 - Primary Volcanic Landforms
+  - Chapter 16 - Calderas
 
 ### 20 avril: Case study                                                           
 

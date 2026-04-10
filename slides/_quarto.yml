@@ -10,6 +10,8 @@ format:
     fontawesome: true
     pdf: true
     include-after-body: assets/after-body.html
+    include-in-header:
+      - text: <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
     verticator:
       themetag: 'h1'
       color: ''

@@ -1,5 +1,6 @@
 /.quarto/
 .quarto/
+/_drawings/
 /_site/
 /scripts/
 .Rproj.user

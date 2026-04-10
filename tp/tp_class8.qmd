@@ -1,0 +1,110 @@
+---
+title: "Deposit characterisation"
+subtitle: "Compute erupted volume and plume height from tephra deposits"
+format:
+  html:
+    theme: cosmo
+bibliography: ../slides/assets/volcano-2ndyr.bib
+csl: ../slides/assets/bulletin-of-volcanology.csl
+---
+
+
+## Introduction
+
+The aim of this lab is to apply techniques to quantify eruption source parameters (ESP) from tephra fall deposits. This includes:
+
+- From field measurements at the outcrop level, producing **isopach** and **isopleth maps**;
+- Calculating critical ESP such as plume height and tephra volume 
+
+![](../slides/img/class8/ex_sketch.png){.lightbox}
+
+Compute all parameters and discuss all points that are `highlighted` in the text. The lab uses the tephra fall deposit *Layer 5* of Cotopaxi volcano in Ecuador, which is a black scoriaceous lapilli fallout with an age of 1,180±80 years B.P. and a whole-rock silica content of 58 wt.% [@Barberi1995; @Biass2011]. *Thickness* and *maximum clast* measurements at each outcrop are provided. It is time-consuming to estimate the areas of isopach and isopleth, so use the data provided separately.
+
+You are provided with the following files:
+
+- [Template](assets/class8/class8_template.xlsx) to fill, which includes **isopach data**
+- [A map](assets/class8/ML.pdf) of maximum lithics measurements
+
+::: {.callout-important}
+## Read the instructions!
+
+If something isn't clear, try reading a bit ahead... maybe you will find an answer to all existential questions then!
+
+:::
+
+
+---
+
+## Volume of the tephra fallout deposit 
+
+The volume of tephra deposits is estimated from isopach maps by integrating the area below a curve plotting the **logarithm of the thickness of isopach contours** (y-axis) against the **square-root of the isopach area** (x-axis). On such plots, the exponential segment method of @Fierstein1992 states that a thickness $T$ at any $x$ value can be expressed as (@eq-T):
+
+
+$$
+T(x) = T_{0}e^{-k\sqrt{A}}
+$$ {#eq-T} 
+
+with $T_0$  being the maximum deposit thickness, $k$ the slope of the exponential segment and $\sqrt{A}$ the square root of the isopach area. Based on the assumption of ellipsoidal shapes of isopachs, @Fierstein1992 estimate the volume $V$ as (@eq-V):
+
+
+$$ 
+V = \frac{2T_0}{k^2}
+$$ {#eq-V} 
+
+### Volume calculation 
+
+![Isopach map of Layer 5. These lines show contours of equal deposit thickness in cm.](../slides/img/class8/ex_isopach.png){#fig-layer5 width="60%" .lightbox}
+
+
+Estimate the volume of Layer 5 using the exponential segment method of @Fierstein1992 using the isopach map shown in @fig-layer5
+
+1. Open the template file in Excel and plot the thickness ($cm$) versus the **square-root** of the area ($km$) as a **scatter plot**. Change the y-axis to a **logarithmic** scale
+2. Fit an **exponential trendline** and display its equation to estimate the intercept ($T_0$) and the thinning rate ($k$) as in @eq-V (@fig-trend)
+3. Calculate the `volume` of the tephra fallout deposit using @eq-V
+4. Estimate the corresponding `VEI` using the diagram in @fig-vei from @Newhall1982
+
+
+![Adding a trendline in Excel](img/class8/excel_data.gif){#fig-trend .lightbox}
+
+::: {.callout-tip}
+## Note on Units
+
+$T_0$ as expressed from the equation is now in the same unit as the y-axis. You need to convert it to a unit consistent with the x-axis in order to calculate the volume, which will have the same unit to the cube.
+
+For instance, if both $sqrt(A)$ and $T_0$ are in $km$, then the volume will be in $km^3$.
+:::
+
+![VEI scale according to @Newhall1982](../slides/img/class8/VEI_table.png){#fig-vei .lightbox}
+
+
+
+
+## Plume height
+
+The method of @Carey1986a relies on the construction of theoretical envelopes within which the vertical velocity of the column and the terminal velocity of a clast of specified size and density are equal (@fig-env). Based on this, the crosswind and downwind ranges of isopleth maps can be used to estimate plume height and wind speed (@fig-cwdw). This method was further updated by @Rossi2019 to account for a better parametrisation of physical processes in the plume (e.g., plume rise, settling velocity of particles).
+
+
+![Theoretical envelopes of @Carey1986a](../slides/img/class8/ex_envelopes.png){#fig-env width="60%" .lightbox}
+
+![Crosswind and downwind ranges from isopleth](../slides/img/class8/isopach_isopleth.png){#fig-cwdw width="60%" .lightbox}
+
+ 
+### Plume height calculation 
+
+Calculate the plume height ($km$ above vent) with the method of @Rossi2019 (Fig. [3](#rossi1)). The [provided map](assets/class8/ML.pdf) contains measurements of *maximum lithics* (density of $2500\ kg/m^3$). This method works with isopleth contour values of **1.6** and **3.2** $cm$, so **make sure to contour isopleth accordingly**. Assume a mean sampling elevation of 2500 $m\ asl$. Cotopaxi has an elevation of 5700 $m\ asl$.
+
+1. Contour isopleths on the [provided map](assets/class8/ML.pdf). Make sure you contour values that are presented in Figure [3](#rossi1).
+2. Measure the *downwind* and *crosswind* ranges of the deposit and report them on @fig-ross to estimate a plume height **above mean sampling elevation** (@fig-ht). Convert the height to **amsl** (→ *above mean sea level*).
+3. Calculate the `plume height` and the `wind speed` as an average value of the results obtained from the different plots considered. Please also indicate the associated variation (i.e. ±(max-min)/2). Make sure to subtract the average height of sampling from the height obtained with the nomograms in order to derive the height above the vent.
+
+::: {#fig-ross layout-ncol=2}
+
+![](../slides/img/class8/ex_rossi1.png){.lightbox}
+
+![](../slides/img/class8/ex_rossi2.png){.lightbox}
+
+Graphical method of @Rossi2019 to estimate plume height and wind speed for maximum lithics diameters of 1.6 cm (left) and 3.2 cm (right).
+
+:::
+
+![All levels to be considered when computing plume heights above sea level.](img/class8/heights.png){#fig-ht width="60%" .lightbox}

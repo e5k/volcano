@@ -3,6 +3,7 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
+    - "tp/*.qmd"
     - "!slides/**"
   resources:
     - slides/**
@@ -27,7 +28,7 @@ website:
       
   page-footer:
     background: "#fafafa"
-    center: "© 2025 - [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en) - Sébastien Biass"
+    center: "© 2026 - [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en) - Sébastien Biass"
   # navbar:
   #   right:
   #     - icon: github
