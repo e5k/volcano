@@ -153,6 +153,17 @@ Svartsengi volcanic system
 ![](img/class8/morpho-06.png){width=20% .img-up-0 .lightbox}
 :::
 
+::: {.notes}
+- Mauna Loa
+- Fujisan
+- Paricutin (Mexico, 1943-1952, credit unknown)
+- Puy de Dôme (https://www.clermontauvergnevolcans.com/)
+- Diamond Head (200k y)
+- Ukinrek (Alaska, 1977, credit Chris Nye / USGS)
+- Lake Coatepeque (El Salvador, 72k-50k ago)
+:::
+
+
 ## What does morphology tell us?
 
 <!-- BEGIN COL -->
@@ -357,7 +368,7 @@ Composite volcano → emphasizes the composite nature (different materials)
 :::
 :::
 
-## Domes
+## Domes [<i class="fa-solid fa-lightbulb" style="font-size: 0.7em;"></i>](class6.html#/dome-morphology)
 
 
 <!-- BEGIN COL -->
@@ -476,7 +487,7 @@ Contrast between ["dry"]{.alert} and ["wet"]{.alert} eruptions → **sweet spot*
 
 # Eruptive styles {background-color="#2F4647"}
 
-## Lacroix
+## Lacroix [<i class="fa-solid fa-lightbulb" style="font-size: 0.7em;"></i>](class1.html#/françois-alfred-lacroix-fr-18631948)
 
 ::: {style="font-size: 0.7em;"}
 
@@ -665,7 +676,7 @@ Field geologists over a period of decades began to realize that kinds of volcani
 
 **[Intensity]{.alert}**: 
 
-→ $log_{10}(MER\ [kg m^{-2}]) + 3$
+→ $log_{10}(MER\ [kg s^{-1}]) + 3$
 
 **[Magnitude]{.alert}**: 
 
@@ -852,7 +863,7 @@ Impact of low recurrence rates on risk perception?
 :::
 
 
-# Exercise
+# Exercise {background-color="#2F4647"}
 
 ## Deposit characterisation
 
@@ -900,7 +911,7 @@ Impact of low recurrence rates on risk perception?
 
 ::: {.column width="50%"}
 
-- **Isopach** → contours of maximum distance of largest clasts (lithics)
+- **Isopleth** → contours of maximum distance of largest clasts (lithics)
 - Compute **plume height**
 
 ![](img/class7/isopach_isopleth-02.png){width=100% .img-up-0 .lightbox}
