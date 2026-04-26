@@ -1,0 +1,211 @@
+---
+title: "Borée field camp: mapping volcanic units"
+subtitle: "May 3–8 2026"
+# date: "May 3–8 2026"
+author:
+  - name: Sébastien Biass
+    id: sb
+    orcid: 0000-0002-1919-9473
+    email: sebastien.biasse@unige.ch
+    affiliation: 
+      - name: Bureau 103, Bâtiment des Maraîchers
+  - name: Luca Caricchi
+    id: lc
+    orcid: 0000-0001-9051-2621
+    email: luca.caricchi@unige.ch
+    affiliation: 
+      - name: Bureau 707, Bâtiment des Maraîchers
+
+# suppress-bibliography: true
+--- 
+
+## Practical information
+
+<!-- BEGIN COL -->
+:::: {.columns} 
+::: {.column width="48%"}
+
+- Centre d'Hébergement du Genestou
+- Le Genestoux, 07310 Borée, France
+
+::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
+![](img/boree/qr.png){width=60% .img-up-0 .lightbox}
+:::
+
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5596.670671851979!2d4.245162162362291!3d44.89799527749235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12b4d2938a4b5e35%3A0xf903027f2b64c002!2sCentre%20d&#39;H%C3%A9bergement%20du%20Genestou!5e1!3m2!1sen!2sch!4v1777019465826!5m2!1sen!2sch" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+:::
+:::: 
+<!-- END COL -->
+
+
+## Accommodation
+
+**Sleeping in dormitory rooms**:
+
+- Bring your own sleeping bag
+- Bring your own towel
+- Room for working and relaxing
+- Breakfast and dinner are provided
+
+
+# Course's objectives {background-color="#2F4647"}
+
+## Learning outcomes
+
+- Geological history of Massif Central, and its association with the alpine orogeny
+- Introduction to [phreatic]{.alert} / [phreato-magmatic]{.alert} activity
+- Mapping with [non-parallel]{.alert} units and [unconformities ]{.alert} in lateral directions
+- Uplift and erosion
+- How to [interpolate]{.alert} between outcrops
+- Geological identification of different units based on mineralogy and texture
+- [Structural]{.alert} measurements (e.g., dip and strike)
+
+## Field area
+
+**Five units to be mapped:**
+
+::: {style="font-size: 0.8em;"}
+1. Basement
+2. Lava flow
+3. Lava domes
+4. Scoria deposit
+5. Tuff deposits
+:::
+
+- Part of the mapping area is farmland. The farmers are made aware of your presence by the
+Mairie, but [please respect their crops by walking along the boundaries]{.alert}.
+- There are also some private properties in the area (i.e., houses and gardens), so make sure
+that [you respect these boundaries]{.alert}.
+<!-- - You will be given two empty maps, one for field and one for the assessment. -->
+
+## Assessment
+
+1. **Geological map**
+2. **Two scaled cross-sections**
+3. **Two-page report**
+
+::: {style="font-size: 0.8em;"}
+  - [Geodynamic context]{.alert}: Summary of the geological history
+  - [Lithological description]{.alert}: Description of the units in the field mapping area
+  - Geological stratigraphy with age
+  - Interpretation of evolution of magmatism
+:::
+
+**Important**
+
+::: {style="font-size: 0.8em;"}
+  - This course is **not graded**: [it is more important for you to test your skills and imagination than having the right answer!]{.alert}
+  - Geological **interpretation** → [no right answer!]{.alert}
+:::
+
+# In the field {background-color="#2F4647"}
+
+
+## Mapping and taking notes
+
+::: {style="font-size: 0.8em;"}
+
+- Mechanical pencil with lead, a strong eraser, coloured pencils, and a sharpener!
+- Plastic bag for notebook to protect from rain
+
+<span style="font-size: 0.25em;"></span>
+
+- Good notes include:
+  - Date / Location / Orientation
+  - One page for [observations]{.alert} (e.g., colour, texture, size)
+  - One page for [interpretations]{.alert} (e.g., mineralogy, rock type, deposit type)
+
+- Good sketches include:
+  - Date / Location (GPS) / Orientation / Scale
+  - Differentiate [observation]{.alert} from [interpretation]{.alert}
+
+<span style="font-size: 0.25em;"></span>
+
+- Each time you discover a new unit, you must **describe it and characterise it** (i.e., what is unique)
+
+:::
+
+## Mapping and taking notes
+
+::: {style="font-size: 0.8em;"}
+
+- Map using boundaries and [lines of topography]{.alert}
+- Mark [observations]{.alert} / outcrops with dark colours
+- Make [interpretations]{.alert} of boundaries between units using light grey pencil
+- Try to map [uphill]{.alert} rather than downhill
+
+<span style="font-size: 0.25em;"></span>
+
+
+- The [Quaternary]{.alert} (i.e., rockfalls) is not a lithology – it is a geological period
+  - you need to map what is under by [interpolating]{.alert}
+- There might not be any outcrops in an area – this can be important for interpretation
+
+<span style="font-size: 0.25em;"></span>
+
+- [Each evening]{.alert}:
+  - check your map and define targets for the following day
+  - summarise and check your notes – perhaps create a glossary
+:::
+
+
+## Safety in the field
+
+- The [weather can be wet and cold]{.alert} → make sure you have relevant clothing and equipment
+- Possibility that [ticks]{.alert} will be present → **wear long trousers**! 
+  - Bring anti-tick sprays
+  - Vaccine recommended for all Swiss residents
+- Two species of poisonous snake present in the Massif Central (Vipera aspic & Vipera berus)
+  - Be aware when approaching piles of rocks
+  - Make some noise with your hammer, wear proper hiking boots that protect the ankles
+- Please inform us if you have any [allergies]{.alert} to food or animals
+
+## Safety in the field
+
+- When using a hammer on hard rocks it is important to have eye protection
+- Always carry your high-visibility jacket
+- Download the [EchoSOS](https://echosos.com/fr/) mobile app
+- When we are in the field, we will share each others phone numbers. Let us know if this is an issue
+
+# Week schedule {background-color="#2F4647"}
+
+## Schedule: Sunday 3rd May
+
+**Important**: [Bring lunch for 2 days!]{.alert}
+
+- Depart Maraîchers at 8:00
+- Break at service station at 10:00 (30 minutes) – Aire de Communay Nord (WC & Café)
+- Arrive at accommodation between 12:00-13:00
+- Lunch there
+- Afternoon: Climb Suc de Sara
+  - Couple of hours, 500-600 m climb
+  - Notebook / hiking gear should be accessible
+  - Introduction to the large-scale geology
+
+## Schedule: Monday 4th May
+
+- Visit of key outcrops, introduction to units and stratigraphy
+- Lunch in the field
+- 15-16:00: Drive to the nearest supermarket
+
+## Schedule
+
+**Tuesday 5th May / Wednesday 6th May**:
+
+- Independent field mapping
+
+**Thursday 7th May**
+
+- Morning: Work on the report
+- Afternoon: Possible visits of outcrops
+- Evening: Group presentation & discussion
+
+**Friday 8th May**
+
+- Drive and switch to structural geology class
