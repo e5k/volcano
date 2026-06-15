@@ -1,6 +1,10 @@
+# Volcanology specific
+/_drawings/
+/_admin/
+
+# Quarto
 /.quarto/
 .quarto/
-/_drawings/
 /_site/
 /scripts/
 .Rproj.user

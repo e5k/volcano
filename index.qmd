@@ -108,17 +108,16 @@ Le programme est amené à changer, veuillez le consulter avant chaque cours.
   - Chapter 15 - Primary Volcanic Landforms
   - Chapter 16 - Calderas
 
-### 20 avril: Case study                                                           
+### 20 avril: Case study - The 2026 Piton de la Fournaise eruption
 
 - **Lecturer:** [Simon Thivet](https://www.unige.ch/sciences/terre/en/groups/physical-volcanology-and-geological-risk/staff/research-associates/simon-thivet)
-- **Assistant**
-- **Teaching material:**
-- **TP:** 
+- **Teaching material:** [PDF](slides/class9_volcano_piton.pdf)
+- **TP:** [Weekly eruption reports](slides/class9_Bulletins_OVPF_2026.pdf) of the Observatoire Volcanologique du Piton de la Fournaise
 
-### 27 avril: TBD                                                                               
+### 27 avril: Seminar on lahars from Pinatubo (Karen Gran) + revision
 
-- **Assistant**
-- **Teaching material:**
+- **Introduction to field camp:** [HTML](slides/class10.html) - [PDF](slides/class10.pdf)
+- **Guest lecture by K. Gran on lahars**: [PDF](slides/Lahars_KGran.pdf)
 - **TP:** Questions / revision / discussion
 
 
