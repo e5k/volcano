@@ -6,6 +6,7 @@
 /.quarto/
 .quarto/
 /_site/
+/exam/
 /scripts/
 .Rproj.user
 .Rhistory
