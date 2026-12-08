@@ -7,8 +7,7 @@
 [![Licence : CC BY-NC-SA 4.0](https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr)
 [![Code : GPL v3 ou ultérieure](https://img.shields.io/badge/Code-GPL--3.0--or--later-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
 [![Réalisé avec Quarto](https://img.shields.io/badge/R%C3%A9alis%C3%A9%20avec-Quarto-75AADB)](https://quarto.org)
-<!-- Après l'archivage sur Zenodo, ajouter le badge DOI, p. ex. :
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24976110.svg)](https://doi.org/10.5281/zenodo.24976110)
 
 
 
@@ -60,6 +59,14 @@ le printemps 2026). Pour consulter ou regénérer une version précédente :
 ```bash
 git checkout 2026
 ```
+
+## Citer ce cours
+
+> Biass, S. (2026). *Volcanologie physique (12T217)* [Matériel de cours]. Université de Genève. Zenodo. <https://doi.org/10.5281/zenodo.24976110>
+
+Ce DOI renvoie toujours à la version la plus récente. Chaque année a aussi son
+propre DOI (printemps 2026 : [10.5281/zenodo.24976111](https://doi.org/10.5281/zenodo.24976111)),
+listé sur la [page Zenodo](https://doi.org/10.5281/zenodo.24976110).
 
 ## Réutilisation et licence
 

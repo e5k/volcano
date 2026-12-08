@@ -1,0 +1,22 @@
+{
+  "title": "Volcanologie physique (12T217)",
+  "upload_type": "lesson",
+  "description": "<p>Matériel du cours <strong>Volcanologie physique</strong> (12T217), 2<sup>e</sup> année du Bachelor en sciences de la Terre, Université de Genève : slides, travaux pratiques et site du cours (<a href=\"https://e5k.github.io/volcano/\">https://e5k.github.io/volcano/</a>).</p><p>Matériel de cours sous licence CC BY-NC-SA 4.0 ; extraits de code et logiciels sous licence GPL-3.0-or-later (voir LICENSE et LICENSE-CODE). Le contenu crédité (figures d'articles et de livres, vidéos) reste soumis aux droits de ses auteurs.</p>",
+  "creators": [
+    {
+      "name": "Biass, Sébastien",
+      "affiliation": "Department of Earth Sciences, University of Geneva",
+      "orcid": "0000-0002-1919-9473"
+    }
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "access_right": "open",
+  "language": "fra",
+  "keywords": [
+    "volcanology",
+    "physical volcanology",
+    "teaching",
+    "open educational resources",
+    "University of Geneva"
+  ]
+}

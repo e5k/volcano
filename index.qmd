@@ -155,3 +155,5 @@ Voici la liste de références principales utilisées pour développer ce cours.
 This course is openly available in the hope it can benefit others. The **course material** is published under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en). This license does not include credited content. Figures taken from articles and books are associated with their references. Video credits can be found in the html version of the slides. All references and credits should be preserved.
 
 Unless specified, any **code snippet and software** is published under a [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl.html) license.
+
+To cite this course: Biass, S. (2026). *Volcanologie physique (12T217)* [Course material]. University of Geneva. Zenodo. [https://doi.org/10.5281/zenodo.24976110](https://doi.org/10.5281/zenodo.24976110). This DOI always points to the latest version; each year is archived with its own DOI.
