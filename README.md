@@ -10,7 +10,7 @@
 <!-- Après l'archivage sur Zenodo, ajouter le badge DOI, p. ex. :
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
 
-<a href="https://fr.wikipedia.org/wiki/Ressources_%C3%A9ducatives_libres"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Global_Open_Educational_Resources_Logo.svg" alt="Ressources éducatives libres" width="120"></a>
+
 
 Matériel du cours **Volcanologie physique** (12T217), semestre de printemps de
 2<sup>e</sup> année du Bachelor en sciences de la Terre du
@@ -75,6 +75,8 @@ Ce cours est librement accessible dans l'espoir qu'il puisse être utile à d'au
 - Sauf mention contraire, les **extraits de code et logiciels** sont publiés
   sous licence [GNU GPL v3 ou ultérieure](https://www.gnu.org/licenses/gpl-3.0.html)
   (`GPL-3.0-or-later`, texte complet : [`LICENSE-CODE`](LICENSE-CODE)).
+
+<a href="https://fr.wikipedia.org/wiki/Ressources_%C3%A9ducatives_libres"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Global_Open_Educational_Resources_Logo.svg" alt="Ressources éducatives libres" width="120"></a>
 
 Logo des ressources éducatives libres : Jonathas Mello,
 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.fr).

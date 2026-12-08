@@ -52,3 +52,5 @@ _site/
 render.log
 /Claude outputs/
 
+README.html
+README_files/
