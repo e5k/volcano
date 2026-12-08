@@ -49,5 +49,6 @@ _site/
 
 # movies
 *.mov
-
+render.log
+/Claude outputs/
 

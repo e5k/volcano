@@ -9,7 +9,7 @@ date: "February 16, 2026"
 
 
 
-# https://e5k.github.io/Volcano/ {background-color="#2F4647" style="font-size: 0.8em;"}
+# https://e5k.github.io/volcano/ {background-color="#2F4647" style="font-size: 0.8em;"}
 
 ::: {style="width:100%; display:flex; justify-content:center; text-align: center"}
 
